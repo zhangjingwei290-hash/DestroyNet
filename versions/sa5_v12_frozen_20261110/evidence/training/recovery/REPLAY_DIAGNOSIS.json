@@ -1,0 +1,26 @@
+{
+  "cycle": 7,
+  "rollout_rows": 28336,
+  "max_abs_logprob_replay_error": 1.037545529936068e-06,
+  "mean_abs_logprob_replay_error": 4.3971971968274966e-08,
+  "p99_abs_logprob_replay_error": 2.812297296928002e-07,
+  "p999_abs_logprob_replay_error": 4.964700297899199e-07,
+  "count_above_1e_6": 2,
+  "count_above_2e_6": 0,
+  "max_ratio_deviation": 1.0375460681866175e-06,
+  "per_scale": {
+    "50": {
+      "records": 12944,
+      "mean_q_ratio": 0.0854774412855377
+    },
+    "150": {
+      "records": 9786,
+      "mean_q_ratio": 0.06886368281218065
+    },
+    "250": {
+      "records": 5824,
+      "mean_q_ratio": 0.05183791208791209
+    }
+  },
+  "training_effect": "The assertion checks replay consistency before PPO. Two of 28336 samples exceed 1e-6; all are within 2e-6, so the largest sampled policy-ratio discrepancy is about 1.04e-6."
+}

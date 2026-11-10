@@ -1,0 +1,2802 @@
+{
+  "macro": [
+    {
+      "scope": "all",
+      "method": "roulette",
+      "instances": 9,
+      "hv": 0.8923138934477591,
+      "igd_plus": 0.05826402649156136,
+      "batches": 113.14814814814814,
+      "attempts": 9015.037037037038
+    },
+    {
+      "scope": "all",
+      "method": "v8",
+      "instances": 9,
+      "hv": 0.8977318882900396,
+      "igd_plus": 0.05274078662912738,
+      "batches": 130.07407407407405,
+      "attempts": 10366.518518518518
+    },
+    {
+      "scope": "all",
+      "method": "v9",
+      "instances": 9,
+      "hv": 0.923437140015531,
+      "igd_plus": 0.04238558645924356,
+      "batches": 142.25925925925924,
+      "attempts": 11348.592592592591
+    },
+    {
+      "scope": "all",
+      "method": "v11",
+      "instances": 9,
+      "hv": 0.9181719949629158,
+      "igd_plus": 0.043552575364959906,
+      "batches": 144.77777777777774,
+      "attempts": 11549.814814814814
+    },
+    {
+      "scope": "all",
+      "method": "v12_c4",
+      "instances": 9,
+      "hv": 0.9330823902582492,
+      "igd_plus": 0.03536590944425367,
+      "batches": 118.77777777777777,
+      "attempts": 13259.851851851852
+    },
+    {
+      "scope": "all",
+      "method": "v12_conv",
+      "instances": 9,
+      "hv": 0.9073443781117897,
+      "igd_plus": 0.046178608340657644,
+      "batches": 114.66666666666667,
+      "attempts": 12797.814814814814
+    },
+    {
+      "scope": 50,
+      "method": "roulette",
+      "instances": 3,
+      "hv": 1.0029562052258651,
+      "igd_plus": 0.024322703226879978,
+      "batches": 247.55555555555554,
+      "attempts": 19772.222222222223
+    },
+    {
+      "scope": 50,
+      "method": "v8",
+      "instances": 3,
+      "hv": 1.003972113540017,
+      "igd_plus": 0.022243449198999548,
+      "batches": 167.77777777777774,
+      "attempts": 13386.555555555555
+    },
+    {
+      "scope": 50,
+      "method": "v9",
+      "instances": 3,
+      "hv": 1.0140413238181296,
+      "igd_plus": 0.01847520918859006,
+      "batches": 202.55555555555554,
+      "attempts": 16176.0
+    },
+    {
+      "scope": 50,
+      "method": "v11",
+      "instances": 3,
+      "hv": 1.0172234548005743,
+      "igd_plus": 0.0172468840629517,
+      "batches": 203.2222222222222,
+      "attempts": 16220.666666666666
+    },
+    {
+      "scope": 50,
+      "method": "v12_c4",
+      "instances": 3,
+      "hv": 1.0147659391900705,
+      "igd_plus": 0.01804084167924762,
+      "batches": 167.0,
+      "attempts": 18679.44444444444
+    },
+    {
+      "scope": 50,
+      "method": "v12_conv",
+      "instances": 3,
+      "hv": 1.0011088942573971,
+      "igd_plus": 0.024690284179736344,
+      "batches": 150.11111111111111,
+      "attempts": 16759.222222222223
+    },
+    {
+      "scope": 150,
+      "method": "roulette",
+      "instances": 3,
+      "hv": 0.8947923395556442,
+      "igd_plus": 0.057575779036484954,
+      "batches": 64.88888888888889,
+      "attempts": 5150.222222222223
+    },
+    {
+      "scope": 150,
+      "method": "v8",
+      "instances": 3,
+      "hv": 0.8846371118162087,
+      "igd_plus": 0.054812500962659265,
+      "batches": 114.77777777777777,
+      "attempts": 9131.444444444445
+    },
+    {
+      "scope": 150,
+      "method": "v9",
+      "instances": 3,
+      "hv": 0.931036564520733,
+      "igd_plus": 0.03790470720631326,
+      "batches": 119.33333333333333,
+      "attempts": 9514.22222222222
+    },
+    {
+      "scope": 150,
+      "method": "v11",
+      "instances": 3,
+      "hv": 0.9150541991431749,
+      "igd_plus": 0.04105238006466951,
+      "batches": 122.22222222222223,
+      "attempts": 9747.111111111111
+    },
+    {
+      "scope": 150,
+      "method": "v12_c4",
+      "instances": 3,
+      "hv": 0.9012875717671948,
+      "igd_plus": 0.04392091350863226,
+      "batches": 102.77777777777777,
+      "attempts": 11462.666666666666
+    },
+    {
+      "scope": 150,
+      "method": "v12_conv",
+      "instances": 3,
+      "hv": 0.8893837367041266,
+      "igd_plus": 0.04850104918560327,
+      "batches": 104.22222222222223,
+      "attempts": 11625.111111111111
+    },
+    {
+      "scope": 250,
+      "method": "roulette",
+      "instances": 3,
+      "hv": 0.7791931355617678,
+      "igd_plus": 0.09289359721131914,
+      "batches": 27.0,
+      "attempts": 2122.6666666666665
+    },
+    {
+      "scope": 250,
+      "method": "v8",
+      "instances": 3,
+      "hv": 0.8045864395138929,
+      "igd_plus": 0.08116640972572332,
+      "batches": 107.66666666666667,
+      "attempts": 8581.555555555557
+    },
+    {
+      "scope": 250,
+      "method": "v9",
+      "instances": 3,
+      "hv": 0.8252335317077305,
+      "igd_plus": 0.07077684298282737,
+      "batches": 104.8888888888889,
+      "attempts": 8355.555555555555
+    },
+    {
+      "scope": 250,
+      "method": "v11",
+      "instances": 3,
+      "hv": 0.8222383309449981,
+      "igd_plus": 0.07235846196725852,
+      "batches": 108.8888888888889,
+      "attempts": 8681.666666666666
+    },
+    {
+      "scope": 250,
+      "method": "v12_c4",
+      "instances": 3,
+      "hv": 0.8831936598174824,
+      "igd_plus": 0.04413597314488112,
+      "batches": 86.55555555555556,
+      "attempts": 9637.444444444445
+    },
+    {
+      "scope": 250,
+      "method": "v12_conv",
+      "instances": 3,
+      "hv": 0.8315405033738452,
+      "igd_plus": 0.06534449165663332,
+      "batches": 89.66666666666667,
+      "attempts": 10009.111111111111
+    }
+  ],
+  "tests": [
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v8",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 1.0,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v8",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.09765625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.00390625,
+      "exploratory": false,
+      "holm30_p": 0.1171875
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.00390625,
+      "exploratory": false,
+      "holm30_p": 0.1171875
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.02734375,
+      "exploratory": false,
+      "holm30_p": 0.6015625
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.00390625,
+      "exploratory": false,
+      "holm30_p": 0.1171875
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.0390625,
+      "exploratory": false,
+      "holm30_p": 0.78125
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.0078125,
+      "exploratory": false,
+      "holm30_p": 0.2109375
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.42578125,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.12890625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.0078125,
+      "exploratory": false,
+      "holm30_p": 0.2109375
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.0078125,
+      "exploratory": false,
+      "holm30_p": 0.2109375
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.01171875,
+      "exploratory": false,
+      "holm30_p": 0.28125
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.0390625,
+      "exploratory": false,
+      "holm30_p": 0.78125
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.07421875,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.09765625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.734375,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.5703125,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v9",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.734375,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v9",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.91015625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.734375,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 1.0,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.12890625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.1640625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.91015625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 1.0,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.203125,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.12890625,
+      "exploratory": false,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": "all",
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 9,
+      "raw_p": 0.02734375,
+      "exploratory": false,
+      "holm30_p": 0.6015625
+    },
+    {
+      "scope": "all",
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 9,
+      "raw_p": 0.01953125,
+      "exploratory": false,
+      "holm30_p": 0.44921875
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v8",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v8",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v9",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v9",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 50,
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v8",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v8",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v9",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v9",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 150,
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v8",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v8",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "roulette",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v9",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v9",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v8",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v9",
+      "b": "v11",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v9",
+      "b": "v11",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v9",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v9",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v11",
+      "b": "v12_c4",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.5,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.75,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v11",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 1.0,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "hv",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    },
+    {
+      "scope": 250,
+      "a": "v12_c4",
+      "b": "v12_conv",
+      "metric": "igd_plus",
+      "iids": 3,
+      "raw_p": 0.25,
+      "exploratory": true,
+      "holm30_p": 1.0
+    }
+  ],
+  "records": [
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-0-0\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-0-0\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "8b50ef513502f486109e699b1aa0b9ef2741c9358db3b589708c143fdfb4d0e0",
+      "sha256": "8b50ef513502f486109e699b1aa0b9ef2741c9358db3b589708c143fdfb4d0e0"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-0-0\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-0-0\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "85330e6be1f16b62b492f098dbb0d2989dbaf07d09012cfb38efc05591e2bbed",
+      "sha256": "85330e6be1f16b62b492f098dbb0d2989dbaf07d09012cfb38efc05591e2bbed"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-0-0\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-0-0\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "3fa693bc0ec2700422ce0a928b99ed185ece5c04b9b850206fd97000b924b623",
+      "sha256": "3fa693bc0ec2700422ce0a928b99ed185ece5c04b9b850206fd97000b924b623"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-1-2\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-1-2\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "a0f40c5e77e4506bdd77152fd5e0843f7be8a9b2b3a8397707267e8aebf277dd",
+      "sha256": "a0f40c5e77e4506bdd77152fd5e0843f7be8a9b2b3a8397707267e8aebf277dd"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-1-2\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-1-2\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "923a5d767f4eebbff8a2330999cd25664f7664b35fbf8c4d734f1362575e207f",
+      "sha256": "923a5d767f4eebbff8a2330999cd25664f7664b35fbf8c4d734f1362575e207f"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-1-2\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-1-2\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "5d4a2398959263bc875989fca2bf92f6da33ed8a4940a1533010f831e88eed19",
+      "sha256": "5d4a2398959263bc875989fca2bf92f6da33ed8a4940a1533010f831e88eed19"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-2-4\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-2-4\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "9ed0c28bafc0a59d3f07226f91b6b24ff7a4390729faaf59e2ad894cec8da2bd",
+      "sha256": "9ed0c28bafc0a59d3f07226f91b6b24ff7a4390729faaf59e2ad894cec8da2bd"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-2-4\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-2-4\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "261069dd74550754575c5adfd7bef1ca970f475eeca32ca1202e7f2ba37f71f9",
+      "sha256": "261069dd74550754575c5adfd7bef1ca970f475eeca32ca1202e7f2ba37f71f9"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-2-4\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\50-2-4\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "1910a988ebea16a0509e6d7389d5cd6fcddbd996c069d270ee300ef868f1e662",
+      "sha256": "1910a988ebea16a0509e6d7389d5cd6fcddbd996c069d270ee300ef868f1e662"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-0-0\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-0-0\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "f93feb0860ad8305b8a51b65feae2f92aff7f154783e6cb7a2a8e9d78a2ab741",
+      "sha256": "f93feb0860ad8305b8a51b65feae2f92aff7f154783e6cb7a2a8e9d78a2ab741"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-0-0\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-0-0\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "5ffeef9f6d6376d960a69008735fc338da2759c62a0ed1eecfe24209c2384054",
+      "sha256": "5ffeef9f6d6376d960a69008735fc338da2759c62a0ed1eecfe24209c2384054"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-0-0\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-0-0\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "f0871f272da77a4efeddd370a6575656d20fb88b85f880bef422018102e9dc1e",
+      "sha256": "f0871f272da77a4efeddd370a6575656d20fb88b85f880bef422018102e9dc1e"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-1-2\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-1-2\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "5226ef3feb8e47c9c765b2408fa2b4039dce0be0c4ce7ced8dfbbdd6cc9709b8",
+      "sha256": "5226ef3feb8e47c9c765b2408fa2b4039dce0be0c4ce7ced8dfbbdd6cc9709b8"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-1-2\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-1-2\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "aa7d15b988f93bdd2fbb4df5a18074cc2e040aabb1f5ecb6e2ae720081ef8b92",
+      "sha256": "aa7d15b988f93bdd2fbb4df5a18074cc2e040aabb1f5ecb6e2ae720081ef8b92"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-1-2\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-1-2\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "fbcf8772637dd5c6df59b4da8c2d22e094ed96949019a4e72bd9d95ca8b38ff9",
+      "sha256": "fbcf8772637dd5c6df59b4da8c2d22e094ed96949019a4e72bd9d95ca8b38ff9"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-2-4\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-2-4\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "e51774fda26dd2b26c7ab5bf213d880a065a4ea3726dd29a9fe8c2b10ae93e58",
+      "sha256": "e51774fda26dd2b26c7ab5bf213d880a065a4ea3726dd29a9fe8c2b10ae93e58"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-2-4\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-2-4\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "2c20456dd1f229f176564c86789a7f393dc45c0d3bda756be042e50dd533150a",
+      "sha256": "2c20456dd1f229f176564c86789a7f393dc45c0d3bda756be042e50dd533150a"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-2-4\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\150-2-4\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "01f2b95fbee4bc05b6e7a2a942c6b6c6474a858a228afccb296bc34e3afe3b13",
+      "sha256": "01f2b95fbee4bc05b6e7a2a942c6b6c6474a858a228afccb296bc34e3afe3b13"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-0-0\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-0-0\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "92b6d3a2c4f04cd650e51947752313d5d4850132fe68dff12ff8a3861eb5fb2b",
+      "sha256": "92b6d3a2c4f04cd650e51947752313d5d4850132fe68dff12ff8a3861eb5fb2b"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-0-0\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-0-0\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "f137331e5a4ab0af66518e3634ec66b93cca190ce82609db3a041c41720cb97d",
+      "sha256": "f137331e5a4ab0af66518e3634ec66b93cca190ce82609db3a041c41720cb97d"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-0-0\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-0-0\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "9a8ef9bf9b02cb64e9c3bd0ede680bff730d9a20d0547ffdd8f43f7b45ebeac2",
+      "sha256": "9a8ef9bf9b02cb64e9c3bd0ede680bff730d9a20d0547ffdd8f43f7b45ebeac2"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-1-2\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-1-2\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "f815fe83e564e63ec191ea2d5ca5bda531d0b6548f1a6b6247de6f5cd110bc60",
+      "sha256": "f815fe83e564e63ec191ea2d5ca5bda531d0b6548f1a6b6247de6f5cd110bc60"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-1-2\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-1-2\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "73bb9cac46c1ad1e456b4e53f9c62304240dfaae89837cc3d45908cf15f2b48f",
+      "sha256": "73bb9cac46c1ad1e456b4e53f9c62304240dfaae89837cc3d45908cf15f2b48f"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-1-2\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-1-2\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "fa8b612e2b0748cf5dac841b843d4fa3a21326512911c498cf1e93757e3cc2e6",
+      "sha256": "fa8b612e2b0748cf5dac841b843d4fa3a21326512911c498cf1e93757e3cc2e6"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-2-4\\20261104\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-2-4\\20261104\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "83ae6a018752f96ea728884c952b18aa43e7009d337c4653c498c4a70bcaad26",
+      "sha256": "83ae6a018752f96ea728884c952b18aa43e7009d337c4653c498c4a70bcaad26"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-2-4\\20261105\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-2-4\\20261105\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "518d6817181314b071c5f09c6b9f76505db4e0f906cdaead14578a52360ae930",
+      "sha256": "518d6817181314b071c5f09c6b9f76505db4e0f906cdaead14578a52360ae930"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "roulette",
+      "path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-2-4\\20261106\\results\\roulette_sa5.json",
+      "audit_path": "D:\\workspace\\fuxian\\DPR\\development\\sa5_aligned_9iid3seed_20261104\\cases\\250-2-4\\20261106\\analysis\\AUDIT.json",
+      "audit_sha256": "28ef20f3b8bfec9e969b754b8ad3b731d5a83d34becb193cfaa678241f055bc7",
+      "source_sha256": "453b6ee6f13b3ab29f6607562a6665f26b9164f5918b37d854cdb375c01623f8",
+      "sha256": "453b6ee6f13b3ab29f6607562a6665f26b9164f5918b37d854cdb375c01623f8"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "ba3b3705ec40080950062098aa3f440773f2c18cb023f345aceab5fadd81820f"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "ce834a1e1cf3621dd0f69af9c91826d88a2715cfc0f4efe87c42d1aeb6346b30"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "cdc068296cc82555e121c24982be563f9141cab7f60219430fa6e7adb9b4da73"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "97670661c38e66404bbe6ae64c06266e6b9454bc9592763cdcc84705a8897bfb"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "d5ce43883639f671112ba8703822a38854e139319a264a8bb96dde5bcde8d76f"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "fe488c1767dc867930fd9531c6ef555f793c67c7db5346d9b3756d2f794fe7d4"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "408a345eb84c511870c664870f560739ad17cafa3bce0307db05291e90e0e77b"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "ddba9d0b080576fb4a9afe82f25aeb125e8afcd7155e7bae3bb2713e1b3b8078"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\50-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "73b36fa67fdc13d0343b323d168fd933f4c9acfe1ef645a585a2b4ef303df411"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "ec9c06682891a993ed455262ac0ee5df999a8be96759af06969098c11197e359"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "fb02fec8dc0cac2d99b3403f7ad45ad934255d07b1f7712794825954ee7440f9"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "bc208dfba33137d4fb6fd87f470220ba7cd35435dceafef6cc0ef43a37b66096"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "eb8289c29cde6536446ff72bfb7d529b0256f4124dbecb38cc44e0079ab7c34d"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "41edd8819433e94ff2edef8c8f525c96b772bb168bb453acb416714afd56c170"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "fcb8e69f83a88fad26d7b226837fc5dedc0a20e8e6107cae08cf9e8a8c0783b5"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "e63d07163141272a41e9703d3b52a63bfa8f17c068a7a90a80f368efff2d5fc5"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "38d495d006ebf96b40be04589370d1c19898e2f649418c2e5cdd03ecc3dd16d9"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\150-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "db283ed04b4aaf30881d9f36dad9144464f451aeb880f66c88162cb42c4e3eec"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "775d4ff5ea8b1d26718e7c3587c449b3c2448636d7560a04878bfb917ad353c5"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "b1b7b91c63e1d53b573cd0de14ed520d74c6224a44b23a7732e8524b1e44e883"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "cfc32a3025c2b25e6cca85e2e9e1082acb107161ef4664dc50d1ee7f25f1f9e1"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "d5e02459eb8d8054df8eecf999870f207c96868c55b964f0b91f6a5c2722e7d2"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "6fdc18697389be99eafadfa16a360f6cc1480f5f327b28c22fb8465665d9836f"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "1d086f1908d3b124a3a5d095f92c33f17df015ff1559e6a0ea02b1b3423b3b20"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "8da31e947bced60d6c4faa0098725b8086dcd8e042104215232bc239ec80965c"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "21654d23c5e300fe6959bc03d61559f47736ef1a95958404aa54f7919ef7ab6b"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v8",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v8_numpy_gate_9iid3seed_20261105\\test\\250-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "60eefe5a0416a9a43001209df662c852f350680e2d046fbb2f71cecf7a00aab2"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "8271d7364fe199368d24e5fae877a64ba061878ccfa2d87644b31546867703e9"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "2ee79daab25e5c8d89f85ca496987a34839e3836f3de26bc411d1211b419fc1c"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "e5da165f837b552244b95a0eea11dad2993f8f70b8efcf02bf48100634c7db22"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "449266cff8d793cfd1637b1aabd36ef1c8a658fb0e5b1c4641353d745a01d83a"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "09249e94ef5e829d16cfadfe8d587382596fc7a27db709718a9ad6ba0ae70600"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "7b2718412eabc534fa9d6d064b40179653896260076dc61ca59306df2e38d5fc"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "ca308a7ed9a4415f15d756672932ffa43de54b6c9d52d895f400c1ae2b3d67e6"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "eb34b78b78fc0e97f6c454074de907c81d3d318503c0973559af26c9b06a8db4"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\50-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "5d658049fb08bb41d5aeff6f14d586bc388b824c10ccac003cdfd5b68207fcea"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "20a084e32b52796a13e6660e84ef336809206166a8ce36eee53c1bcd0cc325fe"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "7eacd88ec8ae2f0f438f93b4cc5a1121cf559e16de188bae2e8362d64ebe8881"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "67f90f1ea298538bc9c300c1a3fe903dcf07406780c834b1ad59b408650a06aa"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "3670211b839397ba9701e429c0b0beb478a644b721ac97dda37cc4fbf7db0690"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "e3e5302856441a170551f1940372de2ae2bc457a2b15d04f918b85f4756ba343"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "a274999f0c53370db32282f166d0726fa3f9dea94b01c0f19c68ae2ae7e348ec"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "3b6ce5a053c849db8da95aae9de9be13528757702a03ab6a836ae328dafdab96"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "830bb1b9b16d6ef218026013ced8eea790a1361847a45e08ef36ab084ad829a6"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\150-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "376bc19e7b62709a3106903e5e0ad06e23914c1543ca79349772d13d4bdc3333"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "95440ff8d6beea7909c92a8d17ac29b6951a17c9a5119ea31e790e721c55144c"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "b5483f61784be27d30959eb9e673b360f5db8a811c996b00bfab4c0dee450f5c"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "df100f386e6b31cd4120a83ed8797bb9570144c00e1a04f45aadcdd06f18cb5e"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "a038faffb39f2c5d0226e41f9ccf37e16ef9931ef7a6bfe1d25d171334001bc1"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "5bafa1a47a3b38270738a00dec5c62179a889647637860758ea3fdccc3a57d3d"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "fae5c4bf37e9963fd89927af2cb3760180797cd68d115671a6159d7aee0626c5"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "3985361d53a259675b60513a693a9488ddd54a954ac41fc165ef6a12706e4822"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "55c8201f86743d9325ce05ae9a8512cf1da19ef390294511f088bcf2b881c888"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v9",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v9_scale_preference_20261105\\test\\250-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "98bfcda0187e36b2044bd14a77661c3a15b25d98a7a52778a702f4c6539381d2"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "548220747b69d9c824563bb1f701e9835c957fb9e8536574cfff30b9e472ab1f"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "46bf7ada58f44ac26aac1e530b42916dc79301742c17932935d0ddce24ff40dd"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "b0a0eac27f04956ab0ebfaec20572a8d40305be84c436332dec8bbb8a158343a"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "42ddeed7137e15d0e4538e381abae48db1cf11ac010cad9c42682426bceafe94"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "9c855a6c1718b548e02cc9617834aca4b77d1909c19496d114b9f5fae773ecbd"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "6e2b34f756a560ad430f6e4eb859522338b3fcec43e98c700595416083906bc8"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "52dfab5ee8481e98a1450df2d44e18d7a6eb2011f3f1c1015c3406e9a274499b"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "5abc8c3997228e711f332a617ee448b523ebc58ce19c551c2407e0ed6e4374db"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\50-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "f5f08a25b7a310b904db91cfe0861468333136d60ad17c6d6cd11feb6e04f873"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "b2045f5be8c4bcbad4cffbd44c60ca834b75258dbb9373d30756fd35a5ac194a"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "454fe8dae483b7a93d88ec5be9c9687192826c3ad2ca133f0fb6f9b91549ad7b"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "367babfa20c2a0e36f13aa2a3ba42a2b5dfb6c9444cd9f3f066efe8b454965ff"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "962a8be7a3b2740d185ce657562ce89f854cf8c367bb698447a539002387dbd0"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "dd66eb8c3a6a1c926d8a87b28237d7841bbc76ca1fb790c79574dae0a904a9ee"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "0181a998391b2e58f4ed20e6be9d440aa68ccb0698b07a8450fbf1da8b9d6185"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "f252f9e1d881d64d85cdc752e8f1875aec1f66282d1b006665546aaf478c31a9"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "2a6550ff4b953bd8464286fda12f2c73200c28ee4998c5f12b5b9deeece53c82"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\150-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "a0d65cb046b1efc1422df161648302dccaa84e373226c0ec895f97e86aaa43ec"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "e403fd897ec46f6b2ea00a4105a85c6ed86e32724dfc5a5642d47dbb6f536090"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "4f1a4136e9926280811e5baab8c1fa81fc89f37b3cd3eb15d57dba7e4374d24a"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "0e36747af8577d34d35cc95c384aa99e422a3a49cf73864fb6b5db0cc3025906"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "66bdc0bf4dc93cd1f193823b68319e454b205c3e089e0fcebf01cac2a460cf3e"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "7fd9de2948aad16fd6330ee45cc22dc617c9ed6dd33bd2f1313f31f4c5076274"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "499700ac122655c8b00a4be85abcf2c47d974db1ac39527400d7f88194b4cdb4"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "f6aa271363cdb5f7f09a1498501210d2d4ae1a51654f6b2c004544e8f207cc0b"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "e871a5dd3bd0fcb5cb589f1a115dcc64537740e788ccd2a62cf6ddf75b42273f"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v11",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v11_adaptive_grain_20261106\\test\\250-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "03555d0b08d1d89636fbdad9ea4e88192be7bc211526e05a97e97d8cb6e0a7ae"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "6eb148aba4e744af0998c524f5675f9ea0c1bd2c700809b198ff215687f03201"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "0df0f78a19225e8fc42c2bdec6bf245ccb6e60ca4f0b3e6cbf62c47a56792b80"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "f7c8f7b474436171f3becba1e90e66ce046cbe588965029f698594a0fe858495"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "d0ddeb0db38e82347a420109b0251241a53f37a1a682b985e58c93a95aca034d"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "19fc07ad23f02f5333ef0bdb552c0b90dd44e4d14386eaa9ff0a2983389cd187"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "0bdf5fb05f0684cba5194f0a6c7d8791d5cb182e9126b89abd2bc4a6da0009d1"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "fec2bbdbc947682f0bbd075183129b3e747fea5f6de2b1f8324254c4e8794ddd"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "8887d11190e0d018615f5743b5ea680179d9b41309ff21d4c842fd3a4319622a"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\50-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "c4711a9752e7b1ba57453113c01f9101e332900f1468b9dffd398873a356efc0"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "3bec7ba0c2fa1a5189f398fa91000ec3c224090ba81518760f63888296811d3b"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "0f4d14bbcea087e44b510766b86653e332aea1ab4d156970e133b9b17c54a4a1"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "5b6a6dacad9ac31eb36c7a82457d2a2aaf91d81e8cf79e4d2ada75512c1f517c"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "e8119506d9ade6bdd9623eae5b95ac03c1911b5db457915318e9db19a414afae"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "c7cf06f2b653fd7469a0da9b473befe194611dc510c8d713cadcb1a2d50bbd42"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "cb9228fd137ca3d6a8c6b116ce6bb8befaaf6d9cb5f0261542ec0cec305f114a"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "e4074b802274e3ba9eaed0fa8c039e13fb639a08b182a19ab15cea7289472103"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "f28180299c9f59d16bdf8cfd234e6e2115fee00a7886a52c70cc011ffbcb908f"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\150-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "db2795062e6ab4a9999d291d1959f6175ed148d1933ba315d5f7546c72c0c14e"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "f4deb75bfb123aee9778a48f8a9aef3794869f1edc716f10c105a98f310beaee"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "6b38cd3b61f48fcfb88165a9f757f874f6e8a2663517bc19d8083c600777c843"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "8636d8fba4252ca4a6b956357aa4c8422468d7bbca203e3001bb5c3709a050b9"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "7b66fd3bb2017bb3f25b98a622e94a942605c416ee3f45ecf03437ea3fcc3821"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "5a86b6df0d6ce991d2e1803c0b71657d6d34fd2c068424af05cdfe099bb6974c"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "5b2456aa2105303b897aa2cd83d19d2c59e6c1cc999eb4b552635ba6c2032659"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "3247d30021a800c98c1e3372f79db69d45a2de4500b3d83b0c200eecb896a2ec"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "8782802606cebae5b1251c8ca3786e756ed282d14d335a5b1be4ae3d7906f028"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v12_conv",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\converged\\250-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "a91dddffa4a358fefb4068dd8992a523c17fb603249325409cb8f4938bea8a97"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "40702f9430298268b313f0747344af2a632d9f8f8d6fa6e4ab6d666658d74b10"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "4e5864a7a8da7a5b02132e93bca2c913fca05af64b8633a476a5b66b7e00fe1e"
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "bab88fe4a1e8a4b4eca8dc9a08426359a12b9238f47ef4857c09fd1aab5e5146"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "8bc0afc1b671cc3946c4647f6524166609c7924d650c86ad055b751d963989b6"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "c86f0f59f991f1ac586f1ec3c787e4affc0ceb6f65ea675ca9c301bdd7e6f9b0"
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "9e1cd8a9a5148ffc18913f34594669de5fb3054f526b6c9838c8841b1e1fbbb5"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "bfac167aa53fa357701447a4a24a67ab3aa68e2df6e7e52d73b1282685200d0a"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "35cfd3ceb78333b6e3e817e114486744775138b723205dd76b3fad1bcdc834ad"
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\50-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "b1ed02e0268d8f8c6f8e86742fadf094c893f7ef61a4f23a2828e7fc161ff23e"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "4caa046f4403d5f7a2d25afb5a645007026d481273e62b91b57dbfac20ee4736"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "103c7984a435b626629f8bb666953bf259d3206a6b1a746137da492dd17b88cb"
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "3b337b0b71152519577415199a53a963e4e63a47e2fe5e31e981228f030dfac3"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "25c30fde5f25fb871e09ad6a6c17c2426031dfe01ca8449812c71c559c869769"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "8f625114c4ccb28f9d5063862bb264662e48fcd9c5594cba11ca3d1d70a6a9d5"
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "f525694e1eac54382fb3c7c5088f61f45b8ba50f7e83e9e1864de84720b5a075"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "e1c151fd0e1d5edfb22a815a569a083e9f4163bd9be96c04adfd6f1897c0f23d"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "ffb8c4b73936bb6886d293e06d29ec80201abe4fb91e0aa5a76ab09533f07ef4"
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\150-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "ac1c6dde458fb004d8ee0dddcd57e48283ae7974a24618fe69277f811b495482"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-0-0\\20261104\\results\\gate_trained.json",
+      "sha256": "386109ab572af0293d57e1296103aa61a5e31e680788db5e5c3eceb7c843460d"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-0-0\\20261105\\results\\gate_trained.json",
+      "sha256": "fcbccc57396377670042127b385a89296ba66ffafa60b5e58ff714eec3dd92e6"
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-0-0\\20261106\\results\\gate_trained.json",
+      "sha256": "1b05f2882e54b270663d0214faa4da5cdb18bc281e5af0adfae8d753c1fed414"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-1-2\\20261104\\results\\gate_trained.json",
+      "sha256": "4a0e2541491fa21a5b42969d98c545700a7134be878032fe485b60762e0034b4"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-1-2\\20261105\\results\\gate_trained.json",
+      "sha256": "10e92ba1753dd3ac78e87ff75f614bc97e6509558e3bd32b7b99f9d5fd7b510d"
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-1-2\\20261106\\results\\gate_trained.json",
+      "sha256": "19f919fd5af1bb896906c39739688cf37224e77f3e37187495e6b7b49683a4df"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-2-4\\20261104\\results\\gate_trained.json",
+      "sha256": "d05320c420fa411b7e6d458f15f18cffc74cb5ed1682c234e7dd9ca13ba838dc"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-2-4\\20261105\\results\\gate_trained.json",
+      "sha256": "3fe0ca1967059902bca2761df7a56cc3eea2699589ba455ab2517c3e81dc5444"
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "v12_c4",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\test\\cycle4\\250-2-4\\20261106\\results\\gate_trained.json",
+      "sha256": "0aba0bb433cceb2ef98cb00566c53417162e1fb8217df6e267280e187cb3ba13"
+    }
+  ],
+  "reference": "per IID six methods x three paired seeds common empirical ND; each seed scored independently"
+}

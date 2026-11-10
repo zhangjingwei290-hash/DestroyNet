@@ -1,5 +1,5 @@
 {
-  "archive_date": "2026-11-06",
+  "archive_date": "2026-11-10",
   "files": [
     {
       "path": "versions/v2/source/diagnostics/behavior_analysis_20261023/analyze.py",
@@ -14898,8 +14898,1688 @@
       "source": "/mnt/d/workspace/fuxian/DPR/development/sa5_coverage_v2_20261104/training/COMPLETE.json",
       "bytes": 389766,
       "sha256": "be597958e9843927cf64defe08b62438d1130bca5fe895e450db67199b7daf16"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/ablation_summary/behavior.csv",
+      "bytes": 3948,
+      "sha256": "7d55dbb04a302acd004c14deba7bf0934ae0ff50c7233f3b76a49b2b36ab0c63",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/ablation_summary/macro.csv",
+      "bytes": 5872,
+      "sha256": "2a275acd01701447898cf61ccebf1fe5f1968876565af61d6feacbf5b9a7f643",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/ablation_summary/REPORT.md",
+      "bytes": 1319,
+      "sha256": "907d0dc297c4b3f626fbddd9f419b5c81b0a3ad8c8c0f6c1ded967754dca89d5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/AUDIT.json",
+      "bytes": 79,
+      "sha256": "7824f129aac1c2456261700daf626c67a2a77c58c000cffde025fe5e30d2e4be",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_adaptive_q/macro.csv",
+      "bytes": 3030,
+      "sha256": "f20894fa5598ebf5550273cddf4abcbc3042524ee17623ffecc67a88c02e2f9b",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_adaptive_q/per_instance.csv",
+      "bytes": 2239,
+      "sha256": "d8ab65aeeb92586d39ec4c7f04ba03d595280268e34f339f0ac0b3217dbe61d9",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_adaptive_q/per_run.csv",
+      "bytes": 2286,
+      "sha256": "db97fc11b7438ae82b12b1122170e69cdde8f5f209f170248bfa716ed8423bbd",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_adaptive_q/tests.csv",
+      "bytes": 464,
+      "sha256": "0ea515a2561c330f12696f4ff2b64fd2f2b58e6eb3074fc1c36e90bed2263993",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_adaptive_q/win_tie_loss.csv",
+      "bytes": 464,
+      "sha256": "0ea515a2561c330f12696f4ff2b64fd2f2b58e6eb3074fc1c36e90bed2263993",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_coupled_repair/macro.csv",
+      "bytes": 3248,
+      "sha256": "534ecabf060758b0a2d5e9ee35db22e445067e6283a942aa512a6b38a56c136f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_coupled_repair/per_instance.csv",
+      "bytes": 2452,
+      "sha256": "81de5226d1cfe6f0ffc6872867dd1bb67c3cb7ac9c546d78685492dac08a243f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_coupled_repair/per_run.csv",
+      "bytes": 2499,
+      "sha256": "50e8e3ad3bcf65b52c955ff01471a8781091bd4a5d72747fb6c88df3dd1c1780",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_coupled_repair/tests.csv",
+      "bytes": 496,
+      "sha256": "c31242b9841688df63d36b9c8601e47b28b4557055f9c4646073de3fd1206d4e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_coupled_repair/win_tie_loss.csv",
+      "bytes": 496,
+      "sha256": "c31242b9841688df63d36b9c8601e47b28b4557055f9c4646073de3fd1206d4e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_multimode/macro.csv",
+      "bytes": 2976,
+      "sha256": "f97a2fef07e65ebfeb33d41b8600decfe8c1cb9b61239d6367fd4403d25b133c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_multimode/per_instance.csv",
+      "bytes": 2224,
+      "sha256": "b639c0a5f55d9bf056e338b4c5cfd4b60e3c78a22a12b31695c35b9fbd64943e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_multimode/per_run.csv",
+      "bytes": 2271,
+      "sha256": "6f15ac15eec6be2e51082f11beff34ec7cc8eb925981163eca5ba12bd0d2d1fd",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_multimode/tests.csv",
+      "bytes": 458,
+      "sha256": "17914e9fc9c00eeb4e1d8e6187701c6c44edd9dbfd47f7a83b195953021c3c70",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/ablation_smoke/pairwise_ablations/ours_vs_no_multimode/win_tie_loss.csv",
+      "bytes": 458,
+      "sha256": "17914e9fc9c00eeb4e1d8e6187701c6c44edd9dbfd47f7a83b195953021c3c70",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/01_adaptive_neighborhood.png",
+      "bytes": 202679,
+      "sha256": "e02c49058116cc226741b0cc0eca40d195e9d517e8ccab13f64cc3b08d323c2a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/01_adaptive_neighborhood.svg",
+      "bytes": 96040,
+      "sha256": "52e8a94724a690ad1bd111a604d3aa722cc96ea71e4a61b5e274f7acd609bcdf",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/02_preference_response.png",
+      "bytes": 413180,
+      "sha256": "c006996cb010f99b46821ba0b7c1be752d884ef7eea0ad360deb425b744a7129",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/02_preference_response.svg",
+      "bytes": 183255,
+      "sha256": "e53ae95d063cf9c1ff509e859703fe4aa0f0b2a644a5e33873e82173f65105f3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/03_preference_mode_probabilities.png",
+      "bytes": 187904,
+      "sha256": "248c9d924c90791955f19d97ee09b51af797c23dbca3a55375f0bd5a6d42adac",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/03_preference_mode_probabilities.svg",
+      "bytes": 97321,
+      "sha256": "4d8cacaeaf2f26e5d87aa4c6746865b9b7b6b259f62e4a999a68342a70170615",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/04_all_16_preference_directions.png",
+      "bytes": 337596,
+      "sha256": "7a3eedfc7d2a0412d98693ba4747161b74557eedc9df7b7a057ca9c50485c8db",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/04_all_16_preference_directions.svg",
+      "bytes": 157972,
+      "sha256": "f952cc798c815264a71bf63e9ee6fe0f56bb609e66e4c2c98704fceaa2858aea",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/all_16_preference_directions.csv",
+      "bytes": 1684,
+      "sha256": "9008c55118d933d1f1c62527e74bd611048d215b37dc30102975a77b2ec39d49",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/preference_mode_probabilities.csv",
+      "bytes": 249,
+      "sha256": "6744933c156a142af1bd107c692f33a4f866620edce52dcc070df8bbc18952de",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/behavior_figures/preference_response.csv",
+      "bytes": 996,
+      "sha256": "ee52700849e836600666b5d8aebbae79f2c8a1db69d846f561fae939aa8f5f09",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/AUDIT.json",
+      "bytes": 775802,
+      "sha256": "5926a9db8ed15b084c13342d15525e41460f5b9d15c03c44257678f1637b395a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/behavior.csv",
+      "bytes": 440266,
+      "sha256": "d6b951de90fa04fcf20273cc0dad76b6cf248cabbc69fd926dc2033127b6ca44",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/macro.csv",
+      "bytes": 1764,
+      "sha256": "58e9273b59a39e63ee43e554ab37018fbe73a57e9092294f27947ff748a31c8e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/AUDIT.json",
+      "bytes": 160,
+      "sha256": "439daa0ad32119d90e9761b358bc8020bab735d090b81568db6e210f4a50cafa",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/behavior.csv",
+      "bytes": 289573,
+      "sha256": "786a913a3251e0bf953b40bb84a5e8257d6af8d919c365b50d8699e90ccbd96a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/macro.csv",
+      "bytes": 2298,
+      "sha256": "64f272074a95937c87b1c757d116ecd1debea2b96562e0d408e3bd32735ee42d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/per_instance.csv",
+      "bytes": 28634,
+      "sha256": "3301336c70c6dcfc4a926afbb7f11d155c06dcc3b8d66c37b619d7d30d5cdeec",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/per_run.csv",
+      "bytes": 744337,
+      "sha256": "eae8a7731b2345c6000198dfc2283b0bbc5926fc063f677e45981a9b710bfb9c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/references.json",
+      "bytes": 9556815,
+      "sha256": "fa2a4fc73800c364dd780effbc05e5755ccfe24edff85393ff336a0a558c24e7",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/REPORT.md",
+      "bytes": 1949,
+      "sha256": "9092de37e3a247472bb93c6e5cd897d1400163001c7ae99ecabc8cfd76ef8c35",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/summary.json",
+      "bytes": 13247,
+      "sha256": "64643ef1ca8d077670fcec04c4cb0571bd7064a7a73615118134c7d732714cb3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/tests.csv",
+      "bytes": 1173,
+      "sha256": "31633a479c99a229364e90d613f2b1ef7b5fdcf3c4c1e8dba4f604fe4fd08ec7",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/alns_vs_vnd/win_tie_loss.csv",
+      "bytes": 681,
+      "sha256": "9c6e8fd0cb4565ad92019ca81a2300cb4228560547739183b7386cc884da1c69",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/AUDIT.json",
+      "bytes": 160,
+      "sha256": "439daa0ad32119d90e9761b358bc8020bab735d090b81568db6e210f4a50cafa",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/behavior.csv",
+      "bytes": 296313,
+      "sha256": "9dab2a94acd70fbd4d12f4ff326ad1114ba0eb6c363afbaee36a2af0fa7b680c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/macro.csv",
+      "bytes": 2311,
+      "sha256": "0cc1b59541453c0c9c2bf96b773503e1412d64bfb995c420063f47b6d1a36e12",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/per_instance.csv",
+      "bytes": 29369,
+      "sha256": "b21eccf7a0dd934e1e90ad4f7b73822c3e3fc7b32d018370cdb0adca7d32124d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/per_run.csv",
+      "bytes": 766694,
+      "sha256": "d25d7e796bae7d481633b6f2432030a166dd1af52e81e7eac5f123817b98fc03",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/references.json",
+      "bytes": 11848766,
+      "sha256": "70a1783a81539519952b1dfbcccb661b1c1f018ecd03bbe0dbdbe0df7ac77c05",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/REPORT.md",
+      "bytes": 1978,
+      "sha256": "246997d1c7d7817abb3d3cd58a07689912c912215dc88277e040b4e0c0bfe6ab",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/summary.json",
+      "bytes": 13412,
+      "sha256": "b4590631ad9cd335f00ee094f375c0ff0091b4c37307750a4e7a974723539d37",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/tests.csv",
+      "bytes": 1247,
+      "sha256": "a46e9ddea5c7d1b743bf306c9b3d65da5017129ecf666beab48d529066e466ab",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_alns/win_tie_loss.csv",
+      "bytes": 759,
+      "sha256": "5762d4b197d3aa1fa46092b96660048e70712cf7c51233404f8d4f704dd559ef",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/AUDIT.json",
+      "bytes": 160,
+      "sha256": "439daa0ad32119d90e9761b358bc8020bab735d090b81568db6e210f4a50cafa",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/behavior.csv",
+      "bytes": 295134,
+      "sha256": "65a16e208e2a0d3c458ec53737629c016e091ac968a180f7f87ad2e221335eb9",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/macro.csv",
+      "bytes": 2318,
+      "sha256": "823a5c7ad67b4c01852896c63941936cfa807761f1fb583025833c6eeed60959",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/per_instance.csv",
+      "bytes": 29158,
+      "sha256": "511501c28ab947fc8a1d01647aa26f55cdb6930a093ad7d91515317c304826b8",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/per_run.csv",
+      "bytes": 756573,
+      "sha256": "a7f9e008b0860c49853cd11e202c311cb0e6ff4df507a91c5cadf33585615e73",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/references.json",
+      "bytes": 12132365,
+      "sha256": "e3d31639c68c53326453332f3b9feb22d3b48a5da76d2712462289616ca027bd",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/REPORT.md",
+      "bytes": 1981,
+      "sha256": "24976b9b273ebddd4c4065f8afaf70c6d00e4ebcbf5ec7e695c5a01671393057",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/summary.json",
+      "bytes": 13391,
+      "sha256": "3a02232e55ba76d756af154d770c20508735077eaa1fab72656cff42c431ab14",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/tests.csv",
+      "bytes": 1233,
+      "sha256": "444fa24f252c177f1b652c964c35e5b38a19e7f302f9640818275a76d7165065",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/pairwise/ours_vs_vnd/win_tie_loss.csv",
+      "bytes": 745,
+      "sha256": "7d121f9f4630d8ac4a323cf67c82f4e341f03a4cfe8e928970407297ce62ed67",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/per_instance.csv",
+      "bytes": 20530,
+      "sha256": "6abb4daabd28b82641649f6aa98f63cae048829e8ecb5a74c6e467463d93db64",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/per_run.csv",
+      "bytes": 568306,
+      "sha256": "1e92b4ebb4bb52f161ae92a1d0c974726b604f765af4d0c2790f43a09dd3f2a5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/REPORT.md",
+      "bytes": 2082,
+      "sha256": "182c2b25f900a61ed06b4933bc03fbde59d608b7e9836b2c5f744bffade0eefd",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/tests.csv",
+      "bytes": 1809,
+      "sha256": "408191e6f16b19d9193f9356033a9a6c21904a48b70a6131b18cd95c14526e58",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/AUDIT.json",
+      "bytes": 160,
+      "sha256": "6de1e2e7882568e0e1af5ec4694f4e35ae8be51f73f46c9282331c909d0dbd31",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/behavior.csv",
+      "bytes": 440266,
+      "sha256": "d6b951de90fa04fcf20273cc0dad76b6cf248cabbc69fd926dc2033127b6ca44",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/macro.csv",
+      "bytes": 1764,
+      "sha256": "58e9273b59a39e63ee43e554ab37018fbe73a57e9092294f27947ff748a31c8e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/per_instance.csv",
+      "bytes": 20530,
+      "sha256": "6abb4daabd28b82641649f6aa98f63cae048829e8ecb5a74c6e467463d93db64",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/per_run.csv",
+      "bytes": 568306,
+      "sha256": "1e92b4ebb4bb52f161ae92a1d0c974726b604f765af4d0c2790f43a09dd3f2a5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/references.json",
+      "bytes": 5354021,
+      "sha256": "6832d4a05e5536296a06b3cd382deb931a4a1ba6d20e64d7eb5380dfeeaf4ca4",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/REPORT.md",
+      "bytes": 1720,
+      "sha256": "2d8ba32102edefcbcc025c42e5400d1e8c5ad512ab388aed6b2280b744a42b32",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/summary.json",
+      "bytes": 15632,
+      "sha256": "8b6d38528fc8f4e2c94d38bebb92319c91f96d506573cdbeafa1411c41a2601b",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/tests.csv",
+      "bytes": 1809,
+      "sha256": "408191e6f16b19d9193f9356033a9a6c21904a48b70a6131b18cd95c14526e58",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/three_way/win_tie_loss.csv",
+      "bytes": 1078,
+      "sha256": "b610e66559f1c15ca6791bfd71a99332f758947aac335b470ac39afdc05e47e5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/benchmark_45x20/win_tie_loss.csv",
+      "bytes": 1078,
+      "sha256": "b610e66559f1c15ca6791bfd71a99332f758947aac335b470ac39afdc05e47e5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/AUDIT.json",
+      "bytes": 218,
+      "sha256": "6a16173bf4ed3c288352e7b3f3d758d0a51d8f37e65d8a26723918f01c52a99d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/GRAIN_BEHAVIOR.md",
+      "bytes": 4584,
+      "sha256": "797cd52d59b8d346e4500cc34243075ca2512c150062a02429255d66f2204339",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/grain_scale_step.csv",
+      "bytes": 5221,
+      "sha256": "a315bf61b9ee8a11ce2b5379fcfcc28846d3759252f74ea23de37f37ce21bb8e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/grain_stall.csv",
+      "bytes": 2474,
+      "sha256": "68653adbc8d315b6244cb77992f9d72de5b128fa51c6ca95d3ca6c0eb8963676",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/macro.csv",
+      "bytes": 2154,
+      "sha256": "6717473baba80236dae7e44be3aa2f8a7dce81fef0b628a6983f4a7c74d34045",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/per_instance.csv",
+      "bytes": 7100,
+      "sha256": "d9946d9a6c127ebc12de007b7584d9f751507de6aa4d0825fb33d17b74440f10",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/per_run.csv",
+      "bytes": 16285,
+      "sha256": "f00634ffc170882358ed0ed16e389fd5df2e5f14d7f5a057cfd02bfb17297d93",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/REPORT.md",
+      "bytes": 1842,
+      "sha256": "f8fa19d68730a20db918620b499273043b98a04826a8d8264a6900657ce2d48e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/summary.json",
+      "bytes": 94474,
+      "sha256": "a6b523a432efbe3f4ac4f5efa623012474f76d3afd236c6621a2ead92bed31bf",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/tests.csv",
+      "bytes": 4865,
+      "sha256": "bf520f8c4c87685b1f5836a99bfa8df0c90fb433ffcfe9763753b11e47e1b09e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/analysis/development_9x3/win_tie_loss.csv",
+      "bytes": 3448,
+      "sha256": "d988d222ba99da4046c5eddf85ac8fd00c587808116c2fe0355b8640b8e7458a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/ARCHITECTURE.md",
+      "bytes": 1741,
+      "sha256": "5447c479af08de3fa2f29d081c375bbad673374ed092d365719110dbd6bfca3a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/ARTIFACTS.md",
+      "bytes": 1442,
+      "sha256": "3d4522cf1edc7cc1c41334c912ada56cc93d742c8326f987b44e246cdc9f825f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/CHANGES_FROM_V9.md",
+      "bytes": 1069,
+      "sha256": "1480c1c0d1d3df95ca39bc3acc44a4fa8028aa0e082145802261ba4b0ea70afc",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_1.pt",
+      "bytes": 6045,
+      "sha256": "99155750553a8e2b237783b553a8a5a74feca0aacb4682dee7829b07ad2ebff0",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_10.pt",
+      "bytes": 6247,
+      "sha256": "0d7d03de612d69454209b8f8629896e08f3cde7530a92d9a3835f824339bcede",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_11.pt",
+      "bytes": 6247,
+      "sha256": "df36f7f9e8cc00cb93e73fc2dc2b53ec1bb5b1c5c0187a55edc6d026b3e78d86",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_12.pt",
+      "bytes": 6247,
+      "sha256": "377709a8abd348fb8a61b42ccb2276ea026b64cb9844b0107640dc62c88c4ade",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_2.pt",
+      "bytes": 6045,
+      "sha256": "18adaa4ce9c42cfa9c9ec4567403693c8575e520fadd549be6837b07a55f0169",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_3.pt",
+      "bytes": 6045,
+      "sha256": "847263977dae89276d8a0a22c65eaa2dc04965f782ad5f133c766a5273f3b300",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_4.pt",
+      "bytes": 6045,
+      "sha256": "ff88be87623a7cc20cceeabd5cb6160ba387ba1dcd87b83773737930820e8a7f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_5.pt",
+      "bytes": 6045,
+      "sha256": "bc5da0f22eb44db15b6586811b4dbe278b8c9b95f7bde4788d64f0cfccf6320d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_6.pt",
+      "bytes": 6045,
+      "sha256": "7c822c30e6eef501e7832c221df7f1f9401e8904c7c50604c28c711e25512e63",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_7.pt",
+      "bytes": 6045,
+      "sha256": "ee84be8628699f718df28ac7d064180d557286f11d808acd2b8715d3b267f880",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_8.pt",
+      "bytes": 6045,
+      "sha256": "9a91d294caa7c58d094db91fd5d3645b3ed909d77a236ae9c0f2750f04c15d8d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/cycle_9.pt",
+      "bytes": 6045,
+      "sha256": "5721297ca3b0476a735583b188d3ea70f6aa18dc97c37523a9e036a53cedf9ef",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/initial.pt",
+      "bytes": 6045,
+      "sha256": "80a216262b783f2c872e33c8a3700efb40aabe03b30111c3dbf514519ad3180d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_1.pt",
+      "bytes": 30799,
+      "sha256": "3701ea021bcb0de8d315a7b18e26f68b799043abb492c380a146d8445d16a5a5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_10.pt",
+      "bytes": 30965,
+      "sha256": "afd14a2e995cddded426a396c7df56faf732fad9b7bbfb0bc11ba4b6b55f03cd",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_11.pt",
+      "bytes": 30965,
+      "sha256": "b17b81112795dbe0d4265547040d6f9b1555415af5e406bf055d9983db92e0cd",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_12.pt",
+      "bytes": 30965,
+      "sha256": "9db7a6f51187c89f12c49e1f7a2e06f0fb138749ac9c8a4dbfb0fef07ebcf858",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_2.pt",
+      "bytes": 30799,
+      "sha256": "14d45b8ed46ef13fc7edbead0a29e0fe0cffdf0cc9d24bbe1787301a82afbd0e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_3.pt",
+      "bytes": 30799,
+      "sha256": "448a89d01e7b048cff7d19ae9421c5a6ed0b7f05665264267abff67303eb5236",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_4.pt",
+      "bytes": 30799,
+      "sha256": "fbc5bbf859d2e23da57f77a1d09fee1c192439ccd8059b5a6845ad670b614960",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_5.pt",
+      "bytes": 30799,
+      "sha256": "f849f7024e9e5a3afdad949c790795576bd781b6e19fad6ce6017baf6d0dea38",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_6.pt",
+      "bytes": 30799,
+      "sha256": "fe5f5871fa19808ff479ea7daafb374eec3e8c64b32c805dd09bb20f3232bce2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_7.pt",
+      "bytes": 30927,
+      "sha256": "a0dc2b6c9806d4137d9ad39c4431624572007cc5647f55c2438eec78ea1d2c61",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_8.pt",
+      "bytes": 30927,
+      "sha256": "a5bdd535703e3b6ce0cc0a83cfeb5ac4ae0b22667bad414abf14673ca19f0e6b",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/trainer_9.pt",
+      "bytes": 30927,
+      "sha256": "e486fba3ea650cf9539ffd00e5e86be1c7dc1d69ad985b2033237836137364e9",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/checkpoints/v12_converged.pt",
+      "bytes": 6247,
+      "sha256": "377709a8abd348fb8a61b42ccb2276ea026b64cb9844b0107640dc62c88c4ade",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/data/INPUT_ROLES.json",
+      "bytes": 399,
+      "sha256": "04b6d2a4a24ff973f2f21dab6dd4264425b32cafb9adff01c175f29aa034ebc1",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/ablations/CHANGES.md",
+      "bytes": 304,
+      "sha256": "89959b66e6435164365e55f065bbb3b43a73338b23488910b3048f0588ed3d5d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/ablations/dual/SOURCE_MANIFEST.json",
+      "bytes": 48095,
+      "sha256": "f2db8590e676691b6e0cccb0af668f01676e0f409802659e01e5e966444c9271",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/ablations/FILES.md",
+      "bytes": 461,
+      "sha256": "92761ce7f49ad4da2e62309c007c06068d1d6b8e6e707758aa5ef2df68ec1706",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/ablations/PROTOCOL.md",
+      "bytes": 1537,
+      "sha256": "fdaa6584983be06cb40ec8b83a67ec0680b4ff6545595325630d08a342b86aad",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/ablations/SMOKE.json",
+      "bytes": 10943,
+      "sha256": "96bace18e03751f1a871a507addd3030ab0556dbcfca6a2ef87d032115aec491",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/ablations/SOURCE_MANIFEST.json",
+      "bytes": 47592,
+      "sha256": "ae850c9d09f20a468513490cea2c9555b1c2b04bf93ff8881e58cffc8c75088a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/CHANGES.md",
+      "bytes": 473,
+      "sha256": "f0dd5f285f8ae4a4a647bae7f1c50c316fdbe136555de5dbeb0f02bb7c90441b",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/COMPLETE.json",
+      "bytes": 737,
+      "sha256": "b4030c4755c29a7ff457c6629872f4f28d878a249c813769fddde9fac41f735e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/FILES.md",
+      "bytes": 412,
+      "sha256": "d5181baa3a55889df3e111d717607f7180b8b8b14a8f95dd6b7a9046d4a3764d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/PERFORMANCE_CALIBRATION.json",
+      "bytes": 2296,
+      "sha256": "ec5b780f78fbea3d872767aecadc5f4a94637aacaf82dfbc06772faae24a9764",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/plan.json",
+      "bytes": 4258,
+      "sha256": "ac91ce3527107d4ef1982adff5a762c9be61b1b205a48d0ebf7e7bd760543488",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/PROTOCOL.md",
+      "bytes": 2163,
+      "sha256": "1814a8da0c8d30c106babc052aabc31733c3cb5a27db3d0f143faee03683b840",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/REUSE_MANIFEST.json",
+      "bytes": 31538,
+      "sha256": "6be4a8dd9b9008bfbc1d154eead19cb951b5aedaed3029d5ffadbb0f06225c7a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/RUNTIME_SELECTION.json",
+      "bytes": 180,
+      "sha256": "53ead7c01750ab4b7d0e8044c0770ace1e6e79d46c25542ab476f0a79e4b5afc",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/SMOKE.json",
+      "bytes": 3236,
+      "sha256": "956f2ee328006ba1846a2fbe910dbd7cd125e1ccac99c1d50da77659fbc7a301",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/SOURCE_MANIFEST.json",
+      "bytes": 50020,
+      "sha256": "3cb25e9b37c535c8f046117c84648a0f9dac7b31763639f2f2bbc04f3f17ec0c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/benchmark/V12_REFERENCE_PARITY.json",
+      "bytes": 595,
+      "sha256": "ebd02826da57f3ccaa98f3fc31497fb464ab65283b53e26fcf3eee52a2a3a0b1",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/CHANGES.md",
+      "bytes": 512,
+      "sha256": "6465830b97eec863d7f62718b8913370c421348ae48615dbdae80bed0fbd678c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/COMPLETE.json",
+      "bytes": 136,
+      "sha256": "2d27f8c0be3c5e0fae255fb91b20dbc1fe43b15b09147d530397d57d065ca3c6",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/FILES.md",
+      "bytes": 1029,
+      "sha256": "00bcfd9cc8d4fc3df920da15d31daaf84e7694db51727934dfb903808adb822e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/GRAIN_DIAGNOSIS.json",
+      "bytes": 25548,
+      "sha256": "6521de0954c2e830d591f747160d44861aae4022ea375bc7b207d7a7e2d96714",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/plan.json",
+      "bytes": 951,
+      "sha256": "28356153ffff0b013b228dbd0aea252731d8a482dbf413ce3d77b4f7a28dc078",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/PROTOCOL.md",
+      "bytes": 2777,
+      "sha256": "6f24723ce2649fbd4698ae0bdd16f3857ca6dc302d6982fbc52adaf37ec968dd",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/recovery/COMPLETE.json",
+      "bytes": 111,
+      "sha256": "f5014a4daa4e84c75dd2026c6a58b29a83c687a2a8ab94d055f115af6e6e2544",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/recovery/CONTINUATION_MANIFEST.json",
+      "bytes": 932,
+      "sha256": "db575573948458c786c31550f67d1ccd0993c80fec5d21aa479a7683026f3c00",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/recovery/REPLAY_DIAGNOSIS.json",
+      "bytes": 868,
+      "sha256": "a5fd35d1e0791704112611b725edd8319181565aafae447ab7c0e58022a31e41",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/recovery/TRAINING_RESUMPTION.json",
+      "bytes": 249,
+      "sha256": "5b672eb3f82f627d5fe705108266ec916659dfc0c35a570ab7214d37aea84002",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/SMOKE.json",
+      "bytes": 4826,
+      "sha256": "1538dbfe08c92f95c2f49fc40a17916d9e1ba77969aea631e663d3caa7400a04",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/SMOKE_EXECUTION_SOURCE_MANIFEST.json",
+      "bytes": 3327,
+      "sha256": "b2a4aebc3cd4101d6a7fad5a07a33ec49d4b7f257860aec3f0a7e1964cfd74e1",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/SOURCE_MANIFEST.json",
+      "bytes": 4012,
+      "sha256": "97df965419a23ba37f7b8b30051b96ee23281b6f317df5b80143588514178854",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/TRAIN_SELECTION.json",
+      "bytes": 1319,
+      "sha256": "7da363a49552ed4df6b130def2b414ef5c348f66b1e6904b0523c6b4c503998b",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/TRAINING_COMPLETE.json",
+      "bytes": 49503,
+      "sha256": "ab853f30d8750b093dd1b226755ef6e0a51810fb2621c4aa7b31cb230cd3ca52",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/evidence/training/training_history.json",
+      "bytes": 45530,
+      "sha256": "b73ddc8f848e82e828114ba7e8de38a6ebc32d57356cb7f27741c8cb2bb04cf5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/FREEZE_DECLARATION.json",
+      "bytes": 3338,
+      "sha256": "77924c9e80a108180850e8d9b64011399832c0cd5c0f76c2abbacf462e4f1030",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/README.md",
+      "bytes": 1124,
+      "sha256": "4c1ac48b195c199bb00879723c5828df13efbb85f76ca10dfc0ab1f7df7bef8a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/ablation_smoke/technical.jsonl.gz",
+      "bytes": 50296,
+      "sha256": "de84c43b45abfc2215370e4d8bdb38e5b88967806f112213e7c7e35450bbf730",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261104.jsonl.gz",
+      "bytes": 3989185,
+      "sha256": "fafcd840ab58d7392d1ab0b90a5d38c827e24c96a20b5294e6c7f339be2ece5e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261105.jsonl.gz",
+      "bytes": 3971529,
+      "sha256": "c9f4d30b01e1038d88ec70a65fe206be9172b68a3412867045414821253d2fb5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261106.jsonl.gz",
+      "bytes": 4046126,
+      "sha256": "81028359ef329e1d151dfc2b26f011f94a2a27b82c1c02a86bb4ebdaf938c4d3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261107.jsonl.gz",
+      "bytes": 3980630,
+      "sha256": "55de0e3bd614e0999f08445db541fb3ed04f7027aaa2b0ffdd7f89eb93be68b5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261108.jsonl.gz",
+      "bytes": 3977974,
+      "sha256": "b53622eb4ef2aac9241f5bc65fd5c8b6b9eaf1fa631dd171004a84ce5511e5fa",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261109.jsonl.gz",
+      "bytes": 3980592,
+      "sha256": "7a1db6daa1ad6702f9e7f45113b289550bee54c91695727b5e8dd0271ad09578",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261110.jsonl.gz",
+      "bytes": 3948237,
+      "sha256": "797026206556fa7ec6c1cb52c0aae37fad519cf67bc0ff6fde34973080de8934",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261111.jsonl.gz",
+      "bytes": 3883716,
+      "sha256": "a55f5e85968eff1275347904ed68d4b19b26afb5c15a941605f80da467664bef",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261112.jsonl.gz",
+      "bytes": 3757429,
+      "sha256": "c4c99a3db6b74245004ec4012692473256a738dac09d7b276cc52ca92de668c0",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261113.jsonl.gz",
+      "bytes": 3777827,
+      "sha256": "030a5fc90363c847ce6f6d38c83063fdc93209dba1eb79f82f53718aac9223c4",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261114.jsonl.gz",
+      "bytes": 3788260,
+      "sha256": "26edf7bf5a871870058f0abe2ead9ab7ea63007584909948faa93e1acd710d6f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261115.jsonl.gz",
+      "bytes": 3889778,
+      "sha256": "8c97ac55b88525dc2622ff9a0ad56b8f8634c57d9bb84ad2cb285e4b3569b5cf",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261116.jsonl.gz",
+      "bytes": 3677688,
+      "sha256": "c493747a7ec8a5ee2043079e7a568f88ce22f9f4a6cfbe0b68182b20ec50ca52",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261117.jsonl.gz",
+      "bytes": 3806051,
+      "sha256": "53c9f44f8f065ae5cbde419ba731c46adb7e40c9525a638b786cc3911602f9cb",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261118.jsonl.gz",
+      "bytes": 3969485,
+      "sha256": "301f85ad99eee05c8dfb060aba8294e3a22a0d9e39265decfc3033efb1b06a18",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261119.jsonl.gz",
+      "bytes": 3955152,
+      "sha256": "136596dbd8a5561ab0070d6b804dd6bf9d830a57ef6c95fe42f2a53ac02fb3fa",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261120.jsonl.gz",
+      "bytes": 3825296,
+      "sha256": "fe516264da68aeea6591d7c11cd1bdad9716b47b16048be7e3c0dbdad9a30a7d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261121.jsonl.gz",
+      "bytes": 3942553,
+      "sha256": "c1446a1e0fb951db63f1e109af11e3aad96b8635f72ed4857a9079ddc263a2e0",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261122.jsonl.gz",
+      "bytes": 3980837,
+      "sha256": "f68bead808c9d30fc83753c94151f20a93eefae4b8d64b6a837f47944b03e0b1",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/benchmark_45x20/20261123.jsonl.gz",
+      "bytes": 3941607,
+      "sha256": "50eca2870b2d6fa8bbba749a324ab7378b877590038619f373ed4907b105089a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/development_9x3/v12_c4.jsonl.gz",
+      "bytes": 1123448,
+      "sha256": "dd475b057037ade1a2c1374c33858429ecd3eddc4b7747e2de83f4467dadb9a6",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/results/development_9x3/v12_conv.jsonl.gz",
+      "bytes": 1088243,
+      "sha256": "025d701eb187e8ace91e3b33faf6327191b91d46412183610616b759f0b2dbf8",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/RESULTS.md",
+      "bytes": 1705,
+      "sha256": "ba73d7a38c7c09447bfa6275ccecbf6d2cef895811b62cfd3a7546b2d253ec72",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/coordinator.py",
+      "bytes": 5413,
+      "sha256": "ced4a90e8eab3a8c941574140ed8cdbae4db05866c48876445bef89a8d355523",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/engineering/dual/dispatch.py",
+      "bytes": 4304,
+      "sha256": "8fc7680da236677e68641b7f1edde5ac91af0361260d74f4cbe0f5f204ae7012",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/engineering/dual/evaluate_case.py",
+      "bytes": 35495,
+      "sha256": "c547bfd4557045202f81a95d7e4c185bfad1cc705962f96986ec9f7f3c53e4c3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/aligned_cpu.py",
+      "bytes": 7046,
+      "sha256": "274c8565433e9f3c94192212b239ad8fc5ae2ae060515ca2e807bb9cf619e7ed",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/audit.py",
+      "bytes": 2603,
+      "sha256": "238d729ccc3e2ff51767e4c5fa99202cd229ff42844b195ad0bbd2cbef1196e7",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/evaluate_case.py",
+      "bytes": 35386,
+      "sha256": "6ed717228a62ac908eb3b269561dd07ede239cfe220e0f6cadf29c84c825038e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/metrics.py",
+      "bytes": 11919,
+      "sha256": "07bce3f1c6b007dd36edb90bb813e4f2f8b111669bc3107d277eefc9a72752c3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/network.py",
+      "bytes": 2119,
+      "sha256": "aa4e35dc6d33392f94145829985bfa007f4edec4fd6744868e7676b4b8e0cdb2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/opportunity.py",
+      "bytes": 2620,
+      "sha256": "3f9633c7b07e3740893fab1c3f6feed3318bbe6e8496ed59e57ea45f899910d5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/reports.py",
+      "bytes": 5576,
+      "sha256": "d96bd1d5e9968b89885edc9f3985b5e147f6bdf5509d4e9b0ffe5b683c05fd5f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/session_contract.py",
+      "bytes": 3447,
+      "sha256": "3e2873333ca2bcb956219975cc7c28ee5999a6c37ec4cb545d62c18c3b306443",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/smoke.py",
+      "bytes": 1885,
+      "sha256": "1099a3c5d1b945a3094806b35aef61507f404647c6abd65aa2d1b2167887aa31",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/v9_policy.py",
+      "bytes": 4672,
+      "sha256": "0c55cca9e631e3b86bbeb894c285c0011d04123c8082ad3de487cc970a8a4347",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/repo/variants.py",
+      "bytes": 430,
+      "sha256": "47acffcd7ff02f8eafed333f8fab30bfc7c8bfc360c536decff8c30e138f715d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/ablations/trigger_smoke.py",
+      "bytes": 1266,
+      "sha256": "22c77600515521e81bc1fedc777ecdacf305853be56ae48c5a657836bd94108f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/coordinator.py",
+      "bytes": 6934,
+      "sha256": "3df141f4cba86ccb0fb96ad877af0ce1e6f95f80ae38b2c327872d9e9eb6246a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/classical_audit_lock_20261109/coordinator_resume.py",
+      "bytes": 6587,
+      "sha256": "e995df0ae739913cde7653a7edb63ba1f118a6bb772ef96d20b9c071c9adba5c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/classical_audit_lock_20261109/launch_once.py",
+      "bytes": 1232,
+      "sha256": "6570c4f3c773f23ed1dfbc0a20ba3bf416f43b984291b0c18809db02ab1859b2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/classical_audit_lock_20261109/prepare.py",
+      "bytes": 1795,
+      "sha256": "2416e8f4dcf3463b6e6cd3b6a54550c178c5584e96936be1996de3ac1d7ede86",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/classical_resume_20261109/coordinator_resume.py",
+      "bytes": 6029,
+      "sha256": "ddf709de34e44c092b1a6520ebf50326b35f8640d0218ae8909a04269f3d7ce2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/classical_resume_20261109/launch_once.py",
+      "bytes": 1232,
+      "sha256": "6570c4f3c773f23ed1dfbc0a20ba3bf416f43b984291b0c18809db02ab1859b2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/classical_resume_20261109/prepare.py",
+      "bytes": 2737,
+      "sha256": "f7bd793b320ffb02f5675d1f150834d52846ca4bd4fd6f08968435b132dab2da",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/neural_first_20261108/coordinator_neural_first.py",
+      "bytes": 7809,
+      "sha256": "0b32683133d8506b677a2c684e85fda669991b5b98078ac81f0051036c7a038c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/neural_first_20261108/drain_once.py",
+      "bytes": 3559,
+      "sha256": "72a142d15aced61ea6ccf43d2d59b0b86d1d793ec15e0808f95bef7d1ca96f0a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/neural_first_20261108/launch_once.py",
+      "bytes": 1244,
+      "sha256": "e0ae817e9abd2bb59e2380811140fbaecff420f01b01193aebb15bbf2dfd5da5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/neural_no_console_20261108/coordinator_neural_first.py",
+      "bytes": 8071,
+      "sha256": "9956a67bf6692c3755322000ef845bb40e8646aa05139a7fa500ff48bbfd6fcc",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/neural_no_console_20261108/drain_once.py",
+      "bytes": 3705,
+      "sha256": "914b7219ac4d1e201e58b3a794226ff55604ad16fb00ef73d0ff7019829cb394",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/engineering/neural_no_console_20261108/launch_once.py",
+      "bytes": 1244,
+      "sha256": "e886128e70a4f2c5e048b184fd2d14171ed7e78bc425f5230e14ea457dbbc21a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/launch_formal.py",
+      "bytes": 1165,
+      "sha256": "c25b3cf12cae6f429d9ae62d925bcae258cea96d3907bbcad9333552dad7f970",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/monitor.py",
+      "bytes": 6088,
+      "sha256": "9ff0a480c09814419809a977618511fa4c752840b9f01cd8f4c6100cf579839a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/preflight.py",
+      "bytes": 2621,
+      "sha256": "36ed573397cef419797354e5b51081fe9a47733bd251f6b05d5d49a2e627ad19",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/aligned_cpu.py",
+      "bytes": 6689,
+      "sha256": "7f84778c6dfd879cf420d791c01d7619f1ddae16e3dfd711236d7d148b06f8df",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/audit.py",
+      "bytes": 2592,
+      "sha256": "58af558dd2547e3c23b83f5f0f5cedf9e6867ea71e53bf6accf9216ee618dc74",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/evaluate_case.py",
+      "bytes": 36319,
+      "sha256": "1c55e9d2008b147b859607f703ed87331afbaf72d956f4a80a49e22937a8c01f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/evaluate_v12.py",
+      "bytes": 34833,
+      "sha256": "621a2b536d44d9ee7d55c649f68a2925d80a3c3d002dcf4aa58d42875c32d24e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/lean_worker.py",
+      "bytes": 2203,
+      "sha256": "cbb8eb314ebb1a964b4f1423dc44491ef07693989ff4a09f8630e68dcc63b8df",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/network.py",
+      "bytes": 2119,
+      "sha256": "aa4e35dc6d33392f94145829985bfa007f4edec4fd6744868e7676b4b8e0cdb2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/opportunity.py",
+      "bytes": 2620,
+      "sha256": "3f9633c7b07e3740893fab1c3f6feed3318bbe6e8496ed59e57ea45f899910d5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/priority_reports.py",
+      "bytes": 5568,
+      "sha256": "3b45bbab704d71d1969d5faf3094cc22f0b91668e192d0ffe4e37e668019db25",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/reports.py",
+      "bytes": 11919,
+      "sha256": "07bce3f1c6b007dd36edb90bb813e4f2f8b111669bc3107d277eefc9a72752c3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/runner.py",
+      "bytes": 7704,
+      "sha256": "e674bf22b91e4d542513669ced9200e74b78fd3dae39c8d83204b1803bb0bcbe",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/session_contract.py",
+      "bytes": 3447,
+      "sha256": "3e2873333ca2bcb956219975cc7c28ee5999a6c37ec4cb545d62c18c3b306443",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/smoke.py",
+      "bytes": 5541,
+      "sha256": "143eb111c358a425053c2642928cd49990d537cabdb9bd5b918137366f695cc0",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/smoke_reports.py",
+      "bytes": 2649,
+      "sha256": "c09680332b5fcc2ff0149bd2538eaa23f83af0112ba911ff3e5007ee7168f165",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/v9_policy.py",
+      "bytes": 4672,
+      "sha256": "0c55cca9e631e3b86bbeb894c285c0011d04123c8082ad3de487cc970a8a4347",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/vnd_moves.py",
+      "bytes": 2698,
+      "sha256": "a8e04bdaa7a165556adad84a672d41237eb78f55e303abbb9f199a9c8ed16ba6",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/benchmark/repo/vnd_runtime.py",
+      "bytes": 4786,
+      "sha256": "1f4312598ceba78f1b93e03528bdcc992445c1129f2642dcd79d1882e7f0673e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/inherited/probe.py",
+      "bytes": 14307,
+      "sha256": "8f2b2d2a3c94969ad35cdb42eb7875ad6b9b72855aa5c798ac388cc547ee59b6",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/coordinator.py",
+      "bytes": 6955,
+      "sha256": "02aba8ad569b1eb04cb8c4a84acc54574056dca30d18ef174d8804acb46cac62",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/recovery/resume_after_logprob_tolerance.py",
+      "bytes": 11851,
+      "sha256": "0b6401c46ab8d77817369ef403f8e5e43d467cc897b0fcd00c9313424222470d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/aligned_cpu.py",
+      "bytes": 6689,
+      "sha256": "7f84778c6dfd879cf420d791c01d7619f1ddae16e3dfd711236d7d148b06f8df",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/check_core.py",
+      "bytes": 5747,
+      "sha256": "895aa2960d36f17baa41249565f3bc58f1d4dc9a1e106f2ad10e6d0849a988bc",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/continuity.py",
+      "bytes": 499,
+      "sha256": "f02b932bbe19cf35c0e4f1b68c1e0474ef5a491259358c321eb9bd63fd740124",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/data_contract.py",
+      "bytes": 434,
+      "sha256": "83352e9f459485d754a53c03b36a3fc3f76ffdc50c5f911d8861e237338c4ea0",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/evaluate_case.py",
+      "bytes": 34838,
+      "sha256": "ea7b1e5b514bff8bd29fc2828be3571822485746f256a3387eb7d5ec07696ef5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/gate_ppo.py",
+      "bytes": 5605,
+      "sha256": "4b4d6347cc133c8585d0fcce189d053d214c5b4d2748202ceda6a9c7fe3685c3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/grain_diagnosis.py",
+      "bytes": 5140,
+      "sha256": "0ca23b0d1626129fc6ce50ed04329f59d70ec4c760f79a3875da5662f1e90780",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/network.py",
+      "bytes": 2119,
+      "sha256": "aa4e35dc6d33392f94145829985bfa007f4edec4fd6744868e7676b4b8e0cdb2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/opportunity.py",
+      "bytes": 2620,
+      "sha256": "3f9633c7b07e3740893fab1c3f6feed3318bbe6e8496ed59e57ea45f899910d5",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/reports.py",
+      "bytes": 5974,
+      "sha256": "b9dadd35dd354a6f7882b8daa5c83c44f861d53f2c544a51c0b981b760e230eb",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/runner.py",
+      "bytes": 1743,
+      "sha256": "7b1d2febd9dae917caa16ebafe8acd5f6c1ef89fdc5e6909f43b6f8de5f5b7b7",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/session_contract.py",
+      "bytes": 3447,
+      "sha256": "3e2873333ca2bcb956219975cc7c28ee5999a6c37ec4cb545d62c18c3b306443",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/smoke.py",
+      "bytes": 5083,
+      "sha256": "037770d40d48786cecfa474eaa5cfc97f4ee435fe51f1272e397693b8ceab558",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/source/training/repo/v9_policy.py",
+      "bytes": 4672,
+      "sha256": "0c55cca9e631e3b86bbeb894c285c0011d04123c8082ad3de487cc970a8a4347",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/ref_panel.pt",
+      "bytes": 834617,
+      "sha256": "2f51472a50f68c1e2be613a9f1665441258b5935af56a9054d3842242da1923f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle1/N150/session_rollout.pt.gz",
+      "bytes": 4145173,
+      "sha256": "4c4532e7d3607d1eb81f73b328b4d0c0d06b5da22b3bad17aabcbd0b70df6403",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle1/N250/session_rollout.pt.gz",
+      "bytes": 2147089,
+      "sha256": "972356ef2535ff8d81a13923dca4d27f212c02a5b18a35dcb0e00b91cc6ec9b2",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle1/N50/session_rollout.pt.gz",
+      "bytes": 6194520,
+      "sha256": "a53f747c9d7240960f7387b0798ba2cc4634e7993c1bbb8eaef97452db28915c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle10/N150/session_rollout.pt.gz",
+      "bytes": 2811793,
+      "sha256": "96a157aeb8aced7c0a0146ba65292e27d2bb97c8fd4d0bae272f7bf6ebd52cb9",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle10/N250/session_rollout.pt.gz",
+      "bytes": 2824406,
+      "sha256": "e7949d06e4d9ea25e8d6b2d61091c8d89a2e576d27e9d972ed19f2f2133084bc",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle10/N50/session_rollout.pt.gz",
+      "bytes": 4488161,
+      "sha256": "e31196cd701b8760702d57ea0bc459e271852d6f4d7cab421911c2adb875fee6",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle11/N150/session_rollout.pt.gz",
+      "bytes": 4810226,
+      "sha256": "bdaaf92830015e173e5d4c448db5a6c0cf9f4df3b709bf8f706af87879e9a164",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle11/N250/session_rollout.pt.gz",
+      "bytes": 2911399,
+      "sha256": "cbbc8d01266f99a1c05b63f26745d0dac78d3f6938b3bdf84094d1bdd78eebf3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle11/N50/session_rollout.pt.gz",
+      "bytes": 5105676,
+      "sha256": "18a91dd304bfcfe51a38e7d62c3c74af0cd3158faf32e9e3d1037516a2497a32",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle12/N150/session_rollout.pt.gz",
+      "bytes": 3111265,
+      "sha256": "a2324fc270d27bc5b16efc16220fde52e456c2552dcb3ccd61e3e1d2c2bf1b20",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle12/N250/session_rollout.pt.gz",
+      "bytes": 3086322,
+      "sha256": "a7405f3d8464abea6aaa7f9c28bb2d73bf8d302c6ccd4793435d7eab6d95b819",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle12/N50/session_rollout.pt.gz",
+      "bytes": 6984657,
+      "sha256": "48f54637afa427761d5946c598132b321e2b7b17de8275856d3030a068793888",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle2/N150/session_rollout.pt.gz",
+      "bytes": 3422035,
+      "sha256": "58bc9cfd48d471895b20a2d8012fb0450493a2f3c43f814d40d1cb0d6235020c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle2/N250/session_rollout.pt.gz",
+      "bytes": 2353135,
+      "sha256": "e338e1ee4cf42e0bbefe3276c373734a936f6e6407155c7dc3f7cd857cc706b3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle2/N50/session_rollout.pt.gz",
+      "bytes": 4850700,
+      "sha256": "ff1a70e10a5cd8a1f84c755e898d343d3525dae181004204fa32c1dec86d538a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle3/N150/session_rollout.pt.gz",
+      "bytes": 2983182,
+      "sha256": "87a2552e2deb439fd489cd984ca3939ac0645c461b2953cec829834d8a970189",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle3/N250/session_rollout.pt.gz",
+      "bytes": 2568486,
+      "sha256": "d239f04dcf64e8e119d97b322c7d311cf2e5d747d34556437e27d09914a82628",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle3/N50/session_rollout.pt.gz",
+      "bytes": 6034125,
+      "sha256": "fb59f6b662ea3b59a0a83b3693111f1087e330dac6c17d694fec83b3b8764185",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle4/N150/session_rollout.pt.gz",
+      "bytes": 2738012,
+      "sha256": "30ac384553818bce5a0e69aac83d3bc2e84ac0941a6b23051717bd5e4b4c4493",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle4/N250/session_rollout.pt.gz",
+      "bytes": 2480774,
+      "sha256": "2299083cb59e09d3cf5b2ea0e5e06a233d6ad15d442c2a016ef9d91bcfeb41ce",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle4/N50/session_rollout.pt.gz",
+      "bytes": 10333094,
+      "sha256": "fe5346b13bc288c316417193bf2526ebac121d6b3441eb1dcb6c103f5c2d252a",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle5/N150/session_rollout.pt.gz",
+      "bytes": 3579701,
+      "sha256": "7dd65ddece26945363d8d32b2770f649cd3a562389bd8b800076d35e57197b2f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle5/N250/session_rollout.pt.gz",
+      "bytes": 1760352,
+      "sha256": "f974a778859278d6db5c27cc0dae2747a3190954d4934c2dfa6da3e6ca1c3466",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle5/N50/session_rollout.pt.gz",
+      "bytes": 9979555,
+      "sha256": "4d16035c8b54b52a738c55082c4b4e06e80dcb1619bf4b8aa2fe2b948abde0be",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle6/N150/session_rollout.pt.gz",
+      "bytes": 3243362,
+      "sha256": "57d61387af6fb333283666b442299ff1bc363ae50e8f7d25661e0c4b61afb4d8",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle6/N250/session_rollout.pt.gz",
+      "bytes": 3140863,
+      "sha256": "e49b1104a7d92c5357995e1dfcb1c42a01618404852bcbaec5672d37c662e54c",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle6/N50/session_rollout.pt.gz",
+      "bytes": 6364444,
+      "sha256": "2565c4007f8d725a0f59bd3080f902618af621a8d72934b771952d238d53cda6",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle7/N150/session_rollout.pt.gz",
+      "bytes": 3680632,
+      "sha256": "096dd8f138025e5cd91b35e1c3900a3f3ba06d9da4dba0ff2f6d5a5620a874a0",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle7/N250/session_rollout.pt.gz",
+      "bytes": 2170753,
+      "sha256": "f0f2dd82fa8f67f5f28efad3b70eea4e7ac3fe856975d19567acdba68be3e836",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle7/N50/session_rollout.pt.gz",
+      "bytes": 4868849,
+      "sha256": "7bedec8709c4c0a7068f1e4eb57551566b6de96d1a87d8ac1eff791e1fd116a3",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle8/N150/session_rollout.pt.gz",
+      "bytes": 3028571,
+      "sha256": "80386fa64668c757c7591fdaf12aa3423ee7b2e26815153d99ce8a5c3a14b28f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle8/N250/session_rollout.pt.gz",
+      "bytes": 2508029,
+      "sha256": "617c0d0f85e0b1e9a3dffb8a793a4c2c5685d3b0ca0a1f4c3219f3232da71601",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle8/N50/session_rollout.pt.gz",
+      "bytes": 4795216,
+      "sha256": "ede18d5d79cc151d1b28796abadf9d9ccf5e5669bd33d3f8c882a07b2437f80f",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle9/N150/session_rollout.pt.gz",
+      "bytes": 4571029,
+      "sha256": "a9a29ba96f6a9ea1b5880a06fe3f6b1a2b3da21c881b51157dffc9349ebf002d",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle9/N250/session_rollout.pt.gz",
+      "bytes": 1840830,
+      "sha256": "d0aa191f691cba04bb076f64d1028fb642d16cd32e197fdc88346b4cdeddc77e",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/training/rollouts/cycle9/N50/session_rollout.pt.gz",
+      "bytes": 4818519,
+      "sha256": "662a4107c73d5541db513e677f214e6702df033b0fe89ddf12291104d40ca1d9",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
+    },
+    {
+      "path": "versions/sa5_v12_frozen_20261110/TRAINING.md",
+      "bytes": 1390,
+      "sha256": "7fd0ca51293ef95133c47ea2350d3aedc7e459dda0014325dd5bbc659a8d5118",
+      "source": "V12 release package; source locks and per-result provenance under version directory"
     }
   ],
   "raw_logs_note": "V4/V4.3 small cohorts included in gzip. V5 large raw action logs remain local; CSV metrics and audit receipts included. No unfinished ALNS-Tuned supplement is published.",
-  "latest_addition": "sa5_v9_frozen_20261106"
+  "latest_addition": "sa5_v12_frozen_20261110"
 }

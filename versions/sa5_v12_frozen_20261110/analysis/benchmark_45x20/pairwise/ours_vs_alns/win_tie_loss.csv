@@ -1,0 +1,17 @@
+﻿reference,scope,a,b,metric,iids,wins,ties,losses
+pairwise,all,ours_v12,alns,hv,45,35,0,10
+pairwise,all,ours_v12,alns,igd_plus,45,36,0,9
+pairwise,50,ours_v12,alns,hv,15,9,0,6
+pairwise,50,ours_v12,alns,igd_plus,15,9,0,6
+pairwise,150,ours_v12,alns,hv,15,14,0,1
+pairwise,150,ours_v12,alns,igd_plus,15,15,0,0
+pairwise,250,ours_v12,alns,hv,15,12,0,3
+pairwise,250,ours_v12,alns,igd_plus,15,12,0,3
+three_way,all,ours_v12,alns,hv,45,35,0,10
+three_way,all,ours_v12,alns,igd_plus,45,36,0,9
+three_way,50,ours_v12,alns,hv,15,9,0,6
+three_way,50,ours_v12,alns,igd_plus,15,9,0,6
+three_way,150,ours_v12,alns,hv,15,14,0,1
+three_way,150,ours_v12,alns,igd_plus,15,15,0,0
+three_way,250,ours_v12,alns,hv,15,12,0,3
+three_way,250,ours_v12,alns,igd_plus,15,12,0,3

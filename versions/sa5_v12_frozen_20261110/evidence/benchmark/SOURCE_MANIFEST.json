@@ -1,0 +1,808 @@
+{
+  "files": [
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\coordinator.py",
+      "sha256": "3df141f4cba86ccb0fb96ad877af0ce1e6f95f80ae38b2c327872d9e9eb6246a"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\launch_formal.py",
+      "sha256": "c25b3cf12cae6f429d9ae62d925bcae258cea96d3907bbcad9333552dad7f970"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\monitor.py",
+      "sha256": "9ff0a480c09814419809a977618511fa4c752840b9f01cd8f4c6100cf579839a"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\preflight.py",
+      "sha256": "36ed573397cef419797354e5b51081fe9a47733bd251f6b05d5d49a2e627ad19"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\plan.json",
+      "sha256": "ac91ce3527107d4ef1982adff5a762c9be61b1b205a48d0ebf7e7bd760543488"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\PROTOCOL.md",
+      "sha256": "1814a8da0c8d30c106babc052aabc31733c3cb5a27db3d0f143faee03683b840"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\aligned_cpu.py",
+      "sha256": "7f84778c6dfd879cf420d791c01d7619f1ddae16e3dfd711236d7d148b06f8df"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\audit.py",
+      "sha256": "58af558dd2547e3c23b83f5f0f5cedf9e6867ea71e53bf6accf9216ee618dc74"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\evaluate_case.py",
+      "sha256": "1c55e9d2008b147b859607f703ed87331afbaf72d956f4a80a49e22937a8c01f"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\evaluate_v12.py",
+      "sha256": "621a2b536d44d9ee7d55c649f68a2925d80a3c3d002dcf4aa58d42875c32d24e"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\lean_worker.py",
+      "sha256": "cbb8eb314ebb1a964b4f1423dc44491ef07693989ff4a09f8630e68dcc63b8df"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\network.py",
+      "sha256": "aa4e35dc6d33392f94145829985bfa007f4edec4fd6744868e7676b4b8e0cdb2"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\opportunity.py",
+      "sha256": "3f9633c7b07e3740893fab1c3f6feed3318bbe6e8496ed59e57ea45f899910d5"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\priority_reports.py",
+      "sha256": "3b45bbab704d71d1969d5faf3094cc22f0b91668e192d0ffe4e37e668019db25"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\reports.py",
+      "sha256": "07bce3f1c6b007dd36edb90bb813e4f2f8b111669bc3107d277eefc9a72752c3"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\runner.py",
+      "sha256": "e674bf22b91e4d542513669ced9200e74b78fd3dae39c8d83204b1803bb0bcbe"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\session_contract.py",
+      "sha256": "3e2873333ca2bcb956219975cc7c28ee5999a6c37ec4cb545d62c18c3b306443"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\smoke.py",
+      "sha256": "143eb111c358a425053c2642928cd49990d537cabdb9bd5b918137366f695cc0"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\smoke_reports.py",
+      "sha256": "c09680332b5fcc2ff0149bd2538eaa23f83af0112ba911ff3e5007ee7168f165"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\v9_policy.py",
+      "sha256": "0c55cca9e631e3b86bbeb894c285c0011d04123c8082ad3de487cc970a8a4347"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\vnd_moves.py",
+      "sha256": "a8e04bdaa7a165556adad84a672d41237eb78f55e303abbb9f199a9c8ed16ba6"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\repo\\vnd_runtime.py",
+      "sha256": "1f4312598ceba78f1b93e03528bdcc992445c1129f2642dcd79d1882e7f0673e"
+    },
+    {
+      "windows_path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\REUSE_MANIFEST.json",
+      "sha256": "6be4a8dd9b9008bfbc1d154eead19cb951b5aedaed3029d5ffadbb0f06225c7a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\common.py",
+      "sha256": "210d1b86c09266fd9f6a4646b7729a5398e1f292b59645c2b74ee49f6d2a16e9"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\coordinator_stage2.py",
+      "sha256": "64eca5eb33acd0f2b18cacde9042bdab8a546f09b47ea81c0d108e595eba1442"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\coordinator_stage2_eval_resume.py",
+      "sha256": "6e10ee627f7fa4daa581d6fdad18abc6f1c687a201c495ab1e4e96e6fa65aa6b"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\coordinator_stage2_resume.py",
+      "sha256": "e823fca149eef2bb76944329004c54a81204d80b9710f58a3558011224fde55f"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\diagnose_feature_precision.py",
+      "sha256": "f38edc035fd86f1bbfa1c4b126fd0f44d405fa850bce950691de0f0b54a96a43"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\diagnose_live_replay.py",
+      "sha256": "b9ea3ea8f6927673facb97da142c6784abddfe00f356901dddb26ea2c7c94bcb"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\diagnose_replay_guard.py",
+      "sha256": "1a9bb09f598fd191a1f7d895aefd05c5ba65d23cfd9c02830cbca370d74b228c"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\diagnostics.py",
+      "sha256": "5c2c3b0a06d3478c99dc64b7522ecea49ac5463ce4adbaf66cba094321bd3613"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\incident_preserve.py",
+      "sha256": "d817e189b565f9395ec7d5cb8ad043bf2e48710af909cf86383ff56212b09ab4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\launch_stage2.py",
+      "sha256": "18d42c9dc4f2e7bb8edeb5e9ab1d124ffdc5f487a6f9861e503680cefefd089e"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\launch_stage2_eval_resume.py",
+      "sha256": "b31898077e8e7c2d59ccd82c78251584f2301bb3edac8248ed8f41ecf6be3aff"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\launch_stage2_resume.py",
+      "sha256": "36f685d46f956f4d89e25d074805b0e36fdb86e20fabb4eace01b3421efbbf25"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\preflight_stage2.py",
+      "sha256": "dea1b5ab11556bef514ef219fb7473db51e8801d688f87283202615dbd9be4ea"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\prepare_engineering_resume.py",
+      "sha256": "dd83ee7340c572c47596e37db1704dddea867e17a521adecb943c959647b3393"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\prepare_r3_guards.py",
+      "sha256": "44fd5d75137907e869f7da1163f84c1ac53b976099c7dc8c194f91eb3a04de50"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\reporting_units.py",
+      "sha256": "4ca76622c1ceb5c6c4723354b003b8f86d187443c7db3cd23da8bfc32c87dc0e"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_blend.py",
+      "sha256": "e3285cbadbaf80f5443616d9da1dd21c58178750f125529c2ff8dbe10eaff8bc"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_common.py",
+      "sha256": "c897a286f563e2d708dc370c5d815d27b916bdc40957dfe23ba337a502dfeea4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_cpu.py",
+      "sha256": "f76f09ce8507f5d92bb001bda88e9db68a3a2e2c7f150a90d3a223f731e47d16"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_eval.py",
+      "sha256": "a1df99555480e5d160bdf6516e55aa26c80cd9cb38e0f477a0c9a0d2ac41c7d4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_gate.py",
+      "sha256": "f50f416018f65aff351a0a33969b57a7d1b9d89daffde281e82f88aac69305d7"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_initialize.py",
+      "sha256": "f72ff774854a7583b592786a83e6f0a43376978013e444c91384c0c444f553ec"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_math_units.py",
+      "sha256": "eb55fe56ed6a635f3ea5a7f7910eac882b033e7e3e7d3397c743e42cb78031cd"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\analyze_step4.py",
+      "sha256": "28b830a1da10d63c4985a08c7844b39b7dc86b0745e4d01b6c625a05aee18386"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\coordinator_step4.py",
+      "sha256": "1d85c3a05746dfe46402d645d9c5edc8e9b6dc21a3beb87f58b243e4e9ef2cec"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\eval_step4_both.py",
+      "sha256": "630c4c52fab797476c9bb740d05de61d2dfa24160ad0bff572243537161cf800"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\launch_step4.py",
+      "sha256": "2503d31f8a46b29aa196cdf33be7182cb02576a73a0e51b7a91bb59028c639b9"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\plan_training_budget.py",
+      "sha256": "4352cca744dca7cb08069acc3a9c26b0e314e59bb6b64fa4da4204b344eb4d8d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\run.py",
+      "sha256": "9ca310a07547edc943cdbbe0cd2213be2a3920305c172c8d0bde2b1bcc5c3a30"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\base_environment.py",
+      "sha256": "620807f8a4c06abbc4ee7b8e7d7f117782c99adca2839efe49eb8c02bc21c210"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\config.py",
+      "sha256": "282012f75b86166d35ee62b19284dbebfcc2152ff9fae2822292d0b2a8f529df"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\cuda_actor.py",
+      "sha256": "a57064834d7f2fea37cd603279e385d4e7c40397acbc8da535c72a9bfbdd1b82"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\data.py",
+      "sha256": "fc961acab81b1883fb346af4730e1e8ce6e29c2cb12f3279e10bd3833e67b639"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\environment.py",
+      "sha256": "1314e376573cc21e21f974b9c45db20abf794e0b972d6e0b9a996c3c4eae7c00"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\model.py",
+      "sha256": "b729c796304dba9d7471a463ddd541fec12f1c53f6a4b97e13041bce5b6d8f58"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\network.py",
+      "sha256": "a6e8250d622579c5cdf8fe57ccbf801cc9a44881dacbc9ae79688cdc08ad6333"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\outer.py",
+      "sha256": "24b5cab7a15a98280179c8a7da259fe652a023fe054418710877a742762ecaa6"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\parallel_context.py",
+      "sha256": "82568690099dc9b71ff529bdca94f38b4926caf018cd3ca95c23468c0a886047"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\parallel_runtime.py",
+      "sha256": "2650794b4336542b3ae6648df89dffaeca9835287cc337f599f8dec579d15be3"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\q_statistics.py",
+      "sha256": "d18e87ab91037b3977e15e93444392608620bbf6cd4e6432f080158e0cb01612"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\repair.py",
+      "sha256": "d0d1c27a3aee1734082b66fe72831357552adcc7c67c61c5a19dc40ac0055150"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\route_ops.py",
+      "sha256": "d6deaac37e8ddbe5e6b702668cc4808f7008f574aad2222e7ca104cbd5f76b27"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\solver\\training.py",
+      "sha256": "2a70bdadbc71bceec056d3276af3f8a820f9c6f5c378b0165b00c06827387dd6"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\stage1_mechanisms.py",
+      "sha256": "8c16d87efb0c129409258d3e07cd2f39dbac88d9a9d3d30e13cb5181c645deb9"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\fixtures.py",
+      "sha256": "95fef8f0f80b1f872ed267b9d2c4b4f966f99642957d98fad87aa16d7147aba9"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\previous_version\\previous_test_v4.py",
+      "sha256": "05ae88ee4b10d13e7aae0965799fe63d528d4ed89cd567170f7a604508ae5298"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\previous_version\\previous_test_v41.py",
+      "sha256": "9522df53e9552fa33aa87951de748b39f03c8427f3f89b69aed9e8c72592b7a2"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\previous_version\\previous_test_v42.py",
+      "sha256": "12339ec24e76a46058fa269e77235e47ba59889de981ead3bea02d5c91be3436"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\test_parallel_v5.py",
+      "sha256": "444844243030000f1a21bff34633d9129f3f2fc3c711c56c9059136c03ee451f"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\test_regressions.py",
+      "sha256": "c416c02be66aa9d79af45aa88d874e77d33e76c52d22535df5d1352b6a27e698"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\test_search_budget.py",
+      "sha256": "8fbabf7ca4eb1def3835a0d3a00ef6136f98745da60f082e240e7eb2774f0952"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\tests\\test_v43.py",
+      "sha256": "ee4605c1e89b754557e6f943ae0d94bd9e583d6a4fef723c41d6d789fa150dfb"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\train_parallel_meta.py",
+      "sha256": "8c8a59d6ab205ca553d1ece05c81d015c89c8811beb5e26697d8099d35ef5f36"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\validate_step4.py",
+      "sha256": "551b4513e6a78648c34f2755c7d9925cfb41df52e65ec42fb03e181f49dc8b3a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\verify_step4_final.py",
+      "sha256": "3a2ac83552ef313899ed520d040b7edb71e8c4809647996f3431cec0d4ed617e"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_repo\\watch_step4.py",
+      "sha256": "515caf51b5a562a69fd36e9a5d157a3a60981f6a68cfa9d279070dbd0dd42654"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_report.py",
+      "sha256": "7ad749feeec61cf77cc26c879a200695d6c034ef34a2608789cd4feef79df6c6"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_reporting.py",
+      "sha256": "637b6bc26ebcaf2076dd0ad64d34803acd246847904f064eee23278b4e83c28b"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_resume_train.py",
+      "sha256": "2ff68560efc8b9ead1e3c47f87aa07bbb557c2d9bbcafa7359b93afff6fe6d49"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_runtime.py",
+      "sha256": "90b09c25aa26da2510fba26505ca235b7ed5d5df708b8076111f472284d5c938"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_schedule.py",
+      "sha256": "9d8c11dd5a4c4885005709f9bc13bcf28941815b7cfb4568e80c6f6e99cb38cb"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_session.py",
+      "sha256": "05dd53e29971f1184254c5ba5f60a150452759df627fcb3a4e01ed2fd3cf0cdd"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_state_pool.py",
+      "sha256": "1542cb06c6ceee37b13dd75d4f7da65ab52be8163571b4cf0f0b402a33c6dfa1"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_structured.py",
+      "sha256": "e04fb8d89de067f964dfc2f98a6a3064b2e1bfa7dc6b8ade1d37f18747f67512"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stage2_train.py",
+      "sha256": "5fabcd3e1177217b6ac408a45708d03a12cfab7631a5b67a25b5d78aab246e78"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\stats.py",
+      "sha256": "7633ac438a6d9b198b533b8b6d50691dabae44ea6166cc5a6d8822a2ee610a3f"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\step3_diagnostics.py",
+      "sha256": "22cd178ad71354ca308ba7f0d9b6c36d192fcac1ba141d52ebd56fa31a006f97"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\validate_eval_dependency.py",
+      "sha256": "0d47821d4ac1aba7eaa2693d64a1a1b4bb5242ac5da71e88be8f38a6c2d4216d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\validate_precision_repair.py",
+      "sha256": "8662ece4f8db45662da5973507475b557f7dba940a82c36390bb0761f59b566b"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\verify_stage2.py",
+      "sha256": "a2f3b61987c5afe0742441d0adf15f7a2796b337e694f93c0c4966372fbbc3be"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\verify_stage2_batch.py",
+      "sha256": "ad1ec0cc2062d084d973de3995f343281f51f4f65828e2ddbe7862af7178c10d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\verify_stage2_final.py",
+      "sha256": "0addb0bd1cf45b367a5423e201e19861eef3f7edbbe004c0227358402f67e014"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\watch_step5.py",
+      "sha256": "303fb0ba2cc980e6bc3325560dfabcb0228683dedc1366739cd2fd5536b1d9f4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\__init__.py",
+      "sha256": "f08169e551d7baf51cc67bb1e736256b0538caeda0a4f9b68e9a9f8bbd9e1f70"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\cooperative\\__init__.py",
+      "sha256": "13ec310891c55d56546da726d180359c002bbaecddccd8170a6b173f98fd6128"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\cooperative\\model.py",
+      "sha256": "875fa24c6f9df9b1584d29a70189e4435223c60cf0a615d3c9928e4fb141624d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\cooperative\\operator.py",
+      "sha256": "b8220a5acd9ed2ee426af4d9ea95b62cd2987f35c8c89a1888a1da0140306d81"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\cooperative\\train.py",
+      "sha256": "9b1a49cb615aaf12e415cf28c331d743e8bc51e335df9b7aafd1d9e973c37f62"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\core\\__init__.py",
+      "sha256": "5e468699fe379a3138b98b75ad4581e59af568c4a7426cc9bde048c5a4d0cb54"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\core\\protocol.py",
+      "sha256": "ab40041870973ae4c681cc4e0f0bbbcdcb207e5bb591040943f959af2d5a682a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\core\\replay.py",
+      "sha256": "20abee904d55f3f3cef27b1c0caac9c3678c713e0d631ca653ad762d56b138a4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\core\\task_protocol.py",
+      "sha256": "9fd14885562a073881190c8165cb7831f42037059e41c6ad8f4f7cad02879db2"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\data_generation\\__init__.py",
+      "sha256": "1c71540b1d22d6f4318f03a2bff0a8f3b0d7daa676f0a03daa90edd850d3e28c"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\data_generation\\benchmark.py",
+      "sha256": "5db3a9f94926f41c88e2da5ebf7d8eb2f4d16c07550e44c532d0670b7198c9b0"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\data_generation\\gate.py",
+      "sha256": "168cab382235dcf20159eb87ea6f6f16b7ffd2a460f88caac959b19d4ebe383e"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\data_generation\\pipeline.py",
+      "sha256": "b9e545a085d12fb4b4c41544f9a75f96ed02afd8071fc62efa0b619659b7de6d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\data_generation\\sharded.py",
+      "sha256": "40d4c6ce1c7f6ac54f33b9f8e5a8f8866fec605214d13bcb10eec92ee965be32"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\destroy\\__init__.py",
+      "sha256": "5aec699cac64d5051288b4effc2bffd919791ad897962bc22dde3c2d065237a2"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\destroy\\preview.py",
+      "sha256": "a7db6b801d5de26ac56b4e594fe7fa54dc93737a6a2f1b83f2e3b7b67174fb6b"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\destroy\\unified.py",
+      "sha256": "1e45fe0c25c8e9c1f0c631a9939958f9ae6482eb79e416bd62fad34485d31e89"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\evaluation\\__init__.py",
+      "sha256": "c9219f91b1617364d0118505982c3f0945b91b5b92b6f08cb99dcd457ffb3e94"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\evaluation\\vrptw_eval.py",
+      "sha256": "f8c07917c09627004a438a3ec788763970cabc0308686d7233566c5ad1492d90"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\manifest\\__init__.py",
+      "sha256": "8b136b9875061cba5c0e0b631e5535ce9a417320509aeab0c38ac17f969da541"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\manifest\\binding.py",
+      "sha256": "e2beabfdcda90f1f4af8029b3342ed3ab2d026d70307e2cc6045868c1d67649b"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\__init__.py",
+      "sha256": "fa36d05bf480dc700027d4570a2c914050d44d6608790775165f4292e2c91fb1"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\architecture_models.py",
+      "sha256": "4ba143558f18f178cc1b58910a60d33c70036b7dfac6c0451b054e00594f3b31"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\architecture_run.py",
+      "sha256": "c4825e5f1762453c1123152cca9b8bb870c8b2bd707a6301fbd0451a8674f44e"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\budget.py",
+      "sha256": "2ac7e05826b8a783613ee593514376102bbe81ac3cfe430921679c5fda9b5a4d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\config.py",
+      "sha256": "6b30eaaeffdc991d7d440bd414a379afb94ffc426dfc2a9594e14fd02c85fbb5"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\data.py",
+      "sha256": "be151ad2a12a7aa4906f49571eb3ab94882176cdb3b229245b8f16b22b3cda59"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\engine.py",
+      "sha256": "d12a34c6db0072d13ff41fc92088571d48cbe2e5a9b6d6ce35f9d3a74eb8e125"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\experiment.py",
+      "sha256": "2df3937169b722e27b1f0637cc1a962b614c53adccf52432bbce3eda85150210"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\model.py",
+      "sha256": "9ffbb48d03ac85ab36d06e9a3236d03b08cce3fe62a9b1748faa502925c1bca9"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\report.py",
+      "sha256": "2a97308787056b8927eb8ed0adbe1fe726932ce86101d0621f8a1a23f86fe262"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\rl_core.py",
+      "sha256": "c2775b97b51b44101503742eda8ccd2852ab742fa5fe0c35f2c53c5b35cab0d0"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\rl_diagnostic.py",
+      "sha256": "727d9d9a81c5b797fc82e08c8efa3be7fa9f18d6c2b100a7eea9b4a0cbfa0468"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\rl_train.py",
+      "sha256": "40b339f9af614b89d21bbe15cc6372547ef93120449e10ce03ca46975e86c7b3"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\pilot\\validation.py",
+      "sha256": "201621734d697d8a5b566ff4fd4369f930823b4cc030ccb8d34d8acc54c7192f"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\preference\\__init__.py",
+      "sha256": "f2d416ed68255147e6435d555289ce020182fe7c195c67bcdb4de3590720b7d8"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\preference\\generation.py",
+      "sha256": "e5a12c38836612017d9e131cea6ae978f4d88f00604f8ffeafb3eb5259405b3c"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\utils\\__init__.py",
+      "sha256": "aa7ee569277dca9e662c0b0c599913e3d5788ddc0963d4f5ec4e1aa4c60cbdaa"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\physical\\src\\utils\\route_utils.py",
+      "sha256": "eec98a1ccc1c207fff43e63deb857f30278306505900f4320f4d44a796ceab98"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_00.pt",
+      "sha256": "69689223b259540e91f390e8b23a03c867f9e75355f1270217b87d30564b8222"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_01.pt",
+      "sha256": "acc2a9cff081fb560bb355de6e382dc4ed5464334eb62489573c102923662d36"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_02.pt",
+      "sha256": "02a33be8a9ec7d72ff6e7ec10429382111cbda843e601ca43105de3709f6da67"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_03.pt",
+      "sha256": "a40c61f88285867add6a53160a6eab7bcad79cb598ad27ee5bf4de163f4d9291"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_04.pt",
+      "sha256": "d5a40c74e227f57df98448b9a1f2bd2f9eae48b607ab66a59315f434f979fdc3"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_05.pt",
+      "sha256": "96545567f10b2f33666f6c7727a121ec828605d311f8c448ba4542ef5d0445e5"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_06.pt",
+      "sha256": "2c14a2c0ccf59868b69b0ba370138a12d37d2b8a28b5102377b975e1bfae237d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_07.pt",
+      "sha256": "d52e8a5d70ba483620e0851b3212ddc8edc7825dc067056b92ecbb570c0fb50d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_08.pt",
+      "sha256": "bfabba08c9429af6f571e5636920bae9f62bd5b1d4b2385cb061b1baec2f2c79"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_09.pt",
+      "sha256": "32eb89f0f6e451e5cca9dd5b5b315ab61795487129ad93e46c5fe60655a8635f"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_10.pt",
+      "sha256": "457010c175d68d5d03819817ca36d9e2912aa05327d93a51eec7352262e568ad"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_11.pt",
+      "sha256": "8ec1954d030b024f227a808a1359da404b714b7c6bff57ee541d738f3e923276"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_12.pt",
+      "sha256": "8fad1fb7dc53b6d71ccffa2a2614e701193538b9e73af667b1f12558466e4f37"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_13.pt",
+      "sha256": "7f961c5bac85bf1c921de8d96558d99505c0a189cda23205a0e7b2574a066c39"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_14.pt",
+      "sha256": "58ce2d830a3a8b3889af0bd3fbdcc8705c256bca9890a32f3b1b6801e434c6f3"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\checkpoints\\direction_15.pt",
+      "sha256": "b437f4fb7cd0ad0dbbf5d8c11c0ecdf6ae13553b1d9116f8a2edd9321bfa14c4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\plan.json",
+      "sha256": "daea2b9c3fa446950814eaf27ee76e020e18d52fe1f83d1f3e1be472fbf4fc79"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\eval_config.json",
+      "sha256": "211050d7cdee6bd262b627713689e1def3f21872cdb42cdab06372309cdcde75"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\evaluation_source\\boxes.json",
+      "sha256": "f7fd74fb26be8c4ecd09731d2b4a05c1ee9c7d4a0b00f27b7ab04f17842b8c5f"
+    },
+    {
+      "windows_path": "D:\\workspace\\fuxian\\DPR\\runs\\experiments\\sa5_v12_unshackled_causal_coupled_20261107\\checkpoints\\cycle_4.pt",
+      "sha256": "ff88be87623a7cc20cceeabd5cb6160ba387ba1dcd87b83773737930820e8a7f"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-0-0.json",
+      "sha256": "e24a6a91919887c335a31b127373304e6d1bf6451b0e1ebb3ddb9d1bd387468c"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-0-1.json",
+      "sha256": "75943b005e4bc06c21ffc533b9ea57f5c175d2dfe505c6798148aa0cd9f6dbda"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-0-2.json",
+      "sha256": "430ddc12315a15e5ba8a59c0ae51386c2369891bebd9379341ea02e837479a99"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-0-3.json",
+      "sha256": "3d214b6cf7293dd10af77133295178709ea7aff9e58e6ea49ec18789cc4681f9"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-0-4.json",
+      "sha256": "3d1320cc493c77369f62e445e675fd624ae1da162a9d07715578dffe83921f4a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-1-0.json",
+      "sha256": "d45699d035a477b29fa9a5d5dae2bd0347edd71ccb7a9ac45497df1bad9d99f0"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-1-1.json",
+      "sha256": "c82147bec648eeb69af4dbae199693844d032539c2e61f1da56d29961967e6d4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-1-2.json",
+      "sha256": "eacddae352b6fcdb26daea694b749baff94c4494dcf7760a4425339670c2dce2"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-1-3.json",
+      "sha256": "46146892611724e745e824d4500da31bcb09b0506fffac3e8147dac14275819d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-1-4.json",
+      "sha256": "49ae1193b8da385b04e7cea1adf96ca81717dba120589d81becde40fca03bb5a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-2-0.json",
+      "sha256": "9e50446beddc7a73c0b34d8fc8702d2dba24bc5f26d2c3a9389f1d4fb0a7a72a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-2-1.json",
+      "sha256": "41be8c799a760d3855c85fd43a65804ebadbf31afd650369fe4d2d312be3482d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-2-2.json",
+      "sha256": "337fcc2965edf5e16815b87f6f5c8db6fd27ecd46ca98f6fabf24ece8f9c9e32"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-2-3.json",
+      "sha256": "a46eaacbc38ca8dd98e69d78b1c67c8c767ffd47d7f3eb64e5429fbb316a3ab4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\50-2-4.json",
+      "sha256": "6d44540f73e473fb74030041dc80ca7884f8e0d771a1fe7239db947e13e9fde1"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-0-0.json",
+      "sha256": "b0ccaf9ae5867932f6b2b520af26d9a136a362299f3b7a43aac74d775c63479d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-0-1.json",
+      "sha256": "1ba4634df84054616902be7027845a3d5e955983e6bc7b113dfb0b87d924a8ee"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-0-2.json",
+      "sha256": "f060ef38685a36aafbb1ac079a15ec1c3a7d2dd8f710fc77f8b7064826555a59"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-0-3.json",
+      "sha256": "14bec7c2963640c990c49dfe150768b0fd9e3a3ec2f9d6565e958ba60bf156aa"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-0-4.json",
+      "sha256": "0a0c419092da46ebf32d49ce8914f08fe319d3d56ec8e506d79ec4b04e88d737"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-1-0.json",
+      "sha256": "af7da94d231bc7355b6eb1ad01802868db060616bb727c482c2ef3c0cd35dace"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-1-1.json",
+      "sha256": "dd5c1bc2804678419b84d5b93790d1291f79ef304f2e0f12c181b2be3153c53a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-1-2.json",
+      "sha256": "913fe3cc0eb6eab4944e526b8a93ee3c41e3c8391e26e05e0697610f92d5130b"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-1-3.json",
+      "sha256": "7273b53cf0ad92369829e2424fe878b4b4e54c3e210ffa8b67eabffec2d9ec1d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-1-4.json",
+      "sha256": "254865a54187ef4d55e794b0ad07aca2faae50906ff154d73c357c104464b3a4"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-2-0.json",
+      "sha256": "ffd28812f8d548582e98f39ccd17eba3ac00c04178759b73e40d9770427bce92"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-2-1.json",
+      "sha256": "e800a2eb4516a4aeaf2ed28851ea4fdd2545d5131e29a8e81bba765228461494"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-2-2.json",
+      "sha256": "dab67bdbaf0f1ee6ffae3b56b31a7220d5ef5f78fc08003ce1a85311bed9e65a"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-2-3.json",
+      "sha256": "545c4091ae7d0272daca0b34569a5b40b55247f0de71c6439a8ff691c028317d"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\150-2-4.json",
+      "sha256": "cb78adfd9da5ac0a6e199a8729e99c7581c3db0cf27c95f87fc02a5abfa772d0"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-0-0.json",
+      "sha256": "5f5c62211a0197fa0eaafe6edb331105db7de343e12ab5f9229996db750a306c"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-0-1.json",
+      "sha256": "8d7e9cea02eef3d8f6c284751e640974cc73ef4686a9b99f00a577755ffe2b95"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-0-2.json",
+      "sha256": "f839eefea2e822171ea9f7ddb02ce1d79e414e48504ea15a68bc4c1c8cf00141"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-0-3.json",
+      "sha256": "aff368b8e4ae976d99f41d61ec4a109d3bacc8d973dd2f5a9f878c7d7e5a5401"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-0-4.json",
+      "sha256": "20dacd8c9b227c0192db9123c7a3489599680c3e876ae5b48b564ef4db471388"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-1-0.json",
+      "sha256": "0b57a727231e21e2b0c4fd6e090612ccf998ef74fb10449af487200bb46d2116"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-1-1.json",
+      "sha256": "07b12efb540c2cc652174a1c882113d0333ad19bf0377425aee74ed185be1852"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-1-2.json",
+      "sha256": "758ec5d8a9afe96ca7cd1ade3f07e1cc4b8344a2cbbffc2bc1c4c7360be6f0f8"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-1-3.json",
+      "sha256": "a5d819101a76a4dd165e8654a781ffc56e1985b4104844005553127f848d7ce8"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-1-4.json",
+      "sha256": "98ba4eda645ad85d413d1da663062aee09fc2158d729b0c34b4eb7afd2e6b6ee"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-2-0.json",
+      "sha256": "efeb73cc13502101bf488f0458143cf10f56480ee56ecac13ed8ce3284cc71bc"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-2-1.json",
+      "sha256": "6a697f8177b87f1943c69bcc5b6432cc3f2b5aa35d9bcf41ab6e40af1a083304"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-2-2.json",
+      "sha256": "dea4b1a2b397a035f371c7335662b7fd5a581694a29c1aab00a389496455532b"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-2-3.json",
+      "sha256": "69cd06cebf28ad5d40f3f7ca30bb79e2a2dbdfb91da57d26f0767c3a7b98d45e"
+    },
+    {
+      "windows_path": "D:\\workspace\\destroy-repair-V0.01-publication\\versions\\v5_step5_r2_frozen_20261102\\data\\test\\250-2-4.json",
+      "sha256": "019e0b680755daa4ee78be6e58853723da7e5282b85ff7cfb008088c1b65f40e"
+    }
+  ]
+}

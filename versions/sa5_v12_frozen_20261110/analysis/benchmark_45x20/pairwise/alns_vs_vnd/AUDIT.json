@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "per_seed_scoring": true,
+  "iid_weighted_macro": true,
+  "holm_family": 6,
+  "independent_pair_references": true,
+  "rows": 3600
+}

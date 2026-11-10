@@ -1,0 +1,52 @@
+{
+  "test_ids": [
+    "50-0-0",
+    "50-1-2",
+    "50-2-4",
+    "150-0-0",
+    "150-1-2",
+    "150-2-4",
+    "250-0-0",
+    "250-1-2",
+    "250-2-4"
+  ],
+  "budgets": {
+    "50-0-0": 117.0,
+    "50-1-2": 270.0,
+    "50-2-4": 146.0,
+    "150-0-0": 183.0,
+    "150-1-2": 300.0,
+    "150-2-4": 220.0,
+    "250-0-0": 258.0,
+    "250-1-2": 338.0,
+    "250-2-4": 282.0
+  },
+  "test_seeds": [
+    20261104,
+    20261105,
+    20261106
+  ],
+  "min_cycles": 8,
+  "max_cycles": 12,
+  "collection_per_scale_seconds": 180,
+  "fit_per_scale": 12,
+  "cap": 7,
+  "smoke_seconds": {
+    "50": 3,
+    "150": 3,
+    "250": 8
+  },
+  "validation": false,
+  "critic_epochs": 10,
+  "ppo_max_epochs": 6,
+  "microbatch": 512,
+  "kl_threshold": 0.035,
+  "entropy_coefficient": 0.001,
+  "gate_lr_start": 0.0025,
+  "gate_lr_end": 0.0008,
+  "critic_lr": 0.005,
+  "drift_threshold": 0.008,
+  "consecutive_stable_cycles": 2,
+  "midpoint": "cycle_4.pt",
+  "formal_authorized": true
+}

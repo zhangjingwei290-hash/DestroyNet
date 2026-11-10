@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "package_files": 280,
+  "experts": 16,
+  "benchmark_runs": 2700,
+  "benchmark_matched_pairs": 900,
+  "development_v12_runs": 54,
+  "technical_ablation_runs": 12,
+  "training_rollouts": 36,
+  "training_actions": 393568,
+  "exact_holm_tests": 24,
+  "training_or_search_executed": false
+}

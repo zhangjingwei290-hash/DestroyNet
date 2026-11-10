@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "inherited_unchanged_algorithms": true,
+  "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\SMOKE.json",
+  "source_checks": {
+    "passed": true,
+    "technical_runs": 9,
+    "checks": [
+      {
+        "iid": "50-0-0",
+        "method": "ours_v12",
+        "physical": true,
+        "workers": 16,
+        "batches": 8,
+        "attempts": 864
+      },
+      {
+        "iid": "50-0-0",
+        "method": "alns",
+        "physical": true,
+        "workers": 16,
+        "batches": 6,
+        "attempts": 608
+      },
+      {
+        "iid": "50-0-0",
+        "method": "vnd",
+        "physical": true,
+        "workers": 16,
+        "batches": 14,
+        "attempts": 45102
+      },
+      {
+        "iid": "150-0-0",
+        "method": "ours_v12",
+        "physical": true,
+        "workers": 16,
+        "batches": 4,
+        "attempts": 368
+      },
+      {
+        "iid": "150-0-0",
+        "method": "alns",
+        "physical": true,
+        "workers": 16,
+        "batches": 1,
+        "attempts": 112
+      },
+      {
+        "iid": "150-0-0",
+        "method": "vnd",
+        "physical": true,
+        "workers": 16,
+        "batches": 12,
+        "attempts": 19067
+      },
+      {
+        "iid": "250-0-0",
+        "method": "ours_v12",
+        "physical": true,
+        "workers": 16,
+        "batches": 2,
+        "attempts": 224
+      },
+      {
+        "iid": "250-0-0",
+        "method": "alns",
+        "physical": true,
+        "workers": 16,
+        "batches": 1,
+        "attempts": 32
+      },
+      {
+        "iid": "250-0-0",
+        "method": "vnd",
+        "physical": true,
+        "workers": 16,
+        "batches": 10,
+        "attempts": 11984
+      }
+    ],
+    "four_neighborhood_unit": {
+      "passed": true,
+      "fixture": "four customers, capacity2, unit off-diagonal distance/duration, real project physical evaluator",
+      "k": 4,
+      "stop_reason": "four_neighborhood_local_optimum",
+      "order": [
+        "relocate",
+        "relocate",
+        "relocate",
+        "swap",
+        "2opt",
+        "2opt_star"
+      ],
+      "calls_by_op": {
+        "relocate": 3,
+        "swap": 1,
+        "2opt": 1,
+        "2opt_star": 1
+      },
+      "accepts_by_op": {
+        "relocate": 2,
+        "swap": 0,
+        "2opt": 0,
+        "2opt_star": 0
+      },
+      "attempts_by_op": {
+        "relocate": 23,
+        "swap": 6,
+        "2opt": 2,
+        "2opt_star": 7
+      },
+      "physical_checks": 20,
+      "initial_routes": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "final_routes": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "objectives": [
+        2.0,
+        6.0,
+        3.0,
+        0.0,
+        0.0
+      ],
+      "seconds": 0.003734900150448084
+    },
+    "excluded_from_formal": true
+  },
+  "further_check": "current-machine solo/dual throughput calibration before formal dispatch"
+}

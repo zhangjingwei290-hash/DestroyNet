@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "new_tests": 54,
+  "methods": 6,
+  "report": "analysis/REPORT.md",
+  "grain": "analysis/GRAIN_BEHAVIOR.md"
+}

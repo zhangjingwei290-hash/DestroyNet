@@ -1,0 +1,15 @@
+{
+  "fit": {
+    "repository_path": "versions/v5_step5_r2_frozen_20261102/data/fit",
+    "instances": 180
+  },
+  "validation": {
+    "repository_path": "versions/v5_step5_r2_frozen_20261102/data/validation",
+    "instances": 45,
+    "usage": "inherited, skipped during V12 training"
+  },
+  "test": {
+    "repository_path": "versions/v5_step5_r2_frozen_20261102/data/test",
+    "instances": 45
+  }
+}

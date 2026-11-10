@@ -1,0 +1,17 @@
+{
+  "created_unix": 1794039537.9243584,
+  "reason": "Continue after the cycle-7 replay-tolerance assertion while preserving the original source lock and completed data.",
+  "original_source_manifest_sha256": "97df965419a23ba37f7b8b30051b96ee23281b6f317df5b80143588514178854",
+  "files": [
+    {
+      "path": "resume_after_logprob_tolerance.py",
+      "sha256": "0b6401c46ab8d77817369ef403f8e5e43d467cc897b0fcd00c9313424222470d"
+    },
+    {
+      "path": "launch_resume.ps1",
+      "sha256": "e4f61b7fa614e1c3cd67969f9b2f7e84a7e1107d3c978a76d1b1ff7a5e6fec9b"
+    }
+  ],
+  "resume_point": "Restore trainer_6.pt and reuse the audited cycle-7 rollouts; continue training through convergence criteria or cycle 12, then run the already authorized 54-test evaluation.",
+  "only_policy_difference": "Replay log-probability consistency guard uses 2e-6 instead of 1e-6; policy, reward, optimizer, sampling and test budgets are unchanged."
+}

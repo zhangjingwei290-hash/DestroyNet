@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "run_metrics": 162,
+  "paired_seeds": [
+    20261104,
+    20261105,
+    20261106
+  ],
+  "same_initials": true,
+  "same_budgets": true,
+  "per_seed_scoring": true,
+  "holm_family": 30
+}

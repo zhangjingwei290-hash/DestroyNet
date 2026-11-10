@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "reference": "/mnt/d/workspace/fuxian/DPR/runs/experiments/sa5_v12_unshackled_causal_coupled_20261107/repo/evaluate_case.py",
+  "source_sha256": "ea7b1e5b514bff8bd29fc2828be3571822485746f256a3387eb7d5ec07696ef5",
+  "copy_sha256": "621a2b536d44d9ee7d55c649f68a2925d80a3c3d002dcf4aa58d42875c32d24e",
+  "allowed_changes": [
+    "method literal gate_trained -> ours_v12",
+    "report training=True -> False"
+  ],
+  "runtime_cpu_parent": [
+    6,
+    7
+  ],
+  "runtime_cpu_workers": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "reference_search_loop_preserved": true
+}

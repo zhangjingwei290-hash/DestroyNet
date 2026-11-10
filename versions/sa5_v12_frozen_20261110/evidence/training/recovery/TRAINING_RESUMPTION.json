@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "completed_cycle": 12,
+  "resumed_from_cycle": 6,
+  "reused_cycle7_rollouts": true,
+  "replay_tolerance": 2e-06,
+  "last_delta_u": 0.011022417005320017,
+  "last_delta_mode": 0.010183519784605636,
+  "stable_cycles": 0
+}

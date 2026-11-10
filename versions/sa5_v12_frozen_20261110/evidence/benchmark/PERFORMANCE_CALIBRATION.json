@@ -1,0 +1,110 @@
+{
+  "passed": false,
+  "selected_lanes": 1,
+  "checks": [
+    {
+      "method": "ours_v12",
+      "solo_batches": 126,
+      "dual_batches": 121,
+      "solo_attempts": 13968,
+      "dual_attempts": 13456,
+      "per_iid_batch_guard": false
+    },
+    {
+      "method": "alns",
+      "solo_batches": 45,
+      "dual_batches": 46,
+      "solo_attempts": 4928,
+      "dual_attempts": 4896,
+      "per_iid_batch_guard": true
+    }
+  ],
+  "rows": [
+    {
+      "condition": "solo",
+      "iid": "50-0-0",
+      "method": "ours_v12",
+      "batches": 28,
+      "attempts": 3088
+    },
+    {
+      "condition": "solo",
+      "iid": "50-0-0",
+      "method": "alns",
+      "batches": 21,
+      "attempts": 2336
+    },
+    {
+      "condition": "dual",
+      "iid": "50-0-0",
+      "method": "ours_v12",
+      "batches": 28,
+      "attempts": 3136
+    },
+    {
+      "condition": "dual",
+      "iid": "50-0-0",
+      "method": "alns",
+      "batches": 23,
+      "attempts": 2496
+    },
+    {
+      "condition": "solo",
+      "iid": "150-0-0",
+      "method": "ours_v12",
+      "batches": 46,
+      "attempts": 5152
+    },
+    {
+      "condition": "solo",
+      "iid": "150-0-0",
+      "method": "alns",
+      "batches": 14,
+      "attempts": 1568
+    },
+    {
+      "condition": "dual",
+      "iid": "150-0-0",
+      "method": "ours_v12",
+      "batches": 44,
+      "attempts": 4912
+    },
+    {
+      "condition": "dual",
+      "iid": "150-0-0",
+      "method": "alns",
+      "batches": 14,
+      "attempts": 1472
+    },
+    {
+      "condition": "solo",
+      "iid": "250-0-0",
+      "method": "ours_v12",
+      "batches": 52,
+      "attempts": 5728
+    },
+    {
+      "condition": "solo",
+      "iid": "250-0-0",
+      "method": "alns",
+      "batches": 10,
+      "attempts": 1024
+    },
+    {
+      "condition": "dual",
+      "iid": "250-0-0",
+      "method": "ours_v12",
+      "batches": 49,
+      "attempts": 5408
+    },
+    {
+      "condition": "dual",
+      "iid": "250-0-0",
+      "method": "alns",
+      "batches": 9,
+      "attempts": 928
+    }
+  ],
+  "excluded_from_formal": true,
+  "scope": "current-machine fixed seed per-scale throughput; no claim of identical timed trajectories"
+}

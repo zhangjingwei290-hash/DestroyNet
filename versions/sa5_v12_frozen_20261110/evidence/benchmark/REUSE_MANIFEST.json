@@ -1,0 +1,738 @@
+{
+  "passed": true,
+  "runs": 81,
+  "independent_physical_audit": true,
+  "common_initial_population": true,
+  "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107",
+  "records": [
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "61f3f481040e58ede8fd1c8b55b37be457daf1f0204777da38b3fa7f42ab5559",
+      "bytes": 4382017
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261104\\alns\\results\\alns.json",
+      "sha256": "26125ed3ca429d75d1a9df83fedf0132bb6bec93094c5790eb35665b4b0e64bc",
+      "bytes": 3171365
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "e7aa410ca84525b162ad6f769dfd2840660d55fed8689199ffcba434d89077e8",
+      "bytes": 4597667
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "c3c874dc0c5ecab1424059173314adaca22a7ec18059ece469ab4c0ae9f3de80",
+      "bytes": 4200376
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261104\\alns\\results\\alns.json",
+      "sha256": "2478630a84db0560f42ce3e44ead7104294f95d2b587a46a47e0e8853181d5cd",
+      "bytes": 4351736
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "267b0511eb485d9d612cbc6ea3f4c32dc02075c238d37d65c374ee4c12ebb0e8",
+      "bytes": 12545343
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "770c12ed08607e905507726a0dcbdef764b1cf098f369de46dbcf055b1c6c105",
+      "bytes": 5105700
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261104\\alns\\results\\alns.json",
+      "sha256": "9eecea277b25aa31deb03b848522961f5e77cc32ea84666926987321ef49d8de",
+      "bytes": 4680793
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "ad7e9d02f515d6551335ac6102e179ff673aa1936215b1f1507aaef3f0bf7f32",
+      "bytes": 10502421
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "adce955c920e1c3a87457b5e9470892fab8142146f895aafc9ffe0d4c4426b1a",
+      "bytes": 7173168
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261104\\alns\\results\\alns.json",
+      "sha256": "54b8d45d36594a1eed2d16282518907abf6c83476902d2ca26ca3fc5e665c266",
+      "bytes": 2197519
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "63f449dbaf9c5d5682e39f251fc0f4123635ef10041f8512a4fbb69b6631888d",
+      "bytes": 6086432
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "4c373818616d5116be75f749d5cc48ab1e8e650123243f42ce0dadf79fb6242a",
+      "bytes": 7385277
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261104\\alns\\results\\alns.json",
+      "sha256": "593756e11df50c52890ec1272e5730b7aa8f7a1aea08a2772da445599236edd1",
+      "bytes": 3526201
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "9d40bfe9e70006838b54f38793ff8f5a9c89e05f79f0c6e9f4e05ebf7f294e09",
+      "bytes": 18474859
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "aa429cfb24b09142e61589e565b25e95efaf68cbae10b6628975d8eec82a3321",
+      "bytes": 8000416
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261104\\alns\\results\\alns.json",
+      "sha256": "238d0e61e297c7059510db7364fa6d0cf5af6d63aa35024d734131fabd3e8d2c",
+      "bytes": 3741023
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "944f6b98e7ac5ca29fd02f3166287fbc279b8d98f9adea85b40fbe8ae5e883ca",
+      "bytes": 18824430
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "645bf01d002fc2a9951acf596080d5446ff642cd3b01f88ad4add61e0aecc443",
+      "bytes": 8328780
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261104\\alns\\results\\alns.json",
+      "sha256": "a9f42dee8b0de9c511c4bc039c63a2f86d118ecf461acade7c4e714fdaf3096d",
+      "bytes": 1671792
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "98b80faccedb5fc8caa72ed7c52d84b67c24c283b3c5e9fa8734b0d113b04bb4",
+      "bytes": 6582733
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "7dcb762106a94cadaf3ed8f710ded7234742e5658aedc36b3757e9f46272180e",
+      "bytes": 11694125
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261104\\alns\\results\\alns.json",
+      "sha256": "8e12d97be33dabca62f1e1c7e44ad7a65c5a61070b7c1c24893032af23fdd124",
+      "bytes": 2974153
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "90d92acfc6ad61b43e9fa973d56cde3695a89b76f9e8102e548fef737ab265d9",
+      "bytes": 28706038
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261104\\ours_v12\\results\\ours_v12.json",
+      "sha256": "38262a96bbbd3b31370d07c0abc817bec15e3c9296cb20fe5be54c88b74133f4",
+      "bytes": 13470339
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261104\\alns\\results\\alns.json",
+      "sha256": "e93d10ae2693418d056c888e2b3f1154151c9f59a8e1136f023f3ae4a8279c6d",
+      "bytes": 3066175
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261104,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261104\\vnd\\results\\vnd.json",
+      "sha256": "4f67e46c4c4ec787206efa94fea1ce388e764a54feae1cf32726ea943c0df085",
+      "bytes": 26781895
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "5b9e65fd2be00d41fbaafa8e942ae36521e0ee2b389940b8506286068aa841ed",
+      "bytes": 4528177
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261105\\alns\\results\\alns.json",
+      "sha256": "5539ad2447b7c4d2866799fa857805e20e7eeb8dcd9a6f14331c075b90f70b71",
+      "bytes": 3490162
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "fdc48b8cde5fe09d519501ceefb67c35a97fe7f5bb1a6072505b803f6fd8d52d",
+      "bytes": 4516040
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "29694a28c8baf1f7f7b00d76d08cd598b2000ceb1c35ad46dd39f6a5136a1fb3",
+      "bytes": 4317609
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261105\\alns\\results\\alns.json",
+      "sha256": "f0c5e6ff8c181efff3b97d91fab2a248b69fe152cdcbb4808c6d466ec3eef31f",
+      "bytes": 5028958
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "0bc44370f1e9f08c1d3da1f738fb07f0c4843bc626e68ef2d95c706e082e3171",
+      "bytes": 11394875
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "db9e28c0b33a667eb593948fc6c63123c2ccaeef85eb41044f23386270d67745",
+      "bytes": 5214213
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261105\\alns\\results\\alns.json",
+      "sha256": "d77bc2fa5320a7ad36944599e626c243ff5aa0c1ba4997ba0838e4595b0639bf",
+      "bytes": 4820328
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "df2e0e329cab966fd1b28216e0497597458657356135369de72483f37ee35c47",
+      "bytes": 10824338
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "2e95322f9d8da0e7244fcfe560980d1f387ebee79968379ed75ecf68a5163427",
+      "bytes": 7202015
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261105\\alns\\results\\alns.json",
+      "sha256": "8fff56d55151a92448d3080d2466269149a783654361acd1efcbeef4593b2664",
+      "bytes": 2233174
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "66cb9b928992b0c416c4546a0ef5b2f10062789439162fc87fd0ff3d50359724",
+      "bytes": 5386462
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "58562d52af065baca0b762b5d1397f958494cc0694e906423626e8510ad82147",
+      "bytes": 7584047
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261105\\alns\\results\\alns.json",
+      "sha256": "c44f716c6399ad60a92ffd47aeebaabc1779481191acd55c943f6be69829f966",
+      "bytes": 3477674
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "1a0ceb95ae90ad16b7d548756c3057b2f110fc698b2d611c1e406a30f3ead8cf",
+      "bytes": 19045883
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "9b3ff6bad2a381a0b7dd0442334402dad7ba167f78b7943c72fd7a09164917db",
+      "bytes": 8121184
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261105\\alns\\results\\alns.json",
+      "sha256": "5096b03e203ae54b0158e103f40f356612eb8a589a8d1de68a0d0b92e35b2eea",
+      "bytes": 3715173
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "34806dc387feccf23acb396f77d52dd91e19ae27898ddebfc1f1cbf94f1fe09a",
+      "bytes": 18354278
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "67d5b1869a3a67a429cba0f12b745e9f9027f5056dd8d7f0fe16542ab813ef3c",
+      "bytes": 8686293
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261105\\alns\\results\\alns.json",
+      "sha256": "a817abc97d45f7085f901d63d7eb4211d17c3b38875407720542509890132512",
+      "bytes": 1702801
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "1d5c1656b4732941c7b081598b0376c71df60cf8a62311634d8af0da24166bdb",
+      "bytes": 6298488
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "42f62b3250ad72e42de55c6dea4fde8f9b979efe331c1199ccf0aff91f170429",
+      "bytes": 11863156
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261105\\alns\\results\\alns.json",
+      "sha256": "42110d02cdbfb08dbe4ee1a9142c76a66eb0f45efe11b7b02f57cbabcf1a09c0",
+      "bytes": 3088534
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "0e67b5ce2678db018532d08af51680b6239e46f97e680c89bf99134d6a2093d5",
+      "bytes": 29163803
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261105\\ours_v12\\results\\ours_v12.json",
+      "sha256": "2e830d2cca7467d19dda2150c97b00dddb36c72c828c8f6da25b29cc775aa60b",
+      "bytes": 13597784
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261105\\alns\\results\\alns.json",
+      "sha256": "265e0d689c28f70d25e5d8bf47f1d8ee422e27eed4775874906611f219df8fc6",
+      "bytes": 3332288
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261105,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261105\\vnd\\results\\vnd.json",
+      "sha256": "b901b0d535fe0f6b22208b5258eb1604dbe3e29ce16ba7f3ffc1b3d9cf74d3cc",
+      "bytes": 29997853
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "1bd163c3a6fe10f70dc0443fd6107dedbabad834dee84baac4664718e7259c8a",
+      "bytes": 4576458
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261106\\alns\\results\\alns.json",
+      "sha256": "324ebf0bc8b1ae3d430faa5e90565e498986ba123f1430fda35bd18fb267a0f3",
+      "bytes": 3379942
+    },
+    {
+      "iid": "50-0-0",
+      "n": 50,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-0-0\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "6e2e6d5c6757f9f7469d59ca032f3d35d4ea0a59336bb8e29a6ad9245931994a",
+      "bytes": 4054858
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "a17ec925acb29c88be5eb47d2ad0d2d6335565b8608c7d217c3dbd4acdedee26",
+      "bytes": 4315251
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261106\\alns\\results\\alns.json",
+      "sha256": "229dd545e7d5a86b45fbbf154f7cae0de9627eb0231e4865ebe4c0a76510499b",
+      "bytes": 4871131
+    },
+    {
+      "iid": "50-1-2",
+      "n": 50,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-1-2\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "f4477f35cd8ed365251e5c85e866aa8e3292fe06975ab87efcce6af480b18b0b",
+      "bytes": 11767110
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "570a95f7b11d6465e9d030782a807075b06ddbd3fc6d203ecdb2a96e6d32c483",
+      "bytes": 5169937
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261106\\alns\\results\\alns.json",
+      "sha256": "f85c8abfc04baf954fd77e39ce276ea0dc7b5d083f2bd8fdc8065b8d390c3888",
+      "bytes": 4838237
+    },
+    {
+      "iid": "50-2-4",
+      "n": 50,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\50-2-4\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "3546a3b1b4d1b9c53ef8b2e372166a334a10b6c1674168cfccca8ee967bc9297",
+      "bytes": 10586203
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "08525ce4d7ed5b04b55027863e765aad247a47836672ae99cd61921fce7621c8",
+      "bytes": 7301251
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261106\\alns\\results\\alns.json",
+      "sha256": "148142edf71169c82d03e2b99a0be0486182bfc4dde242b3168af0b09a05f2a6",
+      "bytes": 2195860
+    },
+    {
+      "iid": "150-0-0",
+      "n": 150,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-0-0\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "e53b31ce6a4a5c161d6ae3c6fa3f3ac61ccf31a9b3b253adf5418c1724eca04b",
+      "bytes": 5714669
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "49650a5bdadefe21cc2abc703580cb55c9d9fc8e80916608103337dd25fe0fbc",
+      "bytes": 7556695
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261106\\alns\\results\\alns.json",
+      "sha256": "0ae73cada52d3bc905bd1207660710814c4c39259f939a252c25eba0404a4d22",
+      "bytes": 3614144
+    },
+    {
+      "iid": "150-1-2",
+      "n": 150,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-1-2\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "833594121b75291ea9e7c19ed876d8eb744dbe978c85b525534261eac7075458",
+      "bytes": 19180827
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "949da7fa7aa919c8d26844d239768114230ae9980111f082be16a00a3385c795",
+      "bytes": 7905211
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261106\\alns\\results\\alns.json",
+      "sha256": "bc55ce3931c31eec2b6dd4379ef21fb6a55e3a2d9166775805e31c2b5878ddbd",
+      "bytes": 3605252
+    },
+    {
+      "iid": "150-2-4",
+      "n": 150,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\150-2-4\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "18cac1d657fe44ce2083980e768a276a9f5854daec08b408957e281e4af32ca1",
+      "bytes": 20283251
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "8435b1316a446b974dacd584d51991a4bebdd670cd80f2fa3ea1e9c10c86772f",
+      "bytes": 7839009
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261106\\alns\\results\\alns.json",
+      "sha256": "06d1e8d6cb76056fe1fbc3a71fa60cde4bb4729710d765be44786b1fc437c5a6",
+      "bytes": 1408549
+    },
+    {
+      "iid": "250-0-0",
+      "n": 250,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-0-0\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "e89bc7b4a3fe127aa41f12a1c414e349f6511aed20138035f027a205924ab111",
+      "bytes": 5945795
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "100819ec7fb510b4b4a69fb163892725f086663d02c7fce39a12e4c468fcfe8d",
+      "bytes": 11965796
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261106\\alns\\results\\alns.json",
+      "sha256": "db028a8cc456a865d523ca1d984ee0eb6c1b7fb7b9e00423789e10951d96cc00",
+      "bytes": 3104124
+    },
+    {
+      "iid": "250-1-2",
+      "n": 250,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-1-2\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "1839e3a62db12f6faeba3d53c73ce6ebf72c9a4bdc1e861636cc0fd1a39301ef",
+      "bytes": 28556796
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "ours_v12",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261106\\ours_v12\\results\\ours_v12.json",
+      "sha256": "e2e61238a28f0672466f1e08e19f6328f74033d59a053fcd7616c504b72f6b5e",
+      "bytes": 13297764
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "alns",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261106\\alns\\results\\alns.json",
+      "sha256": "d4b1973fbb95df2a854f4937033f82511789f735659c8f51a79612771516a847",
+      "bytes": 3393308
+    },
+    {
+      "iid": "250-2-4",
+      "n": 250,
+      "seed": 20261106,
+      "method": "vnd",
+      "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_budget9iid3seed_v12_alns_vnd_20261107\\formal\\250-2-4\\20261106\\vnd\\results\\vnd.json",
+      "sha256": "7027309bec99099763c0a65b7609253ba5c9e166cadcb24f9d774bdb4a537166",
+      "bytes": 27133182
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "completed": 2700,
+  "reused": 81,
+  "new_runs": 2619,
+  "instances": 45,
+  "seeds": [
+    20261104,
+    20261105,
+    20261106,
+    20261107,
+    20261108,
+    20261109,
+    20261110,
+    20261111,
+    20261112,
+    20261113,
+    20261114,
+    20261115,
+    20261116,
+    20261117,
+    20261118,
+    20261119,
+    20261120,
+    20261121,
+    20261122,
+    20261123
+  ],
+  "methods": [
+    "ours_v12",
+    "alns",
+    "vnd"
+  ],
+  "training": false,
+  "audit": "analysis/AUDIT.json",
+  "report": "analysis/REPORT.md",
+  "continuation": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_cai2026_full45_20seed_v12_alns_vnd_20261108\\engineering\\classical_audit_lock_20261109"
+}

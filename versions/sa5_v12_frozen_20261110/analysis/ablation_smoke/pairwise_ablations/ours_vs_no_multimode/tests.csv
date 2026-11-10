@@ -1,0 +1,9 @@
+﻿scope,ablation,metric,instances,raw_p,wins,ties,losses,holm_p
+all,ablation_no_multimode,hv,3,0.25,3,0,0,1.0
+all,ablation_no_multimode,igd_plus,3,0.25,3,0,0,1.0
+50,ablation_no_multimode,hv,1,1.0,1,0,0,1.0
+50,ablation_no_multimode,igd_plus,1,1.0,1,0,0,1.0
+150,ablation_no_multimode,hv,1,1.0,1,0,0,1.0
+150,ablation_no_multimode,igd_plus,1,1.0,1,0,0,1.0
+250,ablation_no_multimode,hv,1,1.0,1,0,0,1.0
+250,ablation_no_multimode,igd_plus,1,1.0,1,0,0,1.0

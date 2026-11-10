@@ -1,0 +1,195 @@
+{
+  "passed": true,
+  "formal_training_started": false,
+  "cases": [
+    {
+      "n": 50,
+      "actions": 480,
+      "complete_sessions": 64,
+      "return_error": 0.0,
+      "logratio_error": 1.1102230246251565e-15,
+      "physical_audit_passed": true,
+      "repair_counts": {
+        "greedy": 99,
+        "noisy_greedy": 0,
+        "regret2": 193,
+        "regret3": 188
+      },
+      "online_complete_session_coverage": true,
+      "passed": true
+    },
+    {
+      "n": 150,
+      "actions": 208,
+      "complete_sessions": 16,
+      "return_error": 0.0,
+      "logratio_error": 2.220446049250313e-16,
+      "physical_audit_passed": true,
+      "repair_counts": {
+        "greedy": 39,
+        "noisy_greedy": 0,
+        "regret2": 59,
+        "regret3": 110
+      },
+      "online_complete_session_coverage": true,
+      "passed": true
+    },
+    {
+      "n": 250,
+      "actions": 272,
+      "complete_sessions": 32,
+      "return_error": 0.0,
+      "logratio_error": 1.7763568394002505e-15,
+      "physical_audit_passed": true,
+      "repair_counts": {
+        "greedy": 71,
+        "noisy_greedy": 0,
+        "regret2": 90,
+        "regret3": 111
+      },
+      "online_complete_session_coverage": true,
+      "passed": true
+    }
+  ],
+  "synthetic_balanced_update": {
+    "actions": 1008,
+    "critic_epochs": [
+      {
+        "epoch": 1,
+        "loss": 0.014878303278237581,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 2,
+        "loss": 0.004733924753963947,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 3,
+        "loss": 0.004213797161355615,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 4,
+        "loss": 0.0048712550196796656,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 5,
+        "loss": 0.003471219213679433,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 6,
+        "loss": 0.003061543800868094,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 7,
+        "loss": 0.0021033897646702826,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 8,
+        "loss": 0.0022193946642801166,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 9,
+        "loss": 0.001953225757461041,
+        "optimizer_steps": 2
+      },
+      {
+        "epoch": 10,
+        "loss": 0.0016352002276107669,
+        "optimizer_steps": 2
+      }
+    ],
+    "epochs": [
+      {
+        "epoch": 1,
+        "loss": -0.03316273368232289,
+        "grad_norm": 0.5989033877849579,
+        "optimizer_steps": 2,
+        "approx_kl": 0.004760394443031592,
+        "clip_fraction": 0.0505952425301075
+      },
+      {
+        "epoch": 2,
+        "loss": -0.03094373175936903,
+        "grad_norm": 0.464301735162735,
+        "optimizer_steps": 2,
+        "approx_kl": 0.012333277900650993,
+        "clip_fraction": 0.1904762089252472
+      },
+      {
+        "epoch": 3,
+        "loss": -0.027341834775981518,
+        "grad_norm": 0.5367805361747742,
+        "optimizer_steps": 2,
+        "approx_kl": 0.014381965155025487,
+        "clip_fraction": 0.2202381044626236
+      },
+      {
+        "epoch": 4,
+        "loss": -0.03563217980954694,
+        "grad_norm": 0.3889358341693878,
+        "optimizer_steps": 2,
+        "approx_kl": 0.012972021392589343,
+        "clip_fraction": 0.1755952537059784
+      },
+      {
+        "epoch": 5,
+        "loss": -0.07570759461091503,
+        "grad_norm": 0.2531213238835335,
+        "optimizer_steps": 2,
+        "approx_kl": 0.011941720163871844,
+        "clip_fraction": 0.1636904925107956
+      },
+      {
+        "epoch": 6,
+        "loss": -0.006692968161749377,
+        "grad_norm": 0.37881796061992645,
+        "optimizer_steps": 2,
+        "approx_kl": 0.01138691809636113,
+        "clip_fraction": 0.1636904925107956
+      }
+    ],
+    "ppo_epochs_completed": 6,
+    "kl_early_stop": false,
+    "gate_lr": 0.0025,
+    "critic_lr": 0.005,
+    "optimizer_steps": 12,
+    "microbatch": 512,
+    "entropy_coefficient": 0.001,
+    "scales": [
+      {
+        "n": 50,
+        "count": 336,
+        "weight": 0.3333333730697632
+      },
+      {
+        "n": 150,
+        "count": 336,
+        "weight": 0.3333333730697632
+      },
+      {
+        "n": 250,
+        "count": 336,
+        "weight": 0.3333333730697632
+      }
+    ]
+  },
+  "initial_gate_saved_before_update": true,
+  "controller_output_gradients": [
+    0.03958120569586754,
+    0.03543781489133835,
+    0.057083532214164734,
+    0.1755387783050537,
+    0.6627647280693054,
+    0.2061055302619934
+  ],
+  "online_coverage_complete": true,
+  "synthetic_update_only": true,
+  "acceptance_patterns_checked": 128
+}
