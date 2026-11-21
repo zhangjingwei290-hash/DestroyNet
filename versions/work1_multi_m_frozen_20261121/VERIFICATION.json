@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "version": "work1_multi_m_frozen_20261121",
+  "files": 243,
+  "unique_formal_runs": 648,
+  "physical_solutions": 178373,
+  "reproduced_tables": 24,
+  "deployed_sha256": "5cb073c55f00ed03c2260cc8b8898511720e647c0fcd4e92f83d780e6a2bd1cc",
+  "formal_dimensions": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "shared_initial_population": true,
+  "training_executed": false,
+  "solver_search_executed": false
+}

@@ -1,0 +1,369 @@
+{
+  "files": [
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_01\\v5p_train_150_d1_tw2_1\\session_rollout.pt",
+      "bytes": 532430365,
+      "sha256": "0e91ddba997c5737593cfb0d76a36cc73f24524c7e5e0b07023a49455f0ebe16"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_01\\v5p_train_250_d2_tw4_2\\session_rollout.pt",
+      "bytes": 515290589,
+      "sha256": "31e377143705a970fcaf41a3bf05c0a1f04d2b0d43652a86448fbaa49d9b541b"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_01\\v5p_train_50_d0_tw0_0\\session_rollout.pt",
+      "bytes": 396148573,
+      "sha256": "3402067a96f63293545919da3051757dba3aa54593d84c7e2f9ddc7c49e6b6b2"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_02\\v5p_train_150_d1_tw3_2\\session_rollout.pt",
+      "bytes": 491296541,
+      "sha256": "c2a6310625650b5043c7c4999acde7c10e10da0105070cc966ce6ee1dfdbaa98"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_02\\v5p_train_250_d2_tw0_3\\session_rollout.pt",
+      "bytes": 465040605,
+      "sha256": "21ee2ee39b08811adbdfafa0040644f2d8fe226ba6e19d3c52c169dd4867a826"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_02\\v5p_train_50_d0_tw1_1\\session_rollout.pt",
+      "bytes": 399673373,
+      "sha256": "24081fef4dd42b398f9e5dd2e6526dba11889e5d69574336a48d076f3d075178"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_03\\v5p_train_150_d1_tw4_3\\session_rollout.pt",
+      "bytes": 572829597,
+      "sha256": "9ce6c8cd43be3f569cb2c3e764cf3d371bf85dd33debb9577333a6f61a5458d0"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_03\\v5p_train_250_d2_tw1_0\\session_rollout.pt",
+      "bytes": 517031517,
+      "sha256": "6929e6e2e8f4094ba3b05788b3f753a566793c3abcfb64b4f4d20919ca261462"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_03\\v5p_train_50_d0_tw2_2\\session_rollout.pt",
+      "bytes": 395467613,
+      "sha256": "341074b7df0b7bae8bdd62e93866b0919ec9b6c8876c5ae3a52104c1c97c5160"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_04\\v5p_train_150_d1_tw0_0\\session_rollout.pt",
+      "bytes": 551212189,
+      "sha256": "99d98121efeb554e616a95bffee60ade3fa4e4eb961b801c037d68ca184d04cf"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_04\\v5p_train_250_d2_tw2_1\\session_rollout.pt",
+      "bytes": 489592669,
+      "sha256": "763e87f44c4ae641b6cad24be3cb697775ad94653964ff0734ba77e1be5fb8cb"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_04\\v5p_train_50_d0_tw3_3\\session_rollout.pt",
+      "bytes": 430416605,
+      "sha256": "48ca3e37dd2f660628e21ac272be8dfcfb695c2004c94b919bf8068d1ddbd0fe"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_05\\v5p_train_150_d1_tw1_1\\session_rollout.pt",
+      "bytes": 546211997,
+      "sha256": "2a51727f75e9a7cb3aa7d0d90ba5a0df7c716afe8dc3b51a655f9e863bfe2593"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_05\\v5p_train_250_d2_tw3_2\\session_rollout.pt",
+      "bytes": 423446173,
+      "sha256": "63825a938b92088bd1114fcea750b208f96aa79c9ed2fbc9a21487afa8c93b02"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_05\\v5p_train_50_d0_tw4_0\\session_rollout.pt",
+      "bytes": 408648797,
+      "sha256": "34ad41cd2f779b58d5eeb7cc3ee11b5013c95140ac3fffbea75e7e9f2cb871a6"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_06\\v5p_train_150_d2_tw4_2\\session_rollout.pt",
+      "bytes": 559021597,
+      "sha256": "fe22129af2738cb0da6d277ca075ce8522ccbc11ac0e93a9b697a400bb9176e4"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_06\\v5p_train_250_d0_tw0_3\\session_rollout.pt",
+      "bytes": 526051933,
+      "sha256": "6612bb66f7141c4db447f7574b39adda0f1815e4ce2997c7541b428a18390288"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_06\\v5p_train_50_d1_tw2_1\\session_rollout.pt",
+      "bytes": 397148125,
+      "sha256": "643237fb63fd008fd9458688d9a549b17f9da7075ba926cfc5e9f3e82fe186a6"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_07\\v5p_train_150_d2_tw0_3\\session_rollout.pt",
+      "bytes": 541993885,
+      "sha256": "445d6f76cacd7db8f535b5cc70fe1711aa1a7180854006b7a3571ab2caaaa322"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_07\\v5p_train_250_d0_tw1_0\\session_rollout.pt",
+      "bytes": 536737245,
+      "sha256": "bb9face92190386ef1bdba5ae85fd6b207aa8e53d342e2c4c69e1ac3fe5626b5"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_07\\v5p_train_50_d1_tw3_2\\session_rollout.pt",
+      "bytes": 412461917,
+      "sha256": "28057f05080135673e32fe6b05d70125f512d237a009635eb66be7d43c4caa3b"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_08\\v5p_train_150_d2_tw1_0\\session_rollout.pt",
+      "bytes": 571058525,
+      "sha256": "625174bcf31703526cb942d645b6def02d5c11b6b4e200bbcf76f9701aec8267"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_08\\v5p_train_250_d0_tw2_1\\session_rollout.pt",
+      "bytes": 442478045,
+      "sha256": "e5b76299125132af0e9a284b3cf3fb7c50a630679a071d97039a0fd418be27a7"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_08\\v5p_train_50_d1_tw4_3\\session_rollout.pt",
+      "bytes": 399064541,
+      "sha256": "363a73adbdec9dfecb8b3e84e0f4e8bc73fac5e65ab6f085b43fccfda4ffb5f8"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_09\\v5p_train_150_d2_tw2_1\\session_rollout.pt",
+      "bytes": 559106269,
+      "sha256": "22af32366ebe9c954222dd1c4be71bce7e38b359a4d858d8c0972def348b131f"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_09\\v5p_train_250_d0_tw3_2\\session_rollout.pt",
+      "bytes": 427077405,
+      "sha256": "dfccf5ce967022902a6f347b66fff114f9f649f13df427f890b69b76daeb9f70"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_09\\v5p_train_50_d1_tw0_0\\session_rollout.pt",
+      "bytes": 367984477,
+      "sha256": "a7f32080435f7e341c1e058d434481e4c30312c60c4b85ecb2faa01b2b7457fd"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_10\\v5p_train_150_d2_tw3_2\\session_rollout.pt",
+      "bytes": 553896349,
+      "sha256": "8d789f75cfec095b18586824b53753f5b924c286011ebfe09c60a4de0a25941c"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_10\\v5p_train_250_d0_tw4_3\\session_rollout.pt",
+      "bytes": 555120925,
+      "sha256": "b4c33624ca233f6997bff62c0e223cbcf80bc4bab52a28fad113b6a4bf5fbe0d"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_10\\v5p_train_50_d1_tw1_1\\session_rollout.pt",
+      "bytes": 401897309,
+      "sha256": "6052b926909c4a134a0fea6a3e3434974301718c3cf45aee3d374e645d96678d"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_11\\v5p_train_150_d0_tw0_3\\session_rollout.pt",
+      "bytes": 583092829,
+      "sha256": "8cefc517c0a55c41418b5388bbdeed71ec78ba1c9e5d78699c30d5e239f830e5"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_11\\v5p_train_250_d1_tw2_0\\session_rollout.pt",
+      "bytes": 520019805,
+      "sha256": "8a49aafa6332e26c52a14e62c2a2c7d80c45de7d07c3c469b35114e402bb03c2"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_11\\v5p_train_50_d2_tw4_2\\session_rollout.pt",
+      "bytes": 417072029,
+      "sha256": "65667012a0a995d870c976c345d59ac7526571bdfee7a4d0524622dc78ddc700"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_12\\v5p_train_150_d0_tw1_0\\session_rollout.pt",
+      "bytes": 591083293,
+      "sha256": "55bf7c27a84d61074348bda418f29b4fec35df9e76f7019914abbb4b3893148d"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_12\\v5p_train_250_d1_tw3_1\\session_rollout.pt",
+      "bytes": 456468317,
+      "sha256": "6e4a9ab8c9ddb8e54d9c28bfebd4a67376685d55a144593237685f77d6860c48"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\training\\cycle_12\\v5p_train_50_d2_tw0_3\\session_rollout.pt",
+      "bytes": 417346077,
+      "sha256": "b5359aefda0667023b6cebe65077d2d2f6a7340ce6e79a44eeabf1ae6cdda212"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_01\\v5p_train_150_d1_tw2_1\\session_rollout.pt",
+      "bytes": 5500253,
+      "sha256": "43e982635f51a860650deeaa0dcf6646c2bd82c92f05a23a5cf13554ab1fe81f"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_01\\v5p_train_250_d2_tw4_2\\session_rollout.pt",
+      "bytes": 2469661,
+      "sha256": "ffa80b9d24afaef928185d9b679630cc0da3d689f8a62697867cffe4f9d989c9"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_01\\v5p_train_50_d0_tw0_0\\session_rollout.pt",
+      "bytes": 15431133,
+      "sha256": "161acd2e4abe6176d298e8a60a928211d9afc4f02fc9546ce3a41ccb8247b978"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_02\\v5p_train_150_d1_tw3_2\\session_rollout.pt",
+      "bytes": 5355869,
+      "sha256": "913416cd8e6c0e72bf8b529e9ecb815bdfa3a4e63d83615cd61c0c04293d3278"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_02\\v5p_train_250_d2_tw0_3\\session_rollout.pt",
+      "bytes": 2055197,
+      "sha256": "966a2f0fe5cb8cd026d255fa85340658a210f43ec43de12c680b899f0bcd7054"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_02\\v5p_train_50_d0_tw1_1\\session_rollout.pt",
+      "bytes": 16774685,
+      "sha256": "dbd9263ab2c39f79b3fc50624e40621291b494ada2741c7191269e727c2cea08"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_03\\v5p_train_150_d1_tw4_3\\session_rollout.pt",
+      "bytes": 5945565,
+      "sha256": "d6e9adce92bf7e9877bf5ea33e0098b2a523e0a9e66a16d02ed3e7fc51961ed3"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_03\\v5p_train_250_d2_tw1_0\\session_rollout.pt",
+      "bytes": 2896285,
+      "sha256": "b215e8f57f1fda9f84ce9ee39b22300cefaeb2a44e741ceaacaabd33089dd223"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_03\\v5p_train_50_d0_tw2_2\\session_rollout.pt",
+      "bytes": 16706845,
+      "sha256": "f5606f0088ba420a08f23baf09cf27813b14107d8c93c6cb0ab3adb137883ba0"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_04\\v5p_train_150_d1_tw0_0\\session_rollout.pt",
+      "bytes": 5117405,
+      "sha256": "f8a74d360ab1d7257c8fff425d0975f73d6de2b3171974d7c022af43b6d4d3c0"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_04\\v5p_train_250_d2_tw2_1\\session_rollout.pt",
+      "bytes": 2647965,
+      "sha256": "8186b1b9288a910ba61ed9bc0861114f871325c3a1db0f061fdc964e83592c47"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_04\\v5p_train_50_d0_tw3_3\\session_rollout.pt",
+      "bytes": 16259613,
+      "sha256": "de0824634b51be63ca1c5505b35bab88b0efab6264dadcf942afffcebc11981e"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_05\\v5p_train_150_d1_tw1_1\\session_rollout.pt",
+      "bytes": 6433565,
+      "sha256": "12077d9ffcbe268e893954aa8a181a9e9d035e2271c596763437f57c05719616"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_05\\v5p_train_250_d2_tw3_2\\session_rollout.pt",
+      "bytes": 2840733,
+      "sha256": "9952c81bff8403972f3ffc08bc72bde6036c52bb155edb71a7116d8c12c5aa93"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_05\\v5p_train_50_d0_tw4_0\\session_rollout.pt",
+      "bytes": 17118941,
+      "sha256": "e2b9c6040a623d845a96420f46888dd5b498bf1e2d13fd7a3785057177a0b7e3"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_06\\v5p_train_150_d2_tw4_2\\session_rollout.pt",
+      "bytes": 6128861,
+      "sha256": "d03b5e2e646fa812f2332be390a0d094a16819aa39f91fe270c04112319ba432"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_06\\v5p_train_250_d0_tw0_3\\session_rollout.pt",
+      "bytes": 2640285,
+      "sha256": "4c738af80f4e03c21d65b81ea9f1402d4fe6ceaf4e5c98569c29d65640e63089"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_06\\v5p_train_50_d1_tw2_1\\session_rollout.pt",
+      "bytes": 16163549,
+      "sha256": "2a13d86de8b07fa3238012e06240357a6bfba7c58000b32711f9f07a2a896a9b"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_07\\v5p_train_150_d2_tw0_3\\session_rollout.pt",
+      "bytes": 5332317,
+      "sha256": "ca756e6a8590061d8728862c3da69e8166b69942f22dd9be66dda824fc664891"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_07\\v5p_train_250_d0_tw1_0\\session_rollout.pt",
+      "bytes": 3225181,
+      "sha256": "c1b99b735b8c71d8f677d0346f14ae15d3fb5f15976a820ecbbd64ceb41fb38c"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_07\\v5p_train_50_d1_tw3_2\\session_rollout.pt",
+      "bytes": 15127005,
+      "sha256": "c172b014b511502557b11bf10f6575b0d54f1894e41f129771cf22c2a2d14b9b"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_08\\v5p_train_150_d2_tw1_0\\session_rollout.pt",
+      "bytes": 6290333,
+      "sha256": "f74e06a232cfd6dc50ce6f7b04f791058cb5cee1551991bbc9795ff0581fcb17"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_08\\v5p_train_250_d0_tw2_1\\session_rollout.pt",
+      "bytes": 2822621,
+      "sha256": "19bf96774897933347239505fb99562aa7ecff8700b6bf1b9efd4bf6a34005ad"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_08\\v5p_train_50_d1_tw4_3\\session_rollout.pt",
+      "bytes": 16755805,
+      "sha256": "a22ad73da9fc1b6b24a0835c8cdcaac51528f6d3327a47ab942df20fb5f9f83b"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_09\\v5p_train_150_d2_tw2_1\\session_rollout.pt",
+      "bytes": 5721629,
+      "sha256": "822889ff8a498a3b4d07470bff17203656087d24257dadf520351d065ec57448"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_09\\v5p_train_250_d0_tw3_2\\session_rollout.pt",
+      "bytes": 2956061,
+      "sha256": "58fb0d948baddcbfb4dfee96020511cfe6a5a7f3575a3d8e5b7e5d111a963451"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_09\\v5p_train_50_d1_tw0_0\\session_rollout.pt",
+      "bytes": 15863837,
+      "sha256": "0b5780e4fc7dc2b977bb9ad1030c43a8dd74eeb3225716451ac715bae3ac3686"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_10\\v5p_train_150_d2_tw3_2\\session_rollout.pt",
+      "bytes": 4997341,
+      "sha256": "0d8129ada84ff6b3630c3fc15ede5a1e994302e0fbaf0467c2d6812d84116a5e"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_10\\v5p_train_250_d0_tw4_3\\session_rollout.pt",
+      "bytes": 2893789,
+      "sha256": "049e8dbfb2b7682ec76e38d06429783c3c4e45d61f7b93f4f150037a58d7c8dc"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_10\\v5p_train_50_d1_tw1_1\\session_rollout.pt",
+      "bytes": 15982173,
+      "sha256": "c5d355dd0d2d172eaf12070fd02c63d84a375b89b105a12b229d8a7c74bff6b2"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_11\\v5p_train_150_d0_tw0_3\\session_rollout.pt",
+      "bytes": 5127773,
+      "sha256": "d5f9507bcbaa8716715474a632766afb33ffc63f2534c76d62964c8c390a8f1e"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_11\\v5p_train_250_d1_tw2_0\\session_rollout.pt",
+      "bytes": 2697565,
+      "sha256": "d03a7f8ad755a6ae622cfb1b781d744491cadc9898d963cdc83fcc54837d5cf4"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_11\\v5p_train_50_d2_tw4_2\\session_rollout.pt",
+      "bytes": 15893725,
+      "sha256": "e8fdcf778cb1ff293322f343e0905ae251cfd4ee8e3b743699007096b9c31040"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_12\\v5p_train_150_d0_tw1_0\\session_rollout.pt",
+      "bytes": 5951837,
+      "sha256": "67347a1cf6ea1b8a0cd79cb13486d7dbcf5a586a8e9e31732d54e77b0ac0d1a7"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_12\\v5p_train_250_d1_tw3_1\\session_rollout.pt",
+      "bytes": 2938397,
+      "sha256": "96d6ec1e7d3dedf43a9eb9c8e9efdd1a1c5d967fad1073a40c70dc523541ff9d"
+    },
+    {
+      "source": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_full_baselines_multi_m_20261115\\training\\cycle_12\\v5p_train_50_d2_tw0_3\\session_rollout.pt",
+      "bytes": 15663837,
+      "sha256": "35269c3a9275d6cdeee200e450bcea543c045393bcb990370f531dde09d40618"
+    }
+  ],
+  "published_step_records": [
+    "work1_step_records.jsonl.gz",
+    "baselines_step_records.jsonl.gz"
+  ],
+  "description": "Local tensor rollouts retain expert node features and replay tensors. Published step records retain the recorded actions and quality transitions."
+}

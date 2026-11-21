@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "runs": 648,
+  "reused": 324,
+  "new": 324,
+  "dimensions": [
+    5,
+    2,
+    3,
+    4
+  ],
+  "checkpoint_sha256": "a110bb1db960c8c051bb0054707ebdd6db6a41677664a500a2b97804d3c8fd3c",
+  "reused_checkpoint_sha256": "5cb073c55f00ed03c2260cc8b8898511720e647c0fcd4e92f83d780e6a2bd1cc"
+}

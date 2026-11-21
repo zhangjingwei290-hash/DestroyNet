@@ -1,0 +1,50 @@
+{
+  "path": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\checkpoints\\cycle_8.pt",
+  "sha256": "5cb073c55f00ed03c2260cc8b8898511720e647c0fcd4e92f83d780e6a2bd1cc",
+  "validation_ids": [
+    "v5p_validation_50_d0_tw0_0",
+    "v5p_validation_50_d1_tw1_0",
+    "v5p_validation_50_d2_tw2_0",
+    "v5p_validation_150_d0_tw1_0",
+    "v5p_validation_150_d1_tw2_0",
+    "v5p_validation_150_d2_tw3_0",
+    "v5p_validation_250_d0_tw2_0",
+    "v5p_validation_250_d1_tw3_0",
+    "v5p_validation_250_d2_tw4_0"
+  ],
+  "selected": {
+    "checkpoint": "cycle_8",
+    "rank_sum": 4.25,
+    "mean_hv": 0.6659851581326507
+  },
+  "ranks": [
+    {
+      "checkpoint": "cycle_4",
+      "rank_sum": 6.0,
+      "mean_hv": 0.6384698529824574
+    },
+    {
+      "checkpoint": "cycle_6",
+      "rank_sum": 6.75,
+      "mean_hv": 0.6426908786372787
+    },
+    {
+      "checkpoint": "cycle_8",
+      "rank_sum": 4.25,
+      "mean_hv": 0.6659851581326507
+    },
+    {
+      "checkpoint": "cycle_10",
+      "rank_sum": 7.5,
+      "mean_hv": 0.6465411315385621
+    },
+    {
+      "checkpoint": "cycle_12",
+      "rank_sum": 5.5,
+      "mean_hv": 0.636138750703695
+    }
+  ],
+  "training_stability_threshold_met": false,
+  "training_cycle": 12,
+  "unique_fit_seen": 36
+}

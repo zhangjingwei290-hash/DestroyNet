@@ -1,0 +1,12 @@
+{
+  "phase": "test",
+  "iid": "250-1-2",
+  "m": 3,
+  "seed": 20261104,
+  "finished_m": [
+    5,
+    2
+  ],
+  "completed_in_m": 42,
+  "new_completed_total": 183
+}

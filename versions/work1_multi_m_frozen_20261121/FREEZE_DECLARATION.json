@@ -1,0 +1,115 @@
+{
+  "version": "work1_multi_m_frozen_20261121",
+  "date": "2026-11-21",
+  "previous_commit": "242ac76c8c959537ecca7a4679dae6499de54ab3",
+  "deployed": "checkpoints/work1/cycle_8.pt",
+  "deployed_sha256": "5cb073c55f00ed03c2260cc8b8898511720e647c0fcd4e92f83d780e6a2bd1cc",
+  "experts": [
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_00.pt",
+      "sha256": "69689223b259540e91f390e8b23a03c867f9e75355f1270217b87d30564b8222"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_01.pt",
+      "sha256": "acc2a9cff081fb560bb355de6e382dc4ed5464334eb62489573c102923662d36"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_02.pt",
+      "sha256": "02a33be8a9ec7d72ff6e7ec10429382111cbda843e601ca43105de3709f6da67"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_03.pt",
+      "sha256": "a40c61f88285867add6a53160a6eab7bcad79cb598ad27ee5bf4de163f4d9291"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_04.pt",
+      "sha256": "d5a40c74e227f57df98448b9a1f2bd2f9eae48b607ab66a59315f434f979fdc3"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_05.pt",
+      "sha256": "96545567f10b2f33666f6c7727a121ec828605d311f8c448ba4542ef5d0445e5"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_06.pt",
+      "sha256": "2c14a2c0ccf59868b69b0ba370138a12d37d2b8a28b5102377b975e1bfae237d"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_07.pt",
+      "sha256": "d52e8a5d70ba483620e0851b3212ddc8edc7825dc067056b92ecbb570c0fb50d"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_08.pt",
+      "sha256": "bfabba08c9429af6f571e5636920bae9f62bd5b1d4b2385cb061b1baec2f2c79"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_09.pt",
+      "sha256": "32eb89f0f6e451e5cca9dd5b5b315ab61795487129ad93e46c5fe60655a8635f"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_10.pt",
+      "sha256": "457010c175d68d5d03819817ca36d9e2912aa05327d93a51eec7352262e568ad"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_11.pt",
+      "sha256": "8ec1954d030b024f227a808a1359da404b714b7c6bff57ee541d738f3e923276"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_12.pt",
+      "sha256": "8fad1fb7dc53b6d71ccffa2a2614e701193538b9e73af667b1f12558466e4f37"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_13.pt",
+      "sha256": "7f961c5bac85bf1c921de8d96558d99505c0a189cda23205a0e7b2574a066c39"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_14.pt",
+      "sha256": "58ce2d830a3a8b3889af0bd3fbdcc8705c256bca9890a32f3b1b6801e434c6f3"
+    },
+    {
+      "path": "versions/v5_step5_r2_frozen_20261102/checkpoints/direction_15.pt",
+      "sha256": "b437f4fb7cd0ad0dbbf5d8c11c0ecdf6ae13553b1d9116f8a2edd9321bfa14c4"
+    }
+  ],
+  "formal_dimensions": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "goals": {
+    "2": [
+      1,
+      2
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "5": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "reference_directions": {
+    "2": 100,
+    "3": 91,
+    "4": 120,
+    "5": 126
+  },
+  "workers_per_batch": 16,
+  "total_unique_test_runs": 648,
+  "reused_test_runs": 324,
+  "additional_test_runs": 324,
+  "training_stop_reason": "max_cycles_without_convergence",
+  "inference_weights_fixed": true
+}

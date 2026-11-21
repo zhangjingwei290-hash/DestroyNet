@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "m": 2,
+  "runs": 81,
+  "iids": 9,
+  "common_initial_population": true,
+  "physical_audit": true,
+  "metric_dimensions": 2,
+  "checkpoint_training": false
+}

@@ -1,0 +1,730 @@
+[
+  {
+    "cycle": 1,
+    "panel_states": 288,
+    "delta_u": null,
+    "delta_mode": null,
+    "critic_ev": 0.4257804751396179,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.4257804751396179,
+      "critic_history": [
+        0.15328317880630493,
+        0.19797885417938232,
+        0.2591018080711365,
+        0.3164820075035095,
+        0.35735195875167847,
+        0.37889325618743896,
+        0.37246233224868774,
+        0.39526838064193726,
+        0.371437668800354,
+        0.3510071635246277,
+        0.39471936225891113,
+        0.41258180141448975,
+        0.4108513593673706,
+        0.40816473960876465,
+        0.4008817672729492,
+        0.4168485999107361,
+        0.4198540449142456,
+        0.44237202405929565,
+        0.42461061477661133,
+        0.4257804751396179
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.0054054329466103924,
+          "grad_norm": 0.3327440023422241,
+          "epoch": 1,
+          "approx_kl": 0.029830132721329283,
+          "behavior_kl": 0.029830132721329283,
+          "accepted": false
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 3,
+    "effective_sampling_seconds": 540.0,
+    "actual_sampling_seconds": 540.0783454994671,
+    "replay_cycles": 1
+  },
+  {
+    "cycle": 2,
+    "panel_states": 288,
+    "delta_u": 0.02237928138920026,
+    "delta_mode": 0.014262859070612465,
+    "critic_ev": 0.3991047143936157,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.3991047143936157,
+      "critic_history": [
+        0.3185730576515198,
+        0.3348122239112854,
+        0.35610294342041016,
+        0.3444770574569702,
+        0.3644000291824341,
+        0.38253843784332275,
+        0.3471808433532715,
+        0.3820521831512451,
+        0.37843042612075806,
+        0.39599549770355225,
+        0.36529773473739624,
+        0.38574010133743286,
+        0.3974766731262207,
+        0.387536883354187,
+        0.3796389698982239,
+        0.33545148372650146,
+        0.36423414945602417,
+        0.3770752549171448,
+        0.38205695152282715,
+        0.3991047143936157
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.018215216602977383,
+          "grad_norm": 0.2849629521369934,
+          "epoch": 1,
+          "approx_kl": 0.013613208076523706,
+          "behavior_kl": 0.013613208076523706,
+          "accepted": true
+        },
+        {
+          "loss": -0.043204062494416724,
+          "grad_norm": 0.26784539222717285,
+          "epoch": 2,
+          "approx_kl": 0.016237874270229942,
+          "behavior_kl": 0.016237874270229942,
+          "accepted": false
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 6,
+    "effective_sampling_seconds": 1080.0,
+    "actual_sampling_seconds": 1080.115719200112,
+    "replay_cycles": 2
+  },
+  {
+    "cycle": 3,
+    "panel_states": 288,
+    "delta_u": 0.01598196259082934,
+    "delta_mode": 0.01516018315094625,
+    "critic_ev": 0.37731367349624634,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.37731367349624634,
+      "critic_history": [
+        0.37650084495544434,
+        0.36883050203323364,
+        0.3942679762840271,
+        0.4040166735649109,
+        0.32909977436065674,
+        0.3272107243537903,
+        0.3903103470802307,
+        0.4009350538253784,
+        0.3582725524902344,
+        0.41665446758270264,
+        0.3792787790298462,
+        0.42369329929351807,
+        0.3108774423599243,
+        0.3967461585998535,
+        0.377710223197937,
+        0.3812798857688904,
+        0.4049157500267029,
+        0.3516835570335388,
+        0.41861188411712646,
+        0.37731367349624634
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.014401623034967406,
+          "grad_norm": 0.23352642357349396,
+          "epoch": 1,
+          "approx_kl": 0.011379144796039332,
+          "behavior_kl": 0.014487643907977096,
+          "accepted": true
+        },
+        {
+          "loss": -0.0031586105747392276,
+          "grad_norm": 0.29380929470062256,
+          "epoch": 2,
+          "approx_kl": 0.014137978093148913,
+          "behavior_kl": 0.018502101298390115,
+          "accepted": true
+        },
+        {
+          "loss": -0.03205723195921588,
+          "grad_norm": 0.3045635223388672,
+          "epoch": 3,
+          "approx_kl": 0.020725519680256058,
+          "behavior_kl": 0.021424615412594224,
+          "accepted": false
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 9,
+    "effective_sampling_seconds": 1620.0,
+    "actual_sampling_seconds": 1620.1475451001897,
+    "replay_cycles": 3
+  },
+  {
+    "cycle": 4,
+    "panel_states": 288,
+    "delta_u": 0.01362447331495192,
+    "delta_mode": 0.01230074291437377,
+    "critic_ev": 0.4172203540802002,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.4172203540802002,
+      "critic_history": [
+        0.3537099361419678,
+        0.3855507969856262,
+        0.3911455273628235,
+        0.38634276390075684,
+        0.3809205889701843,
+        0.3907330632209778,
+        0.40381187200546265,
+        0.4001115560531616,
+        0.41317546367645264,
+        0.4041215777397156,
+        0.3788219094276428,
+        0.3906093239784241,
+        0.4070625901222229,
+        0.385215699672699,
+        0.40082961320877075,
+        0.40594714879989624,
+        0.3818831443786621,
+        0.3921140432357788,
+        0.39745140075683594,
+        0.4172203540802002
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.011551961804819526,
+          "grad_norm": 0.2517216205596924,
+          "epoch": 1,
+          "approx_kl": 0.008696730239759209,
+          "behavior_kl": 0.019584189805824034,
+          "accepted": true
+        },
+        {
+          "loss": -0.02264426437603887,
+          "grad_norm": 0.22291748225688934,
+          "epoch": 2,
+          "approx_kl": 0.010473777175267839,
+          "behavior_kl": 0.026652273500120865,
+          "accepted": true
+        },
+        {
+          "loss": -0.023111519830330787,
+          "grad_norm": 0.23564279079437256,
+          "epoch": 3,
+          "approx_kl": 0.009413343822582791,
+          "behavior_kl": 0.02345825335487031,
+          "accepted": true
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 12,
+    "effective_sampling_seconds": 2160.0,
+    "actual_sampling_seconds": 2195.706808600109,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 5,
+    "panel_states": 288,
+    "delta_u": 0.0031455696080366757,
+    "delta_mode": 0.00637722166997798,
+    "critic_ev": 0.4348553419113159,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.4348553419113159,
+      "critic_history": [
+        0.4051346778869629,
+        0.3888881802558899,
+        0.3642425537109375,
+        0.41802412271499634,
+        0.39175331592559814,
+        0.4172220230102539,
+        0.42793548107147217,
+        0.2996501326560974,
+        0.39601218700408936,
+        0.4011625051498413,
+        0.34025079011917114,
+        0.4271323084831238,
+        0.3902181386947632,
+        0.39524221420288086,
+        0.39440834522247314,
+        0.41969847679138184,
+        0.36733323335647583,
+        0.3943629264831543,
+        0.432090163230896,
+        0.4348553419113159
+      ],
+      "actor_epochs": [
+        {
+          "loss": 0.0002929852052125717,
+          "grad_norm": 0.2806149423122406,
+          "epoch": 1,
+          "approx_kl": 0.0049106518665464755,
+          "behavior_kl": 0.016051751867185785,
+          "accepted": true
+        },
+        {
+          "loss": -0.0335983998835279,
+          "grad_norm": 0.20270459353923798,
+          "epoch": 2,
+          "approx_kl": 0.01899666984994271,
+          "behavior_kl": 0.033914732459805065,
+          "accepted": false
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 15,
+    "effective_sampling_seconds": 2700.0,
+    "actual_sampling_seconds": 2790.0516477003694,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 6,
+    "panel_states": 288,
+    "delta_u": 0.011341772459174185,
+    "delta_mode": 0.010385535280496577,
+    "critic_ev": 0.3819105625152588,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.3819105625152588,
+      "critic_history": [
+        0.3030450940132141,
+        0.3115960359573364,
+        0.31443852186203003,
+        0.3544809818267822,
+        0.3198710083961487,
+        0.3653864860534668,
+        0.3358004093170166,
+        0.36808907985687256,
+        0.38812148571014404,
+        0.31000036001205444,
+        0.36155545711517334,
+        0.3743545413017273,
+        0.37032848596572876,
+        0.3861939311027527,
+        0.39810657501220703,
+        0.38245540857315063,
+        0.3941812515258789,
+        0.36748266220092773,
+        0.3041028380393982,
+        0.3819105625152588
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.010685563871254751,
+          "grad_norm": 0.3278256058692932,
+          "epoch": 1,
+          "approx_kl": 0.012210005494988813,
+          "behavior_kl": 0.022613721154932882,
+          "accepted": true
+        },
+        {
+          "loss": -0.01309238464791002,
+          "grad_norm": 0.40758270025253296,
+          "epoch": 2,
+          "approx_kl": 0.01568422500216466,
+          "behavior_kl": 0.02809449771337066,
+          "accepted": false
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 18,
+    "effective_sampling_seconds": 3240.0,
+    "actual_sampling_seconds": 3366.525577499997,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 7,
+    "panel_states": 288,
+    "delta_u": 0.015138400170158403,
+    "delta_mode": 0.014684274056671005,
+    "critic_ev": 0.44347018003463745,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.44347018003463745,
+      "critic_history": [
+        0.35481560230255127,
+        0.2596399784088135,
+        0.3710477948188782,
+        0.3419575095176697,
+        0.33011364936828613,
+        0.2626257538795471,
+        0.35900652408599854,
+        0.3914012312889099,
+        0.3237447142601013,
+        0.3805209994316101,
+        0.3882424235343933,
+        0.39931607246398926,
+        0.407509982585907,
+        0.38266968727111816,
+        0.4322933554649353,
+        0.367748498916626,
+        0.39159661531448364,
+        0.4100719094276428,
+        0.3658636212348938,
+        0.44347018003463745
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.0024902477549407567,
+          "grad_norm": 0.29309311509132385,
+          "epoch": 1,
+          "approx_kl": 0.007408867073307842,
+          "behavior_kl": 0.024747685996782995,
+          "accepted": true
+        },
+        {
+          "loss": -0.011584983752002948,
+          "grad_norm": 0.2789537012577057,
+          "epoch": 2,
+          "approx_kl": 0.012441883767778463,
+          "behavior_kl": 0.024609401497364444,
+          "accepted": true
+        },
+        {
+          "loss": -0.04588454558280099,
+          "grad_norm": 0.2834737002849579,
+          "epoch": 3,
+          "approx_kl": 0.01112840729979859,
+          "behavior_kl": 0.02580405973380558,
+          "accepted": true
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 21,
+    "effective_sampling_seconds": 3780.0,
+    "actual_sampling_seconds": 3938.729669800028,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 8,
+    "panel_states": 288,
+    "delta_u": 0.005542257101276585,
+    "delta_mode": 0.008390233880992732,
+    "critic_ev": 0.5840137004852295,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.5840137004852295,
+      "critic_history": [
+        0.5840137004852295
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.03205547013858155,
+          "grad_norm": 0.3342866897583008,
+          "epoch": 1,
+          "approx_kl": 0.003727263499991408,
+          "behavior_kl": 0.014819141610337927,
+          "accepted": true
+        },
+        {
+          "loss": -0.043749927324029006,
+          "grad_norm": 0.3384567201137543,
+          "epoch": 2,
+          "approx_kl": 0.007348906031322185,
+          "behavior_kl": 0.01795592799692043,
+          "accepted": true
+        },
+        {
+          "loss": -0.0215674079084488,
+          "grad_norm": 0.29498347640037537,
+          "epoch": 3,
+          "approx_kl": 0.005751430266907314,
+          "behavior_kl": 0.016892418650302093,
+          "accepted": true
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 24,
+    "effective_sampling_seconds": 4320.0,
+    "actual_sampling_seconds": 4538.52943369979,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 9,
+    "panel_states": 288,
+    "delta_u": 0.009868573243624158,
+    "delta_mode": 0.010904058389655573,
+    "critic_ev": 0.330610990524292,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.330610990524292,
+      "critic_history": [
+        0.31967997550964355,
+        0.34918081760406494,
+        0.3361217975616455,
+        0.33293890953063965,
+        0.3550525903701782,
+        0.3625795841217041,
+        0.34680742025375366,
+        0.32921504974365234,
+        0.33869534730911255,
+        0.34601813554763794,
+        0.35750138759613037,
+        0.364213228225708,
+        0.3210311532020569,
+        0.3534671664237976,
+        0.3388737440109253,
+        0.35394519567489624,
+        0.36647695302963257,
+        0.3409692645072937,
+        0.33601003885269165,
+        0.330610990524292
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.017869612013294543,
+          "grad_norm": 0.2890239655971527,
+          "epoch": 1,
+          "approx_kl": 0.0020085008910833923,
+          "behavior_kl": 0.01353499147032765,
+          "accepted": true
+        },
+        {
+          "loss": -0.009935317131822684,
+          "grad_norm": 0.32084694504737854,
+          "epoch": 2,
+          "approx_kl": 0.004596175844575567,
+          "behavior_kl": 0.017784058009669746,
+          "accepted": true
+        },
+        {
+          "loss": -0.0246133332287692,
+          "grad_norm": 0.3118230998516083,
+          "epoch": 3,
+          "approx_kl": 0.005689414609725491,
+          "behavior_kl": 0.018660015842622987,
+          "accepted": true
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 27,
+    "effective_sampling_seconds": 4860.0,
+    "actual_sampling_seconds": 5158.600900499616,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 10,
+    "panel_states": 288,
+    "delta_u": 0.006727004625859285,
+    "delta_mode": 0.007543035042728651,
+    "critic_ev": 0.5575969219207764,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.5575969219207764,
+      "critic_history": [
+        0.5575969219207764
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.015885080297309402,
+          "grad_norm": 0.346953421831131,
+          "epoch": 1,
+          "approx_kl": 0.001527850466555266,
+          "behavior_kl": 0.012417285819721773,
+          "accepted": true
+        },
+        {
+          "loss": -0.022928039229256004,
+          "grad_norm": 0.32595139741897583,
+          "epoch": 2,
+          "approx_kl": 0.0029123436108874027,
+          "behavior_kl": 0.012747622859974776,
+          "accepted": true
+        },
+        {
+          "loss": -0.038181252133173055,
+          "grad_norm": 0.3038899898529053,
+          "epoch": 3,
+          "approx_kl": 0.003386987005816277,
+          "behavior_kl": 0.014051830903009876,
+          "accepted": true
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 30,
+    "effective_sampling_seconds": 5400.0,
+    "actual_sampling_seconds": 5701.935116498731,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 11,
+    "panel_states": 288,
+    "delta_u": 0.006204818488977653,
+    "delta_mode": 0.005380306333726819,
+    "critic_ev": 0.5238053798675537,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.5238053798675537,
+      "critic_history": [
+        0.4815858006477356,
+        0.464593768119812,
+        0.48977380990982056,
+        0.4602777361869812,
+        0.5238053798675537
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.01792425441127647,
+          "grad_norm": 0.30569183826446533,
+          "epoch": 1,
+          "approx_kl": 0.000529495785043106,
+          "behavior_kl": 0.009653562504995402,
+          "accepted": true
+        },
+        {
+          "loss": -0.013085958231825144,
+          "grad_norm": 0.41718590259552,
+          "epoch": 2,
+          "approx_kl": 0.002127968667476038,
+          "behavior_kl": 0.012270525372964613,
+          "accepted": true
+        },
+        {
+          "loss": -0.040096677728073585,
+          "grad_norm": 0.3423592448234558,
+          "epoch": 3,
+          "approx_kl": 0.0024238866847227872,
+          "behavior_kl": 0.012430871007466386,
+          "accepted": true
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 33,
+    "effective_sampling_seconds": 5940.0,
+    "actual_sampling_seconds": 6264.585533098318,
+    "replay_cycles": 4
+  },
+  {
+    "cycle": 12,
+    "panel_states": 288,
+    "delta_u": 0.014214639667941635,
+    "delta_mode": 0.008940576851685497,
+    "critic_ev": 0.5224661827087402,
+    "drift_pass": false,
+    "stability_threshold_met": false,
+    "ppo": {
+      "critic_ev": 0.5224661827087402,
+      "critic_history": [
+        0.5224661827087402
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.013867925957568323,
+          "grad_norm": 0.33986932039260864,
+          "epoch": 1,
+          "approx_kl": 0.0008270198313112074,
+          "behavior_kl": 0.008357225357199825,
+          "accepted": true
+        },
+        {
+          "loss": -0.018974981638558402,
+          "grad_norm": 0.3299671411514282,
+          "epoch": 2,
+          "approx_kl": 0.0027695816287551045,
+          "behavior_kl": 0.00968091075973586,
+          "accepted": true
+        },
+        {
+          "loss": -0.020009118544126746,
+          "grad_norm": 0.368247926235199,
+          "epoch": 3,
+          "approx_kl": 0.004918039281049817,
+          "behavior_kl": 0.012697890582594084,
+          "accepted": true
+        }
+      ],
+      "return_strata": 36,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    },
+    "unique_fit_instances_seen": 36,
+    "effective_sampling_seconds": 6480.0,
+    "actual_sampling_seconds": 6891.667067698203,
+    "replay_cycles": 4
+  }
+]

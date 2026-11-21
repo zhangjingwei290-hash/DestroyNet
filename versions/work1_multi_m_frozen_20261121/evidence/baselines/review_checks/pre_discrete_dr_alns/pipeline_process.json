@@ -1,0 +1,12 @@
+{
+  "pid": 58308,
+  "created": 1794744066.179736,
+  "command": [
+    "D:\\anaconda3\\envs\\Pytorch\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "-c",
+    "from pathlib import Path\nimport json, subprocess, sys\nfor name, path, args in (('smoke','repo/smoke.py',[]),('formal','repo/coordinator.py',['--formal-confirmed'])):\n    if name == 'formal':\n        assert json.loads(Path('SMOKE.json').read_text(encoding='utf-8'))['passed']\n    with open(name+'.stdout.log','ab') as out, open(name+'.stderr.log','ab') as err:\n        subprocess.run([sys.executable,'-B','-X','utf8',path,*args],stdout=out,stderr=err,\n                       creationflags=subprocess.CREATE_NO_WINDOW,check=True)\n"
+  ]
+}

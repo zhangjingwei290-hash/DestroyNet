@@ -1,0 +1,13 @@
+﻿aggregation,left,right,metric,pairs,wins,ties,losses,raw_p,holm_p
+merged,alns,ours,hv,9,1,1,7,0.0390625,0.046875
+merged,alns,ours,igd_plus,9,0,1,8,0.0078125,0.046875
+merged,alns,vnd,hv,9,8,1,0,0.0078125,0.046875
+merged,alns,vnd,igd_plus,9,8,1,0,0.0078125,0.046875
+merged,ours,vnd,hv,9,8,1,0,0.0078125,0.046875
+merged,ours,vnd,igd_plus,9,8,1,0,0.0078125,0.046875
+mean_run,alns,ours,hv,9,1,1,7,0.015625,0.046875
+mean_run,alns,ours,igd_plus,9,0,1,8,0.0078125,0.046875
+mean_run,alns,vnd,hv,9,7,1,1,0.015625,0.046875
+mean_run,alns,vnd,igd_plus,9,7,1,1,0.015625,0.046875
+mean_run,ours,vnd,hv,9,8,1,0,0.0078125,0.046875
+mean_run,ours,vnd,igd_plus,9,8,1,0,0.0078125,0.046875

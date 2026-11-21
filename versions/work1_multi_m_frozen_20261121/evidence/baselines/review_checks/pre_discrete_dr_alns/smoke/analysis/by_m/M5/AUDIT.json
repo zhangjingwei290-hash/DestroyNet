@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "m": 5,
+  "runs": 18,
+  "iids": 3,
+  "methods": [
+    "ours",
+    "dr_alns",
+    "single_dpr",
+    "alns",
+    "nsga3_alns",
+    "vnd"
+  ],
+  "common_initial_population": true,
+  "physical_audit": true,
+  "metric_dimensions": 5,
+  "checkpoint_training": false
+}

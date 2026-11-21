@@ -1,0 +1,10 @@
+{
+  "work1/test": 324,
+  "work1/validation": 180,
+  "work1/training": 36,
+  "work1/smoke": 19,
+  "baselines/test": 324,
+  "baselines/validation": 180,
+  "baselines/training": 36,
+  "baselines/smoke": 19
+}

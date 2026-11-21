@@ -1,0 +1,52 @@
+{
+  "cycle": 12,
+  "panel_states": 288,
+  "delta_u": 0.0028372235692947756,
+  "delta_mode": 0.012140582799136653,
+  "critic_ev": 0.5104037523269653,
+  "drift_pass": false,
+  "stability_threshold_met": false,
+  "ppo": {
+    "critic_ev": 0.5104037523269653,
+    "critic_history": [
+      0.5104037523269653
+    ],
+    "actor_epochs": [
+      {
+        "loss": -0.09857630830979362,
+        "grad_norm": 0.42131665349006653,
+        "epoch": 1,
+        "approx_kl": 0.0032856832490479725,
+        "behavior_kl": 0.004497955370125523,
+        "accepted": true
+      },
+      {
+        "loss": -0.07737518194059195,
+        "grad_norm": 0.23856905102729797,
+        "epoch": 2,
+        "approx_kl": 0.005637829473503404,
+        "behavior_kl": 0.006742752354952709,
+        "accepted": true
+      },
+      {
+        "loss": -0.07421049619179433,
+        "grad_norm": 0.2815450429916382,
+        "epoch": 3,
+        "approx_kl": 0.0012877193011822828,
+        "behavior_kl": 0.006447490804117094,
+        "accepted": true
+      }
+    ],
+    "return_strata": 36,
+    "historical_ratio_bounds": [
+      0.25,
+      4.0
+    ],
+    "microbatches_per_epoch": 20
+  },
+  "unique_fit_instances_seen": 36,
+  "effective_sampling_seconds": 6480.0,
+  "replay_cycles": 4,
+  "stop_reason": "max_cycles_without_convergence",
+  "checkpoint": "D:\\WorkSpace\\fuxian\\DPR\\runs\\experiments\\sa5_work1_soft_expert_multi_m_20261114\\checkpoints\\cycle_12.pt"
+}

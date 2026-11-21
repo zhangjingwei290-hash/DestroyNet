@@ -1,0 +1,10 @@
+{
+  "torch": "2.10.0+cu130",
+  "numpy": "1.26.4",
+  "scipy": "1.10.1",
+  "pymoo": "0.6.1.5",
+  "moocore": "0.3.2",
+  "psutil": "7.0.0",
+  "networkx": "3.6.1",
+  "torch-geometric": "2.8.1"
+}

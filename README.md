@@ -1,4 +1,6 @@
-# 冻结神经破坏网络：V2、V4、V4.3、V5、Pilot、Step5 R2、SA5 V9 与 V12
+# 冻结神经破坏网络与 Work1 跨目标维度软专家网络
+
+最新封版为 [Work1 目标集合注意力与软专家融合（2026-11-21）](versions/work1_multi_m_frozen_20261121/README.md)。同一 `cycle_8.pt` 权重完成 M=2、3、4、5 四种目标配置，使用 Das–Dennis 参考方向与 MOEA/D-DRA 搜索，分解子问题数分别为 100、91、120、126。发布内容包含网络与训练源码、全部候选权重、训练与验证记录、648 份六方法正式结果及统计审计。[架构与分解](versions/work1_multi_m_frozen_20261121/ARCHITECTURE.md) · [训练与选权](versions/work1_multi_m_frozen_20261121/TRAINING.md) · [结果](versions/work1_multi_m_frozen_20261121/RESULTS.md) · [工件与复现](versions/work1_multi_m_frozen_20261121/ARTIFACTS.md)。
 
 归档日期：2026-10-29；V5两步Pilot追加日期：2026-10-30；Step5 r2追加日期：2026-11-02；SA5 V9追加日期：2026-11-06。该仓库存放V2、V4、V4.3、V5、两步Pilot、Step5 R2和SA5 V9的冻结源码、权重、训练配置及已完成实验数据。V3、V4.1、V4.2列入演进关系，没有在本仓库另立冻结权重版本。这里的网络是**破坏网络**；经典修复器与HEMT神经插入修复网络是不同组件。
 

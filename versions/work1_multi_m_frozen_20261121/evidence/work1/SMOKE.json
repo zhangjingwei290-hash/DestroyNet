@@ -1,0 +1,379 @@
+{
+  "passed": true,
+  "formal_started": false,
+  "technical_searches": 18,
+  "data": {
+    "fit_sha256": 180,
+    "validation_sha256": 45,
+    "asymmetric_instances": 225,
+    "distinct_cells_at_cycle_12": 36,
+    "validation_panel": [
+      "v5p_validation_50_d0_tw0_0",
+      "v5p_validation_50_d1_tw1_0",
+      "v5p_validation_50_d2_tw2_0",
+      "v5p_validation_150_d0_tw1_0",
+      "v5p_validation_150_d1_tw2_0",
+      "v5p_validation_150_d2_tw3_0",
+      "v5p_validation_250_d0_tw2_0",
+      "v5p_validation_250_d1_tw3_0",
+      "v5p_validation_250_d2_tw4_0"
+    ]
+  },
+  "direction_counts": {
+    "2": 100,
+    "3": 91,
+    "4": 120,
+    "5": 126
+  },
+  "objective_set_permutation_max_error": {
+    "2": 0.0,
+    "3": 4.423782229423523e-09,
+    "4": 0.0,
+    "5": 7.450580596923828e-09,
+    "6": 7.450580596923828e-09
+  },
+  "vnd_unit": {
+    "passed": true,
+    "fixture": "four customers, capacity2, unit off-diagonal distance/duration, real project physical evaluator",
+    "k": 4,
+    "stop_reason": "four_neighborhood_local_optimum",
+    "order": [
+      "relocate",
+      "relocate",
+      "relocate",
+      "swap",
+      "2opt",
+      "2opt_star"
+    ],
+    "calls_by_op": {
+      "relocate": 3,
+      "swap": 1,
+      "2opt": 1,
+      "2opt_star": 1
+    },
+    "accepts_by_op": {
+      "relocate": 2,
+      "swap": 0,
+      "2opt": 0,
+      "2opt_star": 0
+    },
+    "attempts_by_op": {
+      "relocate": 23,
+      "swap": 6,
+      "2opt": 2,
+      "2opt_star": 7
+    },
+    "physical_checks": 20,
+    "initial_routes": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "final_routes": [
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "objectives": [
+      2.0,
+      6.0,
+      3.0,
+      0.0,
+      0.0
+    ],
+    "seconds": 0.002783500123769045
+  },
+  "mixed_180s_and_ppo": {
+    "iid": "v5p_train_150_d1_tw2_0",
+    "online_seconds": 180.0194478998892,
+    "coverage": {
+      "2:0": 784,
+      "2:1": 784,
+      "2:2": 784,
+      "3:0": 768,
+      "3:1": 800,
+      "3:2": 672,
+      "4:0": 672,
+      "4:1": 800,
+      "4:2": 768,
+      "5:0": 672,
+      "5:1": 784,
+      "5:2": 784
+    },
+    "states": [
+      {
+        "m": 2,
+        "generations": 21,
+        "utility_updates": 3,
+        "population_size": 100,
+        "archive_size": 11,
+        "archive_span": [
+          364.6110749566119,
+          1380.0
+        ]
+      },
+      {
+        "m": 3,
+        "generations": 21,
+        "utility_updates": 4,
+        "population_size": 91,
+        "archive_size": 37,
+        "archive_span": [
+          6.0,
+          2898.998757396706,
+          1380.0
+        ]
+      },
+      {
+        "m": 4,
+        "generations": 20,
+        "utility_updates": 2,
+        "population_size": 120,
+        "archive_size": 689,
+        "archive_span": [
+          8.0,
+          7710.3046859920905,
+          1421.0,
+          314598.0
+        ]
+      },
+      {
+        "m": 5,
+        "generations": 20,
+        "utility_updates": 2,
+        "population_size": 126,
+        "archive_size": 1151,
+        "archive_span": [
+          8.0,
+          7710.3046859920905,
+          1421.0,
+          314598.0,
+          16694.0
+        ]
+      }
+    ],
+    "rollout_rows": 9072,
+    "matched_likelihoods": 96,
+    "gradients": {
+      "obj_set_encoder.seed": 0.00048166653141379356,
+      "obj_set_encoder.embed.0.weight": 0.0013917648466303945,
+      "obj_set_encoder.embed.0.bias": 0.0022297711111605167,
+      "obj_set_encoder.objective_identity.weight": 0.0015188654651865363,
+      "obj_set_encoder.attention.in_proj_weight": 0.005909986328333616,
+      "obj_set_encoder.attention.in_proj_bias": 0.0012361735571175814,
+      "obj_set_encoder.attention.out_proj.weight": 0.006891186814755201,
+      "obj_set_encoder.attention.out_proj.bias": 0.002308308146893978,
+      "obj_set_encoder.norm1.weight": 0.0015538639854639769,
+      "obj_set_encoder.norm1.bias": 0.0024718435015529394,
+      "obj_set_encoder.pma.in_proj_weight": 0.015909165143966675,
+      "obj_set_encoder.pma.in_proj_bias": 0.003479940351098776,
+      "obj_set_encoder.pma.out_proj.weight": 0.017924536019563675,
+      "obj_set_encoder.pma.out_proj.bias": 0.00528064277023077,
+      "obj_set_encoder.project.0.weight": 0.0015113465487957,
+      "obj_set_encoder.project.0.bias": 0.0013684527948498726,
+      "obj_set_encoder.project.1.weight": 0.017240995541214943,
+      "obj_set_encoder.project.1.bias": 0.002189264865592122,
+      "body.0.weight": 0.028565889224410057,
+      "body.0.bias": 0.007596250623464584,
+      "body.2.weight": 0.2144373208284378,
+      "body.2.bias": 0.12288332730531693
+    },
+    "ppo": {
+      "loss": -0.13878204885031464,
+      "grad_norm": 0.2509685754776001
+    },
+    "diagnostic_update": {
+      "critic_ev": 0.533020555973053,
+      "critic_history": [
+        0.10742390155792236,
+        0.16939663887023926,
+        0.15824782848358154,
+        0.21872568130493164,
+        0.2560640573501587,
+        0.30620884895324707,
+        0.38948315382003784,
+        0.35204827785491943,
+        0.4419313669204712,
+        0.46300363540649414,
+        0.4066469669342041,
+        0.4605981111526489,
+        0.42954009771347046,
+        0.533020555973053
+      ],
+      "actor_epochs": [
+        {
+          "loss": -0.09320088589417268,
+          "grad_norm": 0.20682580769062042,
+          "epoch": 1,
+          "approx_kl": 0.0006546569135883434,
+          "behavior_kl": 0.0007753817803457729,
+          "accepted": true
+        },
+        {
+          "loss": -0.08221305152326888,
+          "grad_norm": 0.16018235683441162,
+          "epoch": 2,
+          "approx_kl": 0.001642224226347364,
+          "behavior_kl": 0.0018101059920816716,
+          "accepted": true
+        },
+        {
+          "loss": -0.10071901965009625,
+          "grad_norm": 0.32972386479377747,
+          "epoch": 3,
+          "approx_kl": 0.002012436781919856,
+          "behavior_kl": 0.0021954463871517666,
+          "accepted": true
+        }
+      ],
+      "return_strata": 12,
+      "historical_ratio_bounds": [
+        0.25,
+        4.0
+      ],
+      "microbatches_per_epoch": 20
+    }
+  },
+  "runs": [
+    {
+      "m": 2,
+      "iid": "50-0-0",
+      "method": "ours",
+      "batches": 7,
+      "attempts": 672
+    },
+    {
+      "m": 2,
+      "iid": "50-0-0",
+      "method": "alns",
+      "batches": 6,
+      "attempts": 608
+    },
+    {
+      "m": 2,
+      "iid": "50-0-0",
+      "method": "vnd",
+      "batches": 14,
+      "attempts": 39091
+    },
+    {
+      "m": 2,
+      "iid": "150-0-0",
+      "method": "ours",
+      "batches": 3,
+      "attempts": 272
+    },
+    {
+      "m": 2,
+      "iid": "150-0-0",
+      "method": "alns",
+      "batches": 1,
+      "attempts": 112
+    },
+    {
+      "m": 2,
+      "iid": "150-0-0",
+      "method": "vnd",
+      "batches": 12,
+      "attempts": 17259
+    },
+    {
+      "m": 2,
+      "iid": "250-0-0",
+      "method": "ours",
+      "batches": 2,
+      "attempts": 144
+    },
+    {
+      "m": 2,
+      "iid": "250-0-0",
+      "method": "alns",
+      "batches": 1,
+      "attempts": 16
+    },
+    {
+      "m": 2,
+      "iid": "250-0-0",
+      "method": "vnd",
+      "batches": 9,
+      "attempts": 9671
+    },
+    {
+      "m": 5,
+      "iid": "50-0-0",
+      "method": "ours",
+      "batches": 7,
+      "attempts": 672
+    },
+    {
+      "m": 5,
+      "iid": "50-0-0",
+      "method": "alns",
+      "batches": 6,
+      "attempts": 656
+    },
+    {
+      "m": 5,
+      "iid": "50-0-0",
+      "method": "vnd",
+      "batches": 14,
+      "attempts": 41558
+    },
+    {
+      "m": 5,
+      "iid": "150-0-0",
+      "method": "ours",
+      "batches": 3,
+      "attempts": 288
+    },
+    {
+      "m": 5,
+      "iid": "150-0-0",
+      "method": "alns",
+      "batches": 1,
+      "attempts": 96
+    },
+    {
+      "m": 5,
+      "iid": "150-0-0",
+      "method": "vnd",
+      "batches": 11,
+      "attempts": 19979
+    },
+    {
+      "m": 5,
+      "iid": "250-0-0",
+      "method": "ours",
+      "batches": 2,
+      "attempts": 144
+    },
+    {
+      "m": 5,
+      "iid": "250-0-0",
+      "method": "alns",
+      "batches": 1,
+      "attempts": 32
+    },
+    {
+      "m": 5,
+      "iid": "250-0-0",
+      "method": "vnd",
+      "batches": 9,
+      "attempts": 10248
+    }
+  ]
+}
