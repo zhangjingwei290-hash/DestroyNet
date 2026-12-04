@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "m": 3,
+  "runs": 5400,
+  "iids": 45,
+  "seeds": 20,
+  "methods": [
+    "ours",
+    "dr_alns",
+    "alns",
+    "alns_t",
+    "nsga2",
+    "moead_ma"
+  ],
+  "common_initial_population": true,
+  "physical_audit": true,
+  "metric_dimensions": 3,
+  "checkpoint_training": false
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "total_runs": 21600,
+  "completed_seeds_by_m": {
+    "2": 20,
+    "3": 20,
+    "4": 20,
+    "5": 20
+  },
+  "elapsed_hours": 8.154,
+  "finished_at": "2026-12-04 10:03:26"
+}

@@ -1,0 +1,9 @@
+﻿scope,ablation,metric,instances,raw_p,wins,ties,losses,holm_p
+all,ablation_no_multimode,hv,45,0.00021205022778758575,35,0,10,0.0006361506833627573
+all,ablation_no_multimode,igd_plus,45,0.0019703607792393996,36,0,9,0.0030569412971317433
+50,ablation_no_multimode,hv,15,0.48870849609375,10,0,5,0.6605224609375
+50,ablation_no_multimode,igd_plus,15,0.33026123046875,11,0,4,0.6605224609375
+150,ablation_no_multimode,hv,15,0.0001220703125,14,0,1,0.00048828125
+150,ablation_no_multimode,igd_plus,15,6.103515625e-05,15,0,0,0.0003662109375
+250,ablation_no_multimode,hv,15,0.04791259765625,11,0,4,0.23956298828125
+250,ablation_no_multimode,igd_plus,15,0.27685546875,10,0,5,0.5537109375
