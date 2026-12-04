@@ -17,7 +17,10 @@ EXPERIMENTS = ROOT.parent / "fuxian/DPR/runs/experiments"
 WORK1 = EXPERIMENTS / "sa5_work1_cai2026_full45_20seed_multi_m_20261126"
 VND = EXPERIMENTS / "v5_vnd_randomq45_20seed_20261102"
 ABLATION = EXPERIMENTS / "sa5_cai2026_core_mechanism_ablations_20261110"
-TARGET = ROOT / "versions/comparison_results_frozen_20261204"
+TARGET = ROOT / "experiments"
+WORK1_TARGET = Path("solver-comparisons/work1-m2-m5-45iid-20seed")
+R2_TARGET = Path("solver-comparisons/r2-m5-45iid-20seed")
+ABLATION_TARGET = Path("ablations/v12-m5-45iid-3seed")
 
 
 def read(path):
@@ -96,11 +99,12 @@ def archive_work1():
                  iid, seed, method, goals[m], budgets[iid])
                 for seed, method in itertools.product(seeds, methods)
             ]
-            jobs.append((f"work1_full45/results/M{m}/{iid}.jsonl.gz", entries, WORK1))
-    copy_tree(WORK1 / "repo", Path("work1_full45/source/repo"), {".py", ".md", ".json"})
-    copy_tree(WORK1 / "analysis", Path("work1_full45/analysis"), {".csv", ".json", ".md"})
+            jobs.append((WORK1_TARGET / f"m{m}/results/{iid}.jsonl.gz", entries, WORK1))
+        copy_tree(analysis, WORK1_TARGET / f"m{m}/analysis", {".csv", ".json", ".md"})
+    copy_tree(WORK1 / "repo", WORK1_TARGET / "source/repo", {".py", ".md", ".json"})
+    copy(WORK1 / "analysis/CROSS_M_SUMMARY.md", WORK1_TARGET / "REPORT.md")
     for name in ("PROTOCOL.md", "COMPLETE.json", "SMOKE_CALIBRATION.json"):
-        copy(WORK1 / name, f"work1_full45/evidence/{name}")
+        copy(WORK1 / name, WORK1_TARGET / "evidence" / name)
     with ThreadPoolExecutor(max_workers=3) as pool:
         counts = []
         for i, count in enumerate(pool.map(lambda job: pack(*job), jobs), 1):
@@ -129,18 +133,18 @@ def archive_r2():
             (VND / f"evaluation/vnd/compact/{iid}_seed{seed}_vnd.json", iid, seed, "vnd", None, budgets[iid])
             for seed in seeds
         ]
-        count += pack(f"r2_five_objective/results/vnd/{iid}.jsonl.gz", entries, VND)
-    copy_tree(analysis, Path("r2_five_objective/analysis"), {".csv", ".json", ".md"})
+        count += pack(R2_TARGET / f"results/vnd/{iid}.jsonl.gz", entries, VND)
+    copy_tree(analysis, R2_TARGET / "analysis", {".csv", ".json", ".md"})
     paper = ROOT.parent / "outputs/vnd_final_45iid20seed_paper_20261103"
-    copy_tree(paper, Path("r2_five_objective/paper_summary"), {".csv", ".json", ".md", ".py"})
-    copy_tree(VND / "repo", Path("r2_five_objective/source/repo"), {".py", ".md", ".json"})
+    copy_tree(paper, R2_TARGET / "paper_summary", {".csv", ".json", ".md", ".py"})
+    copy_tree(VND / "repo", R2_TARGET / "source/repo", {".py", ".md", ".json"})
     for name in ("coordinator.py", "coordinator_resume.py", "coordinator_report_resume.py", "baseline_search.py",
                  "baseline_summary.py", "search_variants.py", "run_variant.py", "bench.py", "campaign_common.py",
                  "audit_seed.py", "analyze_completed.py", "prepare_references.py"):
-        copy(VND / name, f"r2_five_objective/source/{name}")
+        copy(VND / name, R2_TARGET / "source" / name)
     for name in ("PROTOCOL.md", "plan.json", "eval_config.json", "boxes.json"):
-        copy(VND / name, f"r2_five_objective/evidence/{name}")
-    copy(VND / "evaluation/vnd/COMPLETE.json", "r2_five_objective/evidence/VND_COMPLETE.json")
+        copy(VND / name, R2_TARGET / "evidence" / name)
+    copy(VND / "evaluation/vnd/COMPLETE.json", R2_TARGET / "evidence/VND_COMPLETE.json")
     return count
 
 
@@ -156,7 +160,7 @@ def archive_ablation():
     if len(iids) != 45 or len(rows) != 540 or set(keys) != set(itertools.product(iids, seeds, methods)):
         raise ValueError("V12 ablation coverage mismatch")
     budgets = runpy.run_path(str(WORK1 / "repo/settings.py"))["BUDGETS"]
-    prefix = Path("v12_five_objective_ablation")
+    prefix = ABLATION_TARGET
     for path in (ABLATION / "formal").glob("*/*/initial_reference.json"):
         copy(path, prefix / "initial_references" / path.relative_to(ABLATION / "formal"))
     copy_tree(ABLATION / "analysis", prefix / "analysis", {".md", ".csv", ".json"})
@@ -184,12 +188,12 @@ def write_verification(counts):
 def main():
     TARGET.mkdir(exist_ok=True)
     counts = dict(r2_vnd=archive_r2(), work1_full45=archive_work1())
-    for name in (
-        "offline_cai2026_vs_lb_45iid_merged_audit",
-        "offline_work1_cycle8_vs_dbmt_45iid_mean_hv",
-        "offline_work1_cycle8_vs_hemt_45iid_hv_igd_wilcoxon",
+    for name, folder in (
+        ("offline_cai2026_vs_lb_45iid_merged_audit", "v12-vs-lb"),
+        ("offline_work1_cycle8_vs_dbmt_45iid_mean_hv", "work1-vs-dbmt"),
+        ("offline_work1_cycle8_vs_hemt_45iid_hv_igd_wilcoxon", "work1-vs-hemt"),
     ):
-        copy_tree(EXPERIMENTS / name, Path("external_comparisons") / name, {".csv", ".md", ".py"})
+        copy_tree(EXPERIMENTS / name, Path("offline-comparisons") / folder, {".csv", ".md", ".py"})
     counts["v12_ablation"] = archive_ablation()
     write_verification(counts)
     print(counts, flush=True)

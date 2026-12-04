@@ -12,9 +12,9 @@
 
 ## 当前主要结果
 
-Work1 六方法全量对比覆盖 **4 种目标配置 × 45 个实例 × 20 个种子**，共 **21,600 次运行**。全量研究的每个目标数 (M) 独立构建共同参考前沿。完整表区分合并档案指标和单次运行均值，并给出配对检验。[跨目标数总表](versions/comparison_results_frozen_20261204/work1_full45/analysis/CROSS_M_SUMMARY.md)
+Work1 六方法全量对比覆盖 **4 种目标配置 × 45 个实例 × 20 个种子**，共 **21,600 次运行**。每个目标数独立构建共同参考前沿，报告区分合并档案与单次运行均值，并给出配对检验。[跨目标数总表](experiments/solver-comparisons/work1-m2-m5-45iid-20seed/REPORT.md)
 
-旧版五目标 **R2 / ALNS / ALNS-T / VND**、**V12 / ALNS / VND**，以及 V12 三项机理消融各自有独立入口和预算说明。[查找五目标历史对照](experiments/README.md#五目标历史求解器对比)
+旧版五目标 **R2 / ALNS / ALNS-T / VND**、**V12 / ALNS / VND**，以及 V12 三项机理消融各自有独立入口和预算说明。[实验目录](experiments/README.md)
 
 ## 复现资料
 

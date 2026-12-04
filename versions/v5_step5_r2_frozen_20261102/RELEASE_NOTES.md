@@ -4,4 +4,4 @@
 
 **实测结果**　45 实例 × 20 种子，原逐实例 114–407 秒预算。三方法共同参考下，R2、ALNS-T、ALNS 的 HV 分别为 0.71941、0.67936、0.64350，IGD+ 分别为 0.10096、0.12804、0.14801。VND 后续加入原预算的四方法对照，采用该组自己的参考前沿。
 
-[冻结模型及三方法报告](README.md) · [后续四方法归档](../comparison_results_frozen_20261204/r2_five_objective/analysis)
+[冻结模型及三方法报告](README.md) · [后续四方法归档](../../experiments/solver-comparisons/r2-m5-45iid-20seed)

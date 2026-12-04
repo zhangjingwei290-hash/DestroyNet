@@ -14,4 +14,4 @@
 | SA5 V12 Cycle 4 | 七步局搜、按模式控制粒度、耦合修复、独立优化器 | 45 × 20，Cai2026 预算下相对 ALNS 的总体 HV 高 0.02840 | [版本记录](sa5_v12_frozen_20261110/RELEASE_NOTES.md) · [工件](sa5_v12_frozen_20261110/README.md) |
 | **Work1 Cycle 8** | 可变长目标集合注意力、软专家融合、Das–Dennis 与 DRA | 同一权重跨 M=2–5，先完成 648 次开发期对照，再扩到 21,600 次全量对照 | [版本记录](work1_multi_m_frozen_20261121/RELEASE_NOTES.md) · [工件](work1_multi_m_frozen_20261121/README.md) |
 
-[2026-12-04 全量评测归档的变更记录](comparison_results_frozen_20261204/RELEASE_NOTES.md)记载新增实验覆盖、补齐的旧结果和统计结论。[实验索引](../experiments/README.md)按研究问题定位报告。V3、V4.1、V4.2 的改动并入[早期演进记录](../docs/VERSION_CHANGES.md)。
+[2026-12-04 全量评测归档的变更记录](../experiments/RELEASE_NOTES.md)记载新增实验覆盖、补齐的旧结果和统计结论。[实验目录](../experiments/README.md)按研究问题定位报告。V3、V4.1、V4.2 的改动并入[早期演进记录](../docs/VERSION_CHANGES.md)。

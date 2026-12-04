@@ -13,4 +13,4 @@
 
 M=2、3 的合并 HV 优势经校正后显著。M=4、5 的平均值略高，配对差异未达 0.05 水平。IGD+、单次运行均值和其他基线的检验见总表。
 
-[跨目标数总表](work1_full45/analysis/CROSS_M_SUMMARY.md) · [V12 消融报告](v12_five_objective_ablation/analysis/ablation_summary/REPORT.md) · [数据与源码索引](README.md)
+[跨目标数总表](solver-comparisons/work1-m2-m5-45iid-20seed/REPORT.md) · [V12 消融报告](ablations/v12-m5-45iid-3seed/analysis/ablation_summary/REPORT.md) · [数据与源码索引](README.md)

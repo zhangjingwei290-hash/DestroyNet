@@ -4,4 +4,4 @@
 
 **实测结果**　官方跨维度验证选出 Cycle 8，同一权重完成 2–5 目标的 648 次开发期六方法测试。后来另行使用 Cai2026 预算完成 21,600 次正式运行，保持该锁定权重。正式全量结果采用各目标数独立参考前沿。
 
-[架构与分解](ARCHITECTURE.md) · [训练与选权](TRAINING.md) · [相对 V12 的改动](CHANGES_FROM_V12.md) · [开发期结果](RESULTS.md) · [全量结果](../comparison_results_frozen_20261204/RELEASE_NOTES.md)
+[架构与分解](ARCHITECTURE.md) · [训练与选权](TRAINING.md) · [相对 V12 的改动](CHANGES_FROM_V12.md) · [开发期结果](RESULTS.md) · [全量结果](../../experiments/solver-comparisons/work1-m2-m5-45iid-20seed)

@@ -1,2 +1,5 @@
 versions/work1_multi_m_frozen_20261121/** -text
-versions/comparison_results_frozen_20261204/** -text
+experiments/solver-comparisons/** -text
+experiments/ablations/** -text
+experiments/offline-comparisons/** -text
+experiments/VERIFICATION.json -text

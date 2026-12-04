@@ -4,4 +4,4 @@
 
 **实测结果**　Cai2026 表 3 预算下，45 实例 × 20 种子。V12 的总体 HV / IGD+ 为 0.83051 / 0.06364，ALNS 为 0.80212 / 0.08014。N=50 的平均 HV 低于 ALNS（0.97928 对 0.98393），N=150、250 的平均 HV 高于 ALNS。后续 45 × 3 的三项机理消融见独立报告。
 
-[版本差异](CHANGES_FROM_V9.md) · [训练](TRAINING.md) · [正式对比](analysis/benchmark_45x20/REPORT.md) · [消融](../comparison_results_frozen_20261204/v12_five_objective_ablation/analysis/ablation_summary/REPORT.md)
+[版本差异](CHANGES_FROM_V9.md) · [训练](TRAINING.md) · [正式对比](analysis/benchmark_45x20/REPORT.md) · [消融](../../experiments/ablations/v12-m5-45iid-3seed)

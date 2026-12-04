@@ -5,19 +5,19 @@
 | 目录 | 存放内容 |
 |---|---|
 | [`versions/`](../versions/README.md) | 模型封版、架构、训练、权重、版本变更和复现实验入口 |
-| [`experiments/`](../experiments/README.md) | 按求解器对比、消融、外部离线对照查找结果 |
+| [`experiments/`](../experiments/README.md) | 分目录存放求解器对比、消融与外部离线评估 |
 | [`docs/`](.) | 跨版本说明、统计口径和仓库规范 |
 | [`data/`](../data) | 共享输入数据 |
 | [`dependencies/`](../dependencies) 与 [`third_party/`](../third_party) | 冻结依赖、上游材料和许可 |
 | [`tools/`](../tools) | 归档、统计和核验工具 |
 | [GitHub Releases](https://github.com/zhangjingwei290-hash/DestroyNet/releases) | 大体积原文件备份、清单与恢复说明 |
 
-当前目录名是历史锁定路径。已有封版继续沿用原路径，方便源码、复现脚本和论文链接定位。
+模型冻结包沿用已锁定路径，供源码、复现脚本和论文引用。独立评测按类别放入 `experiments/`，正式报告同时附模型冻结包入口。早期随模型发布的附带评测可在对应模型包和实验索引中找到。
 
 ## 新目录怎么命名
 
 - 模型封版用 `<project>_<version>_<YYYYMMDD>`，如 `work1_cycle08_20261121`。名称里用实际部署版本，实验候选和最终选中权重在说明中列出。
-- 新结果用 `<study>_<objective-scope>_<coverage>_<YYYYMMDD>`，如 `solver-comparison_m02-m05_45iid-20seed_20261204`。同一锁定模型增加数据时，新建实验目录并记录模型提交与权重摘要。
+- 新结果先选 `solver-comparisons/`、`ablations/` 或 `offline-comparisons/`。正式评测用 `<model>-<objective-scope>-<coverage>`，如 `work1-m2-m5-45iid-20seed`。协议记录日期与预算。若同一范围另跑一套预算，在目录名末尾加预算标识，清单记录模型提交与权重摘要。
 - 文件名使用小写 ASCII。日期表示封版或发布日，配置记录实际起止时间、数据集、预算与种子。预算方案和统计口径写入实验说明与清单。
 
 ## 每轮需要记录什么
