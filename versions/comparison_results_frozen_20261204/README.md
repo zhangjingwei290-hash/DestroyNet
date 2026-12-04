@@ -1,5 +1,7 @@
 # 正式对比实验归档 · 2026-12-04
 
+[本轮变更与实测结果](RELEASE_NOTES.md) · [模型版本索引](../README.md)
+
 | 实验 | 模型、算例和预算 | 方法与结果 |
 |---|---|---|
 | Work1 跨维度全量 | Cycle 8，同一权重用于 M=2、3、4、5。45 例 × 20 种子，Cai 2026 表 3 逐例 19–201 秒 | Ours、DR-ALNS-adapted、ALNS、ALNS-T、NSGA-II、MOEA/D-MA，共 21,600 次。[总表](work1_full45/analysis/CROSS_M_SUMMARY.md) |

@@ -1,5 +1,7 @@
 # SA5 V12 Cycle 4 冻结归档
 
+[本轮变更与实测结果](RELEASE_NOTES.md) · [模型版本索引](../README.md)
+
 归档日期 2026-11-10。部署由本目录的 `checkpoints/cycle_4.pt` 与上一冻结版本的 16 个对应方向专家共同组成。上一 GitHub 封版是 [SA5 V9](../sa5_v9_frozen_20261106/README.md)（`4178ca5`）。
 
 | 入口 | 内容 |

@@ -1,5 +1,7 @@
 # V4 冻结归档
 
+[本轮变更与实测结果](RELEASE_NOTES.md) · [模型版本索引](../README.md)
+
 本目录保留元权重与部署方向权重；具体路径见ARCHIVE_MANIFEST.json。
 
 [网络结构](../../docs/ARCHITECTURE.md) · [训练方式](../../docs/TRAINING.md) · [版本改动](../../docs/VERSION_CHANGES.md) · [实验结果](../../docs/RESULTS.md)
